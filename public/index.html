@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minuto90+3 — Resultados e Classificações de Futebol</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="/" class="brand">⚽ Minuto90<span>+3</span></a>
+    <nav class="nav-actions">
+      <a href="/admin.html" class="btn btn-primary">Painel Admin</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <div id="leagueTabs" class="tabs">
+        <button class="tab active" data-league="">Todas as Ligas</button>
+      </div>
+
+      <div class="filters">
+        <select id="statusFilter">
+          <option value="">Todos os Estados</option>
+          <option value="live">Ao Vivo</option>
+          <option value="finished">Terminados</option>
+          <option value="scheduled">Agendados</option>
+        </select>
+        <input type="text" id="searchInput" placeholder="Pesquisar equipa..." />
+      </div>
+    </section>
+
+    <div class="view-bar">
+      <button id="btnViewMatches" class="btn btn-primary btn-sm">Jogos e Resultados</button>
+      <button id="btnViewStandings" class="btn btn-sm">Classificações</button>
+      <button id="btnViewScorers" class="btn btn-sm">Melhores Marcadores</button>
+    </div>
+
+    <section id="matchesSection"></section>
+    <section id="standingsSection" style="display:none;"></section>
+    <section id="scorersSection" style="display:none;"></section>
+  </main>
+
+  <!-- Modal de Detalhe do Jogo -->
+  <div id="matchModal" class="modal-backdrop">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="modalTitle">Detalhe do Jogo</h3>
+        <button id="closeModal" class="btn btn-sm">Fechar</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

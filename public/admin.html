@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minuto90+3 — Painel Administrativo</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="/" class="brand">⚽ Minuto90<span>+3</span> <small style="font-size:0.75rem;color:var(--muted);">ADMIN</small></a>
+    <nav class="nav-actions">
+      <a href="/" class="btn">Ver Resultados</a>
+      <button id="btnLogout" class="btn btn-danger" style="display:none;">Terminar Sessão</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Login -->
+    <section id="loginSection" class="card" style="max-width:440px;margin:2rem auto;">
+      <h2>Iniciar Sessão (Admin)</h2>
+      <p style="color:var(--muted);font-size:0.88rem;margin-bottom:1rem;">
+        Demo após seed: <strong>admin@minuto90.pt</strong> / <strong>admin123</strong>
+      </p>
+      <form id="loginForm">
+        <div class="form-field" style="margin-bottom:0.75rem;">
+          <label>Email</label>
+          <input type="email" id="loginEmail" required value="admin@minuto90.pt" />
+        </div>
+        <div class="form-field" style="margin-bottom:1rem;">
+          <label>Palavra-passe</label>
+          <input type="password" id="loginPassword" required value="admin123" />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Entrar</button>
+      </form>
+    </section>
+
+    <!-- Painel CRUD -->
+    <section id="adminPanel" style="display:none;">
+      <!-- Criar Jogo -->
+      <div class="card">
+        <h3>Criar Novo Jogo</h3>
+        <form id="matchForm">
+          <div class="form-grid">
+            <div class="form-field">
+              <label>Liga</label>
+              <select id="matchLeague" required></select>
+            </div>
+            <div class="form-field">
+              <label>Equipa da Casa</label>
+              <select id="matchHome" required></select>
+            </div>
+            <div class="form-field">
+              <label>Equipa Visitante</label>
+              <select id="matchAway" required></select>
+            </div>
+            <div class="form-field">
+              <label>Jornada</label>
+              <input type="number" id="matchRound" min="1" value="15" required />
+            </div>
+            <div class="form-field">
+              <label>Data e Hora</label>
+              <input type="datetime-local" id="matchDate" required />
+            </div>
+            <div class="form-field">
+              <label>Estado</label>
+              <select id="matchStatus">
+                <option value="scheduled">Agendado</option>
+                <option value="live">Ao Vivo</option>
+                <option value="finished">Terminado</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary">Guardar Jogo</button>
+        </form>
+      </div>
+
+      <!-- Criar Equipa com Upload -->
+      <div class="card">
+        <h3>Adicionar Nova Equipa (com Emblema)</h3>
+        <form id="teamForm" enctype="multipart/form-data">
+          <div class="form-grid">
+            <div class="form-field">
+              <label>Liga</label>
+              <select id="teamLeague" required></select>
+            </div>
+            <div class="form-field">
+              <label>Nome da Equipa</label>
+              <input type="text" id="teamName" placeholder="Ex.: Vitória SC" required />
+            </div>
+            <div class="form-field">
+              <label>Sigla (3 letras)</label>
+              <input type="text" id="teamShort" maxlength="5" placeholder="VSC" required />
+            </div>
+            <div class="form-field">
+              <label>Estádio</label>
+              <input type="text" id="teamStadium" placeholder="D. Afonso Henriques" />
+            </div>
+            <div class="form-field">
+              <label>Emblema (opcional)</label>
+              <input type="file" id="teamLogo" accept="image/*" />
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary">Criar Equipa</button>
+        </form>
+      </div>
+
+      <!-- Lista de Jogos para Atualização Rápida -->
+      <div class="card">
+        <h3>Gerir Jogos e Atualizar Resultados</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Liga</th>
+                <th>Jogo</th>
+                <th class="num">Casa</th>
+                <th class="num">Fora</th>
+                <th>Estado</th>
+                <th>Ações</th>
+              </tr>
+            </thead>
+            <tbody id="adminMatchesBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast"></div>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

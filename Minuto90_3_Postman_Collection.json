@@ -1,0 +1,63 @@
+{
+  "info": {
+    "name": "Minuto90+3 API — PCIII",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    },
+    {
+      "key": "token",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Auth - Login Admin",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"admin@minuto90.pt\",\n  \"password\": \"admin123\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Leagues - Listar Todas",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/leagues"
+      }
+    },
+    {
+      "name": "Teams - Listar Todas",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/teams"
+      }
+    },
+    {
+      "name": "Matches - Listar Jogos (Ao Vivo)",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/matches?status=live"
+      }
+    },
+    {
+      "name": "Players - Melhores Marcadores",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/players?sort=goals"
+      }
+    }
+  ]
+}

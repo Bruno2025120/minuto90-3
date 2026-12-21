@@ -1,0 +1,43 @@
+require('dotenv').config();
+const express = require('express');
+const cors = require('cors');
+const path = require('path');
+const connectDB = require('./config/db');
+const loggerMiddleware = require('./middlewares/loggerMiddleware');
+const { notFound, errorHandler } = require('./middlewares/errorMiddleware');
+
+const authRoutes = require('./routes/authRoutes');
+const leagueRoutes = require('./routes/leagueRoutes');
+const teamRoutes = require('./routes/teamRoutes');
+const matchRoutes = require('./routes/matchRoutes');
+const playerRoutes = require('./routes/playerRoutes');
+
+const app = express();
+
+// Ligar ao MongoDB Atlas
+connectDB();
+
+// Middlewares globais
+app.use(cors());
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
+app.use(loggerMiddleware);
+
+// Servir frontend estático a partir da pasta public/
+app.use(express.static(path.join(__dirname, 'public')));
+
+// Rotas da API REST
+app.use('/api/auth', authRoutes);
+app.use('/api/leagues', leagueRoutes);
+app.use('/api/teams', teamRoutes);
+app.use('/api/matches', matchRoutes);
+app.use('/api/players', playerRoutes);
+
+// Gestão de erros
+app.use('/api', notFound);
+app.use(errorHandler);
+
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => {
+  console.log(`[Minuto90+3] Servidor a correr em http://localhost:${PORT}`);
+});

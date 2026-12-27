@@ -1,0 +1,8 @@
+/* =========================================================
+   Minuto 90+3 — Match Center apenas na tela inicial
+   (Oculto automaticamente quando um clube está aberto)
+   ========================================================= */
+
+[data-m90-mc-hidden="1"] {
+  display: none !important;
+}

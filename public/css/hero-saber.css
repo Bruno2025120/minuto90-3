@@ -1,0 +1,35 @@
+﻿/* =========================================================
+   Minuto 90+3 — Borda Retangular Soft Neon Saber (1 onda)
+   ========================================================= */
+
+.hero-banner::before,
+.hero-banner::after,
+.hero-scanline {
+  content: none !important;
+  display: none !important;
+}
+
+.hero-banner {
+  position: relative;
+  overflow: hidden;
+  border-color: rgba(255, 23, 55, 0.2) !important;
+}
+
+.hero-banner .hero-content,
+.hero-banner .hero-brand-art {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-saber-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 3;
+}
+
+html[data-theme="light"] .hero-saber-canvas {
+  opacity: 0.65;
+}

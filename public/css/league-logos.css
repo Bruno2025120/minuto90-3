@@ -1,0 +1,100 @@
+/* =========================================================
+   Minuto 90+3 — Emblemas Oficiais das Ligas (v2)
+   - Premier League, Liga Portugal Betclic, La Liga
+   - Reconhece sufixos como (Espanha), (Inglaterra), (Portugal)
+   - Centra as barras de título das ligas no meio
+   ========================================================= */
+
+.m90-old-lg-ico,
+[data-m90-old-lg="1"] {
+  display: none !important;
+}
+
+.m90-league-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.55em;
+  height: 1.55em;
+  min-width: 22px;
+  min-height: 22px;
+  max-width: 42px;
+  max-height: 42px;
+  padding: 2px;
+  margin-right: 0.44em;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.38);
+  overflow: hidden;
+  flex-shrink: 0;
+  vertical-align: middle;
+  line-height: 0;
+}
+
+.m90-league-badge.is-flex-gap {
+  margin-right: 0;
+}
+
+.m90-league-badge > img.m90-league-logo {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  object-fit: contain !important;
+  border-radius: 3px;
+  background: transparent !important;
+  border: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+img.m90-league-logo-direct {
+  background: rgba(255, 255, 255, 0.96) !important;
+  border-radius: 6px !important;
+  padding: 2px !important;
+  object-fit: contain !important;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+  box-sizing: border-box !important;
+}
+
+/* Cabeçalhos de liga centrados no meio (não encostados ao canto) */
+.m90-league-header-centered {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  gap: 0.48em !important;
+}
+
+.m90-league-header-centered.is-full-bar {
+  width: 100% !important;
+}
+
+.m90-league-header-centered.is-flex-fill {
+  flex: 1 1 auto !important;
+}
+
+.m90-league-header-centered > .m90-league-badge,
+.m90-league-header-centered .m90-league-badge {
+  margin-right: 0 !important;
+}
+
+.m90-league-header-host {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+}
+
+html[data-theme="light"] .m90-league-badge,
+html[data-theme="light"] img.m90-league-logo-direct {
+  background: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.14);
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.12);
+}
+
+.m90-league-badge.is-missing {
+  display: none !important;
+}

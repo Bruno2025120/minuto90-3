@@ -1,0 +1,1066 @@
+﻿/* =========================================================
+   Minuto 90+3 — Avatares Instagram + Palco Broadcast Premium
+   - 100% autónomo (sem seguir o rato)
+   - Altura fixa + normalização automática de tamanho dos jogadores
+   - Base ancorada abaixo da borda (sem corte visível)
+   ========================================================= */
+
+@property --ps-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+/* Linhas clicáveis na tabela de plantel */
+#clubDetailSection tbody tr.player-row-clickable {
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+#clubDetailSection tbody tr.player-row-clickable:hover {
+  background: rgba(255, 255, 255, 0.05) !important;
+}
+
+html[data-theme="light"] #clubDetailSection tbody tr.player-row-clickable:hover {
+  background: rgba(15, 23, 42, 0.045) !important;
+}
+
+#clubDetailSection tbody tr.player-row-clickable.is-opening {
+  animation: psRowClickPulse 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes psRowClickPulse {
+  0%   { background: var(--club-glow, rgba(255, 23, 55, 0.28)); transform: scale(1); }
+  45%  { background: var(--club-glow, rgba(255, 23, 55, 0.36)); transform: scale(0.992); }
+  100% { background: transparent; transform: scale(1); }
+}
+
+/* Célula do jogador: avatar redondo em primeiro lugar */
+.player-name-cell {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.ig-avatar-ring {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  padding: 2.5px;
+  background: linear-gradient(135deg, var(--club-primary, #ff1737), var(--club-accent, #ff6b80));
+  box-shadow: 0 0 14px var(--club-glow, rgba(255, 23, 55, 0.35));
+  flex-shrink: 0;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease;
+}
+
+.ig-avatar-ring.coach-ring {
+  width: 68px;
+  height: 68px;
+  padding: 3px;
+  cursor: pointer;
+}
+
+tr.player-row-clickable:hover .ig-avatar-ring,
+.ig-avatar-ring.coach-ring:hover {
+  transform: scale(1.09);
+  box-shadow: 0 0 22px var(--club-primary, #ff1737);
+}
+
+.ig-avatar-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 28%, rgba(255, 255, 255, 0.16), #0d111a 78%);
+  border: 2px solid #090c14;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+html[data-theme="light"] .ig-avatar-inner {
+  background: radial-gradient(circle at 50% 28%, #ffffff, #dce3ef 82%);
+  border-color: #ffffff;
+}
+
+.ig-avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+}
+
+.ig-avatar-initials {
+  font-family: var(--font-tech, sans-serif);
+  font-weight: 800;
+  font-size: 0.92rem;
+  color: #ffffff;
+  letter-spacing: 0.04em;
+}
+
+html[data-theme="light"] .ig-avatar-initials {
+  color: #0f172a;
+}
+
+.player-name-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.16rem;
+  min-width: 0;
+}
+
+.player-name-top {
+  display: flex;
+  align-items: center;
+  gap: 0.48rem;
+  flex-wrap: wrap;
+}
+
+.player-shirt-chip {
+  font-family: var(--font-tech, sans-serif);
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 0.1rem 0.42rem;
+  border-radius: 6px;
+  background: var(--club-glow, rgba(255, 23, 55, 0.18));
+  border: 1px solid var(--club-border, rgba(255, 23, 55, 0.4));
+  color: #ffffff;
+}
+
+html[data-theme="light"] .player-shirt-chip {
+  color: #0f172a;
+}
+
+.player-subpos-label {
+  font-size: 0.74rem;
+  color: var(--muted, #94a3b8);
+  letter-spacing: 0.03em;
+}
+
+/* Mantém o visual discreto: "Ver mais ↗" */
+.player-open-hint {
+  font-size: 0.72rem;
+  color: var(--club-accent, #ff6b80);
+  opacity: 0;
+  transform: translateX(-4px);
+  transition: opacity 0.18s ease, transform 0.18s ease;
+  margin-left: 0.35rem;
+}
+
+tr.player-row-clickable:hover .player-open-hint {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* =========================================================
+   MODAL DE PERFIL DO JOGADOR — BORDA SABER + PALCO CINEMÁTICO
+   ========================================================= */
+#playerSpotlightModal {
+  position: fixed;
+  inset: 0;
+  z-index: 9800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  background:
+    radial-gradient(circle at 50% 45%, rgba(12, 16, 28, 0.66) 0%, rgba(2, 4, 9, 0.88) 100%);
+  backdrop-filter: blur(14px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.28s ease;
+}
+
+#playerSpotlightModal.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.ps-dialog {
+  position: relative;
+  width: min(900px, 100%);
+  padding: 2px;
+  border-radius: 26px;
+  background: conic-gradient(
+    from var(--ps-angle),
+    rgba(255, 255, 255, 0.08) 0deg,
+    var(--club-primary, #ff1737) 52deg,
+    var(--club-accent, #ff99aa) 84deg,
+    rgba(255, 255, 255, 0.06) 136deg,
+    rgba(255, 255, 255, 0.04) 220deg,
+    var(--club-primary, #ff1737) 292deg,
+    var(--club-accent, #ff99aa) 320deg,
+    rgba(255, 255, 255, 0.08) 360deg
+  );
+  box-shadow:
+    0 34px 96px rgba(0, 0, 0, 0.82),
+    0 0 42px var(--club-glow, rgba(255, 23, 55, 0.24));
+  transform: translateY(22px) scale(0.93);
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+  animation: psBorderSpin 7.5s linear infinite;
+}
+
+#playerSpotlightModal.open .ps-dialog {
+  transform: translateY(0) scale(1);
+}
+
+@keyframes psBorderSpin {
+  to { --ps-angle: 360deg; }
+}
+
+.ps-dialog-inner {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  border-radius: 24px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 22% 52%, var(--club-glow, rgba(255, 23, 55, 0.28)), transparent 54%),
+    radial-gradient(circle at 90% 10%, rgba(255, 255, 255, 0.055), transparent 44%),
+    linear-gradient(145deg, #0b0f1b 0%, #060811 58%, #04060c 100%);
+  color: #f8fafc;
+}
+
+html[data-theme="light"] .ps-dialog-inner {
+  background:
+    radial-gradient(circle at 22% 52%, var(--club-glow, rgba(255, 23, 55, 0.16)), transparent 54%),
+    linear-gradient(145deg, #ffffff 0%, #eef2f8 100%);
+  color: #0f172a;
+}
+
+.ps-sheen {
+  position: absolute;
+  inset: -30% -35%;
+  pointer-events: none;
+  z-index: 8;
+  background: linear-gradient(
+    112deg,
+    transparent 42%,
+    rgba(255, 255, 255, 0.03) 47%,
+    rgba(255, 255, 255, 0.11) 50%,
+    rgba(255, 255, 255, 0.02) 53%,
+    transparent 58%
+  );
+  transform: translateX(-70%);
+  animation: psSheenLoop 6s cubic-bezier(0.25, 0.85, 0.35, 1) infinite;
+}
+
+@keyframes psSheenLoop {
+  0%   { transform: translateX(-70%); opacity: 0; }
+  4%   { opacity: 1; }
+  24%  { transform: translateX(70%); opacity: 0; }
+  100% { transform: translateX(70%); opacity: 0; }
+}
+
+.ps-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 12;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(5, 8, 16, 0.62);
+  backdrop-filter: blur(8px);
+  color: #ffffff;
+  font-size: 1.05rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.18s ease, transform 0.22s ease, border-color 0.18s ease;
+}
+
+.ps-close:hover {
+  background: var(--club-primary, #ff1737);
+  border-color: var(--club-accent, #ffffff);
+  transform: scale(1.08) rotate(90deg);
+}
+
+/* Altura fixa no desktop para nunca mudar de tamanho entre jogadores */
+.ps-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 370px 1fr;
+  height: 468px;
+}
+
+/* =========================================================
+   PALCO ESQUERDO — FOCOS, ANÉIS HUD, FAÍSCAS & BASE ANCORADA
+   ========================================================= */
+.ps-stage {
+  position: relative;
+  width: 100%;
+  height: 468px;
+  overflow: hidden;
+  padding: 0;
+  background:
+    radial-gradient(circle at 50% 66%, var(--club-glow, rgba(255, 23, 55, 0.36)), transparent 62%),
+    linear-gradient(180deg, #0b101e 0%, #070a13 68%, #04060c 100%);
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+html[data-theme="light"] .ps-stage {
+  background:
+    radial-gradient(circle at 50% 66%, var(--club-glow, rgba(255, 23, 55, 0.2)), transparent 62%),
+    linear-gradient(180deg, #f1f5fb 0%, #e4eaf4 70%, #d8e1ee 100%);
+  border-right-color: rgba(15, 23, 42, 0.1);
+}
+
+.ps-stage-grid {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1px);
+  background-size: 22px 22px;
+  mask-image: radial-gradient(circle at 50% 54%, rgba(0, 0, 0, 0.72), transparent 76%);
+  opacity: 0.45;
+  animation: psGridBreath 8s ease-in-out infinite;
+}
+
+html[data-theme="light"] .ps-stage-grid {
+  background-image: radial-gradient(rgba(15, 23, 42, 0.14) 1px, transparent 1px);
+  opacity: 0.35;
+}
+
+@keyframes psGridBreath {
+  0%, 100% { opacity: 0.32; }
+  50%      { opacity: 0.56; }
+}
+
+.ps-beam {
+  position: absolute;
+  top: -22%;
+  width: 170px;
+  height: 150%;
+  z-index: 1;
+  pointer-events: none;
+  filter: blur(22px);
+  opacity: 0.32;
+  transform-origin: top center;
+  mix-blend-mode: screen;
+}
+
+html[data-theme="light"] .ps-beam {
+  mix-blend-mode: normal;
+  opacity: 0.2;
+}
+
+.ps-beam-a {
+  left: 6%;
+  background: linear-gradient(180deg, var(--club-primary, #ff1737) 0%, transparent 82%);
+  animation: psBeamSweepA 6.8s ease-in-out infinite;
+}
+
+.ps-beam-b {
+  right: 4%;
+  background: linear-gradient(180deg, var(--club-accent, #ff8da1) 0%, transparent 78%);
+  opacity: 0.22;
+  animation: psBeamSweepB 8.2s ease-in-out infinite;
+}
+
+@keyframes psBeamSweepA {
+  0%, 100% { transform: rotate(-18deg) translateX(-16px); opacity: 0.24; }
+  50%      { transform: rotate(8deg) translateX(26px); opacity: 0.42; }
+}
+
+@keyframes psBeamSweepB {
+  0%, 100% { transform: rotate(22deg) translateX(18px); opacity: 0.16; }
+  50%      { transform: rotate(-6deg) translateX(-22px); opacity: 0.32; }
+}
+
+.ps-aura {
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  bottom: 34px;
+  left: 50%;
+  margin-left: -140px;
+  border-radius: 50%;
+  z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(circle, var(--club-primary, #ff1737) 0%, transparent 70%);
+  filter: blur(34px);
+  opacity: 0.3;
+  animation: psAuraPulse 4.8s ease-in-out infinite;
+}
+
+@keyframes psAuraPulse {
+  0%, 100% { transform: scale(0.92); opacity: 0.24; }
+  50%      { transform: scale(1.16); opacity: 0.44; }
+}
+
+.ps-orbit-ring {
+  position: absolute;
+  top: 52%;
+  left: 50%;
+  width: 300px;
+  height: 300px;
+  margin-top: -150px;
+  margin-left: -150px;
+  border-radius: 50%;
+  z-index: 2;
+  pointer-events: none;
+  border: 1.5px solid rgba(255, 255, 255, 0.08);
+  border-top-color: var(--club-primary, #ff1737);
+  border-right-color: var(--club-accent, #ff99aa);
+  box-shadow: 0 0 24px var(--club-glow, rgba(255, 23, 55, 0.16));
+  opacity: 0.65;
+  animation: psOrbitCW 14s linear infinite;
+}
+
+.ps-orbit-ring-2 {
+  position: absolute;
+  top: 52%;
+  left: 50%;
+  width: 244px;
+  height: 244px;
+  margin-top: -122px;
+  margin-left: -122px;
+  border-radius: 50%;
+  z-index: 2;
+  pointer-events: none;
+  border: 1px dashed rgba(255, 255, 255, 0.2);
+  opacity: 0.5;
+  animation: psOrbitCCW 20s linear infinite;
+}
+
+html[data-theme="light"] .ps-orbit-ring {
+  border-color: rgba(15, 23, 42, 0.08);
+  border-top-color: var(--club-primary, #c8102e);
+  border-right-color: var(--club-accent, #e11d48);
+}
+
+html[data-theme="light"] .ps-orbit-ring-2 {
+  border-color: rgba(15, 23, 42, 0.18);
+}
+
+@keyframes psOrbitCW {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes psOrbitCCW {
+  from { transform: rotate(360deg); }
+  to   { transform: rotate(0deg); }
+}
+
+.ps-particles {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.ps-particles span {
+  position: absolute;
+  bottom: -10px;
+  border-radius: 50%;
+  background: var(--club-accent, #ffd0d8);
+  box-shadow: 0 0 8px var(--club-primary, #ff1737);
+  opacity: 0;
+  animation: psSparkRise linear infinite;
+}
+
+.ps-particles span:nth-child(1)  { left: 12%; width: 3px; height: 3px; animation-duration: 5.2s; animation-delay: 0.0s; --px: 14px; }
+.ps-particles span:nth-child(2)  { left: 24%; width: 4px; height: 4px; animation-duration: 6.4s; animation-delay: 1.4s; --px: -12px; }
+.ps-particles span:nth-child(3)  { left: 36%; width: 2.5px; height: 2.5px; animation-duration: 4.8s; animation-delay: 2.7s; --px: 10px; }
+.ps-particles span:nth-child(4)  { left: 48%; width: 3.5px; height: 3.5px; animation-duration: 5.9s; animation-delay: 0.8s; --px: -16px; }
+.ps-particles span:nth-child(5)  { left: 61%; width: 3px; height: 3px; animation-duration: 6.8s; animation-delay: 3.1s; --px: 18px; }
+.ps-particles span:nth-child(6)  { left: 73%; width: 4px; height: 4px; animation-duration: 5.4s; animation-delay: 1.9s; --px: -10px; }
+.ps-particles span:nth-child(7)  { left: 84%; width: 2.5px; height: 2.5px; animation-duration: 6.1s; animation-delay: 0.5s; --px: -14px; }
+.ps-particles span:nth-child(8)  { left: 18%; width: 2px; height: 2px; animation-duration: 7.2s; animation-delay: 4.0s; --px: 12px; }
+.ps-particles span:nth-child(9)  { left: 54%; width: 3px; height: 3px; animation-duration: 5.0s; animation-delay: 2.2s; --px: 16px; }
+.ps-particles span:nth-child(10) { left: 78%; width: 3.5px; height: 3.5px; animation-duration: 6.6s; animation-delay: 3.6s; --px: -18px; }
+
+@keyframes psSparkRise {
+  0%   { transform: translate3d(0, 0, 0) scale(0.7); opacity: 0; }
+  14%  { opacity: 0.78; }
+  75%  { opacity: 0.45; }
+  100% { transform: translate3d(var(--px, 12px), -360px, 0) scale(1.25); opacity: 0; }
+}
+
+.ps-bg-number {
+  position: absolute;
+  top: 12px;
+  left: 18px;
+  z-index: 3;
+  font-family: var(--font-tech, sans-serif);
+  font-size: 6.2rem;
+  font-weight: 900;
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+  color: transparent;
+  -webkit-text-stroke: 2px var(--club-primary, #ff1737);
+  filter: drop-shadow(0 0 18px var(--club-glow, rgba(255, 23, 55, 0.35)));
+  opacity: 0.42;
+  user-select: none;
+  pointer-events: none;
+  animation: psBgNumDrift 7s ease-in-out infinite;
+}
+
+html[data-theme="light"] .ps-bg-number {
+  opacity: 0.32;
+}
+
+@keyframes psBgNumDrift {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.34; }
+  50%      { transform: translate3d(10px, 5px, 0) scale(1.03); opacity: 0.54; }
+}
+
+.ps-bg-crest-wrap {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 6;
+  width: 52px;
+  height: 52px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35), 0 0 16px var(--club-glow, rgba(255, 23, 55, 0.22));
+  pointer-events: none;
+  animation: psCrestFloat 5.8s ease-in-out infinite;
+}
+
+html[data-theme="light"] .ps-bg-crest-wrap {
+  background: rgba(255, 255, 255, 0.72);
+  border-color: rgba(15, 23, 42, 0.12);
+}
+
+.ps-bg-crest {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+}
+
+@keyframes psCrestFloat {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  50%      { transform: translate3d(0, -5px, 0) rotate(-2.5deg); }
+}
+
+/* Camada 1: Entrada e transição lateral */
+.ps-photo-enter {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+}
+
+.ps-photo-enter.is-fallback {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ps-photo-enter.dir-open {
+  animation: psPlayerOpenIn 0.56s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.ps-photo-enter.dir-next {
+  animation: psPlayerSlideNext 0.44s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.ps-photo-enter.dir-prev {
+  animation: psPlayerSlidePrev 0.44s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes psPlayerOpenIn {
+  from { opacity: 0; transform: translate3d(0, 44px, 0) scale(0.92); filter: blur(4px); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0) scale(1); filter: blur(0); }
+}
+
+@keyframes psPlayerSlideNext {
+  from { opacity: 0; transform: translate3d(58px, 6px, 0) scale(0.95); filter: blur(3px); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0) scale(1); filter: blur(0); }
+}
+
+@keyframes psPlayerSlidePrev {
+  from { opacity: 0; transform: translate3d(-58px, 6px, 0) scale(0.95); filter: blur(3px); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0) scale(1); filter: blur(0); }
+}
+
+/* Camada 2: Posição e escala exatas calculadas por jogador via JS */
+.ps-photo-norm {
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
+  transition: opacity 0.14s ease;
+  pointer-events: none;
+}
+
+/* Camada 3: Animação autónoma contínua (amplitudes seguras para nunca descolar a base) */
+.ps-hero-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  object-fit: fill;
+  transform-origin: center bottom;
+  filter:
+    drop-shadow(0 -2px 16px var(--club-glow, rgba(255, 23, 55, 0.36)))
+    drop-shadow(0 18px 26px rgba(0, 0, 0, 0.65));
+  animation: psHeroMotion 5.6s ease-in-out infinite;
+  will-change: transform, filter;
+}
+
+@keyframes psHeroMotion {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1) rotate(0deg);
+    filter:
+      drop-shadow(0 -2px 14px var(--club-glow, rgba(255, 23, 55, 0.3)))
+      drop-shadow(0 18px 24px rgba(0, 0, 0, 0.62));
+  }
+  25% {
+    transform: translate3d(4px, -4px, 0) scale(1.016) rotate(0.45deg);
+    filter:
+      drop-shadow(-4px -4px 22px var(--club-glow, rgba(255, 23, 55, 0.52)))
+      drop-shadow(0 20px 28px rgba(0, 0, 0, 0.68));
+  }
+  50% {
+    transform: translate3d(0, -6px, 0) scale(1.022) rotate(0deg);
+    filter:
+      drop-shadow(0 -5px 26px var(--club-glow, rgba(255, 23, 55, 0.58)))
+      drop-shadow(0 22px 30px rgba(0, 0, 0, 0.72));
+  }
+  75% {
+    transform: translate3d(-4px, -3px, 0) scale(1.016) rotate(-0.45deg);
+    filter:
+      drop-shadow(4px -4px 22px var(--club-glow, rgba(255, 23, 55, 0.5)))
+      drop-shadow(0 20px 28px rgba(0, 0, 0, 0.68));
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1) rotate(0deg);
+    filter:
+      drop-shadow(0 -2px 14px var(--club-glow, rgba(255, 23, 55, 0.3)))
+      drop-shadow(0 18px 24px rgba(0, 0, 0, 0.62));
+  }
+}
+
+.ps-hero-fallback {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-tech, sans-serif);
+  font-size: 3.3rem;
+  font-weight: 800;
+  color: #ffffff;
+  background: linear-gradient(135deg, var(--club-primary, #ff1737), #0f172a);
+  border: 3px solid var(--club-accent, #ffffff);
+  box-shadow: 0 0 42px var(--club-glow, rgba(255, 23, 55, 0.52)), inset 0 0 24px rgba(255, 255, 255, 0.14);
+  animation: psFallbackPulse 4.6s ease-in-out infinite;
+}
+
+@keyframes psFallbackPulse {
+  0%, 100% { transform: scale(1) translateY(0); box-shadow: 0 0 34px var(--club-glow, rgba(255, 23, 55, 0.42)); }
+  50%      { transform: scale(1.045) translateY(-6px); box-shadow: 0 0 58px var(--club-glow, rgba(255, 23, 55, 0.68)); }
+}
+
+.ps-floor-fade {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 30px;
+  z-index: 5;
+  pointer-events: none;
+  background: linear-gradient(to top, rgba(4, 6, 12, 0.82) 0%, rgba(4, 6, 12, 0.25) 55%, transparent 100%);
+}
+
+html[data-theme="light"] .ps-floor-fade {
+  background: linear-gradient(to top, rgba(216, 225, 238, 0.85) 0%, rgba(216, 225, 238, 0.22) 55%, transparent 100%);
+}
+
+.ps-floor-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2.5px;
+  z-index: 6;
+  pointer-events: none;
+  overflow: hidden;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--club-primary, #ff1737) 25%,
+    var(--club-accent, #ffffff) 50%,
+    var(--club-primary, #ff1737) 75%,
+    transparent 100%
+  );
+  box-shadow: 0 0 18px var(--club-primary, #ff1737);
+}
+
+.ps-floor-line::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 38%;
+  left: -40%;
+  background: linear-gradient(90deg, transparent, #ffffff, transparent);
+  animation: psHorizonPulse 3.6s ease-in-out infinite;
+}
+
+@keyframes psHorizonPulse {
+  0%   { left: -40%; }
+  100% { left: 105%; }
+}
+
+/* =========================================================
+   PAINEL DIREITO — INFORMAÇÕES E ESTATÍSTICAS
+   ========================================================= */
+.ps-info {
+  height: 468px;
+  overflow-y: auto;
+  padding: 2rem 2.1rem 1.6rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.15rem;
+}
+
+.ps-info.ps-info-compact {
+  justify-content: center;
+}
+
+.ps-info.dir-open .ps-head-block {
+  animation: psInfoInUp 0.44s cubic-bezier(0.22, 1, 0.36, 1) 0.06s both;
+}
+
+.ps-info.dir-next .ps-head-block {
+  animation: psInfoInNext 0.36s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.ps-info.dir-prev .ps-head-block {
+  animation: psInfoInPrev 0.36s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes psInfoInUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes psInfoInNext {
+  from { opacity: 0; transform: translateX(26px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes psInfoInPrev {
+  from { opacity: 0; transform: translateX(-26px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+.ps-club-line {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--club-accent, #f8fafc);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.ps-club-line img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.ps-name {
+  font-size: clamp(1.55rem, 2.8vw, 2.2rem);
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 0.35rem 0 0.52rem;
+  letter-spacing: -0.02em;
+}
+
+.ps-name-bar {
+  position: relative;
+  height: 2px;
+  width: 110px;
+  border-radius: 99px;
+  margin-bottom: 0.78rem;
+  overflow: hidden;
+  background: linear-gradient(90deg, var(--club-primary, #ff1737), var(--club-accent, #ff8598), transparent);
+}
+
+.ps-name-bar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  left: -45%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.9), transparent);
+  animation: psHorizonPulse 3.2s ease-in-out infinite;
+}
+
+.ps-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.ps-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.3rem 0.78rem;
+  border-radius: 999px;
+  font-size: 0.77rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  background: linear-gradient(135deg, var(--club-primary, #ff1737), var(--club-accent, #ff5f78));
+  color: var(--club-on-primary, #ffffff);
+  box-shadow: 0 0 18px var(--club-glow, rgba(255, 23, 55, 0.34));
+}
+
+.ps-badge.outline {
+  background: rgba(255, 255, 255, 0.06);
+  color: inherit;
+  border: 1px solid var(--club-border, rgba(255, 255, 255, 0.2));
+  box-shadow: none;
+}
+
+html[data-theme="light"] .ps-badge.outline {
+  background: rgba(15, 23, 42, 0.04);
+  border-color: rgba(15, 23, 42, 0.14);
+}
+
+.ps-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.ps-stats[data-count="1"] {
+  grid-template-columns: 1fr;
+}
+
+.ps-stats[data-count="3"] .ps-stat:last-child {
+  grid-column: 1 / -1;
+}
+
+.ps-stat {
+  position: relative;
+  overflow: hidden;
+  padding: 0.9rem 1.05rem;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+  animation: psStatReveal 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.ps-stat::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 34px;
+  height: 2px;
+  background: var(--club-primary, #ff1737);
+  opacity: 0.72;
+}
+
+.ps-stat:nth-child(1) { animation-delay: 0.07s; }
+.ps-stat:nth-child(2) { animation-delay: 0.12s; }
+.ps-stat:nth-child(3) { animation-delay: 0.17s; }
+.ps-stat:nth-child(4) { animation-delay: 0.22s; }
+
+.ps-stat:hover {
+  transform: translateY(-2px);
+  border-color: var(--club-border, rgba(255, 23, 55, 0.42));
+  background: rgba(255, 255, 255, 0.065);
+}
+
+@keyframes psStatReveal {
+  from { opacity: 0; transform: translateY(14px) scale(0.97); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+html[data-theme="light"] .ps-stat {
+  background: rgba(15, 23, 42, 0.035);
+  border-color: rgba(15, 23, 42, 0.1);
+}
+
+.ps-stat span {
+  display: block;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--muted, #94a3b8);
+  margin-bottom: 0.28rem;
+}
+
+.ps-stat strong {
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.ps-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-top: 0.72rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+html[data-theme="light"] .ps-nav {
+  border-top-color: rgba(15, 23, 42, 0.1);
+}
+
+.ps-nav-btn {
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+  border: 1px solid var(--club-border, rgba(255, 255, 255, 0.2));
+  background: rgba(255, 255, 255, 0.06);
+  color: inherit;
+  font-weight: 700;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: background 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.ps-nav-btn:hover {
+  background: var(--club-primary, #ff1737);
+  color: var(--club-on-primary, #ffffff);
+  box-shadow: 0 0 18px var(--club-glow, rgba(255, 23, 55, 0.35));
+  transform: translateY(-1px);
+}
+
+.ps-counter {
+  font-size: 0.78rem;
+  color: var(--muted, #94a3b8);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Utilitários para esconder colunas/campos vazios */
+.col-empty-hidden,
+.m90-empty-hidden {
+  display: none !important;
+}
+
+.cell-empty-dash {
+  color: var(--muted, #64748b);
+  opacity: 0.45;
+  font-weight: 500;
+  user-select: none;
+}
+
+/* =========================================================
+   RESPONSIVO (Telemóvel)
+   ========================================================= */
+@media (max-width: 720px) {
+  .ps-grid {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  .ps-stage {
+    height: 315px;
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .ps-orbit-ring {
+    width: 240px;
+    height: 240px;
+    margin-top: -120px;
+    margin-left: -120px;
+  }
+
+  .ps-orbit-ring-2 {
+    width: 196px;
+    height: 196px;
+    margin-top: -98px;
+    margin-left: -98px;
+  }
+
+  .ps-bg-number {
+    font-size: 4.5rem;
+  }
+
+  .ps-bg-crest-wrap {
+    top: 14px;
+    right: 62px;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+  }
+
+  .ps-bg-crest {
+    width: 26px;
+    height: 26px;
+  }
+
+  .ps-hero-fallback {
+    width: 140px;
+    height: 140px;
+    font-size: 2.7rem;
+  }
+
+  .ps-info {
+    height: auto;
+    padding: 1.35rem;
+    gap: 1.05rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ps-dialog,
+  .ps-stage-grid,
+  .ps-beam,
+  .ps-aura,
+  .ps-orbit-ring,
+  .ps-orbit-ring-2,
+  .ps-particles span,
+  .ps-bg-number,
+  .ps-bg-crest-wrap,
+  .ps-photo-enter,
+  .ps-photo-norm,
+  .ps-hero-photo,
+  .ps-hero-fallback,
+  .ps-floor-line::after,
+  .ps-name-bar::after,
+  .ps-sheen,
+  .ps-stat,
+  .ps-head-block {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Navegacao fixa e quatro campos — 27/12/2026 */
+#playerSpotlightModal .ps-info {box-sizing:border-box; min-height:0; overflow:hidden; padding: 1.15rem 1.4rem; gap:.65rem; justify-content: flex-start;}
+#playerSpotlightModal .ps-head-block {flex:0 0 auto;}
+#playerSpotlightModal .ps-stat-scroll {flex:1 1 auto; min-height:0; overflow-y:auto;}
+#playerSpotlightModal .ps-stat {padding:.6rem .8rem;}
+#playerSpotlightModal .ps-nav {flex:0 0 auto; margin-top:auto; padding-top:.45rem;}
+#playerSpotlightModal .ps-dialog {max-height:calc(100vh - 2.5rem);}
+#playerSpotlightModal .ps-dialog-inner {max-height:calc(100vh - 2.75rem);}
+#playerSpotlightModal .ps-grid, #playerSpotlightModal .ps-stage, #playerSpotlightModal .ps-info {height:min(468px,calc(100vh - 2.75rem));}
+@media (max-width:720px) {
+ #playerSpotlightModal .ps-grid {height:min(680px,calc(100vh - 2.75rem));grid-template-rows:minmax(0, 36%) minmax(0,1fr);}
+ #playerSpotlightModal .ps-stage,#playerSpotlightModal .ps-info {height:100%; min-height:0;}
+ #playerSpotlightModal .ps-info {padding:.75rem;gap:.45rem;}
+ #playerSpotlightModal .ps-name {font-size:clamp(1.2rem,4vw,2rem);}
+ #playerSpotlightModal .ps-nav-btn {padding:.4rem .6rem;}
+}

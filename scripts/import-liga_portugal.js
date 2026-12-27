@@ -1,0 +1,14 @@
+require('dotenv').config();
+const mongoose=require('mongoose'), Team=require('../models/Team'), Player=require('../models/Player'), fs=require('fs'),path=require('path');
+const data=require('./import-liga_portugal.json');
+const key=s=>String(s||'').toLowerCase().replace(/ø/g,'o').replace(/ł/g,'l').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g,'');
+const apply=process.argv.includes('--apply'), selected=process.argv.find(a=>a.startsWith('--team='))?.split('=')[1];
+(async()=>{if(selected&&!data[selected])throw Error('Equipa invalida');if(!process.env.MONGO_URI)throw Error('MONGO_URI ausente');await mongoose.connect(process.env.MONGO_URI);const plans=[];
+for(const [code,info] of Object.entries(data)){if(selected&&selected!==code)continue;
+let teams=code==='GIL'?await Team.find({name:/^Gil Vicente(?: FC)?$/i}):await Team.find({shortName:code});if(teams.length!==1){if(code==='GIL'&&!teams.length){console.log('GIL: ignorado, Gil Vicente nao existe. Clube ainda nao criado.');continue;}throw Error('Equipa ausente ou ambigua: '+code);}const team=teams[0];const old=info.players?await Player.find({teamId:team._id}):[];const items=[],used=new Set();
+for(const p of info.players||[]){const matches=old.filter(o=>key(o.name)===key(p.name));if(matches.length>1)throw Error('Nome ambiguo: '+p.name);const doc=matches[0];if(doc&&used.has(String(doc._id)))throw Error('Duplicado: '+p.name);if(doc)used.add(String(doc._id));const update={...p};if(doc){delete update.name;for(const k of Object.keys(update))if(update[k]===null||update[k]==='')delete update[k];}await new Player({...update,name:p.name,teamId:team._id}).validate();items.push({doc,update});}
+const coach={...info.coach};if(!coach.photoUrl&&key(team.coach?.name)===key(coach.name)&&team.coach?.photoUrl)coach.photoUrl=team.coach.photoUrl; if(key(team.coach?.name)===key(coach.name))for(const k of ['age','height','marketValue'])if(coach[k]==null||coach[k]==='')coach[k]=team.coach[k];team.coach=coach;await team.validate();
+for(const p of [...(info.players||[]),coach])if(p.photoUrl && (p!==coach||info.coach.photoUrl)){const f=path.join(__dirname,'..','public',p.photoUrl.replace(/^\//,''));if(!fs.existsSync(f))throw Error('Foto ausente: '+f);}
+console.log(code+': '+items.filter(i=>i.doc).length+' atualizados, '+items.filter(i=>!i.doc).length+' novos, '+old.filter(o=>!used.has(String(o._id))).length+' preservados; treinador '+coach.name);plans.push({team,items});}
+if(!apply){console.log('SIMULACAO: base de dados intacta.');return;}for(const {team,items} of plans){for(const {doc,update} of items){if(doc)await Player.updateOne({_id:doc._id},{$set:update},{runValidators:true});else await Player.create({...update,teamId:team._id});}await team.save();console.log('OK: '+team.name);}
+})().catch(e=>{console.error(e.message);process.exitCode=1;}).finally(()=>mongoose.disconnect());

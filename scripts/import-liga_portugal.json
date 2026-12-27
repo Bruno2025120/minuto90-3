@@ -1,0 +1,1773 @@
+{
+  "FCP": {
+    "name": "FC Porto",
+    "coach": {
+      "name": "Francesco Farioli",
+      "age": 37,
+      "height": null,
+      "marketValue": ""
+    },
+    "players": [
+      {
+        "name": "Cláudio Ramos",
+        "number": 14,
+        "age": 35,
+        "height": 183,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€270K"
+      },
+      {
+        "name": "João Costa",
+        "number": 24,
+        "age": 30,
+        "height": 185,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€580K"
+      },
+      {
+        "name": "João Afonso",
+        "number": 50,
+        "age": 19,
+        "height": 187,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€1.6M"
+      },
+      {
+        "name": "Diogo Costa",
+        "number": 99,
+        "age": 27,
+        "height": null,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€41M",
+        "photoUrl": "/uploads/players/fc-porto/diogo-costa.png"
+      },
+      {
+        "name": "Alberto Costa",
+        "number": 20,
+        "age": 23,
+        "height": 186,
+        "position": "Defesa",
+        "detailedPosition": "DD",
+        "marketValue": "€21M",
+        "photoUrl": "/uploads/players/fc-porto/alberto-costa.png"
+      },
+      {
+        "name": "Martim Fernandes",
+        "number": 52,
+        "age": 20,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DD, DE",
+        "marketValue": "€16M"
+      },
+      {
+        "name": "Jakub Kiwior",
+        "number": 4,
+        "age": 26,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DC, DE",
+        "marketValue": "€41M",
+        "photoUrl": "/uploads/players/fc-porto/jakub-kiwior.png"
+      },
+      {
+        "name": "Jan Bednarek",
+        "number": 5,
+        "age": 30,
+        "height": 189,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€8.1M",
+        "photoUrl": "/uploads/players/fc-porto/jan-bednarek.png"
+      },
+      {
+        "name": "Chris Smalling",
+        "number": 6,
+        "age": 37,
+        "height": 194,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€560K"
+      },
+      {
+        "name": "Nehuén Pérez",
+        "number": 18,
+        "age": 26,
+        "height": 184,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€12M",
+        "photoUrl": "/uploads/players/fc-porto/nehuen-perez.png"
+      },
+      {
+        "name": "Dominik Prpić",
+        "number": 21,
+        "age": 22,
+        "height": 188,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€4M"
+      },
+      {
+        "name": "Zaidu Sanusi",
+        "number": 12,
+        "age": 29,
+        "height": 182,
+        "position": "Defesa",
+        "detailedPosition": "DE",
+        "marketValue": "€1.7M"
+      },
+      {
+        "name": "Francisco Moura",
+        "number": 74,
+        "age": 27,
+        "height": 182,
+        "position": "Defesa",
+        "detailedPosition": "DE",
+        "marketValue": "€6.4M"
+      },
+      {
+        "name": "Souza",
+        "number": 33,
+        "age": 20,
+        "height": 180,
+        "position": "Defesa",
+        "detailedPosition": "ADE",
+        "marketValue": "",
+        "photoUrl": "/uploads/players/fc-porto/souza.png"
+      },
+      {
+        "name": "In-Beom Hwang",
+        "number": 16,
+        "age": 30,
+        "height": 177,
+        "position": "Médio",
+        "detailedPosition": "MDC, MC, MOC",
+        "marketValue": "€4.9M"
+      },
+      {
+        "name": "Victor Froholdt",
+        "number": 8,
+        "age": 20,
+        "height": 175,
+        "position": "Médio",
+        "detailedPosition": "MC, MOC",
+        "marketValue": "€64M",
+        "photoUrl": "/uploads/players/fc-porto/victor-froholdt.png"
+      },
+      {
+        "name": "Gabriel Veiga",
+        "number": 10,
+        "age": 24,
+        "height": 184,
+        "position": "Médio",
+        "detailedPosition": "MC, MOC",
+        "marketValue": "€39M"
+      },
+      {
+        "name": "Pablo Rosario",
+        "number": 13,
+        "age": 29,
+        "height": null,
+        "position": "Médio",
+        "detailedPosition": "MC, DC, MDC",
+        "marketValue": "€9.4M",
+        "photoUrl": "/uploads/players/fc-porto/pablo-rosario.png"
+      },
+      {
+        "name": "Alan Varela",
+        "number": 22,
+        "age": 25,
+        "height": 177,
+        "position": "Médio",
+        "detailedPosition": "MC, MDC",
+        "marketValue": "€31M",
+        "photoUrl": "/uploads/players/fc-porto/alan-varela.png"
+      },
+      {
+        "name": "Seko Fofana",
+        "number": 42,
+        "age": 31,
+        "height": null,
+        "position": "Médio",
+        "detailedPosition": "MC, MDC",
+        "marketValue": "€5M",
+        "photoUrl": "/uploads/players/fc-porto/seko-fofana.png"
+      },
+      {
+        "name": "Vasco Sousa",
+        "number": 15,
+        "age": 23,
+        "height": 164,
+        "position": "Médio",
+        "detailedPosition": "MOC",
+        "marketValue": "€1.8M"
+      },
+      {
+        "name": "Gabriel Mec",
+        "number": 37,
+        "age": 18,
+        "height": 173,
+        "position": "Médio",
+        "detailedPosition": "MOC, EE, MC, ED",
+        "marketValue": ""
+      },
+      {
+        "name": "Cardoso Varela",
+        "number": null,
+        "age": 18,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "ED",
+        "marketValue": ""
+      },
+      {
+        "name": "William Gomes",
+        "number": 7,
+        "age": 20,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "ED",
+        "marketValue": "€36M",
+        "photoUrl": "/uploads/players/fc-porto/william-gomes.png"
+      },
+      {
+        "name": "Pepê",
+        "number": 11,
+        "age": 29,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "ED, EE",
+        "marketValue": "€13M",
+        "photoUrl": "/uploads/players/fc-porto/pepe.png"
+      },
+      {
+        "name": "Borja Sainz",
+        "number": 17,
+        "age": 25,
+        "height": 178,
+        "position": "Avançado",
+        "detailedPosition": "EE, ED",
+        "marketValue": "€23M",
+        "photoUrl": "/uploads/players/fc-porto/borja-sainz.png"
+      },
+      {
+        "name": "Duarte Cunha",
+        "number": 57,
+        "age": 18,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "EE",
+        "marketValue": "€1.7M"
+      },
+      {
+        "name": "Oskar Pietuszewski",
+        "number": 77,
+        "age": 18,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "EE",
+        "marketValue": "€27M",
+        "photoUrl": "/uploads/players/fc-porto/oskar-pietuszewski.png"
+      },
+      {
+        "name": "Samuel Aghehowa",
+        "number": 9,
+        "age": 22,
+        "height": 193,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": "€41M"
+      },
+      {
+        "name": "André Silva",
+        "number": 19,
+        "age": 31,
+        "height": 185,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": "€2.3M",
+        "photoUrl": "/uploads/players/fc-porto/andre-silva.png"
+      },
+      {
+        "name": "Santiago Giménez",
+        "number": 29,
+        "age": 25,
+        "height": 182,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": "€19M",
+        "photoUrl": "/uploads/players/fc-porto/santiago-gimenez.png"
+      }
+    ]
+  },
+  "SLB": {
+    "name": "Benfica",
+    "coach": {
+      "name": "Marco Silva",
+      "age": 49,
+      "height": null,
+      "marketValue": ""
+    },
+    "players": [
+      {
+        "name": "Anatoliy Trubin",
+        "number": 1,
+        "age": 25,
+        "height": 199,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€19M",
+        "photoUrl": "/uploads/players/benfica/anatoliy-trubin.png"
+      },
+      {
+        "name": "Samuel Soares",
+        "number": 24,
+        "age": 24,
+        "height": 190,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€11M",
+        "photoUrl": "/uploads/players/benfica/samuel-soares.png"
+      },
+      {
+        "name": "Alexander Bah",
+        "number": 6,
+        "age": 29,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DD",
+        "marketValue": "€11M",
+        "photoUrl": "/uploads/players/benfica/alexander-bah.png"
+      },
+      {
+        "name": "Daniel Banjaqui",
+        "number": 58,
+        "age": 18,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DD, MD",
+        "marketValue": ""
+      },
+      {
+        "name": "Clément Lenglet",
+        "number": 2,
+        "age": 31,
+        "height": 186,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€2.1M",
+        "photoUrl": "/uploads/players/benfica/clement-lenglet.png"
+      },
+      {
+        "name": "Alessandro Circati",
+        "number": 3,
+        "age": 23,
+        "height": 191,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€21M",
+        "photoUrl": "/uploads/players/benfica/alessandro-circati.png"
+      },
+      {
+        "name": "Gabriel Índio",
+        "number": 33,
+        "age": 18,
+        "height": 185,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": ""
+      },
+      {
+        "name": "Tomás Araújo",
+        "number": 44,
+        "age": 24,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€40M",
+        "photoUrl": "/uploads/players/benfica/tomas-araujo.png"
+      },
+      {
+        "name": "Samuel Dahl",
+        "number": 26,
+        "age": 23,
+        "height": 185,
+        "position": "Defesa",
+        "detailedPosition": "DE",
+        "marketValue": "€17M",
+        "photoUrl": "/uploads/players/benfica/samuel-dahl.png"
+      },
+      {
+        "name": "Souffian El Karouani",
+        "number": 34,
+        "age": 26,
+        "height": 178,
+        "position": "Defesa",
+        "detailedPosition": "DE",
+        "marketValue": "€17M"
+      },
+      {
+        "name": "Enzo Barrenechea",
+        "number": 5,
+        "age": 25,
+        "height": 186,
+        "position": "Médio",
+        "detailedPosition": "MDC",
+        "marketValue": "€15M",
+        "photoUrl": "/uploads/players/benfica/enzo-barrenechea.png"
+      },
+      {
+        "name": "Fredrik Aursnes",
+        "number": 8,
+        "age": 31,
+        "height": null,
+        "position": "Médio",
+        "detailedPosition": "MDC, MC, DD, ED",
+        "marketValue": "€15M",
+        "photoUrl": "/uploads/players/benfica/fredrik-aursnes.png"
+      },
+      {
+        "name": "Manu Silva",
+        "number": 16,
+        "age": 25,
+        "height": 189,
+        "position": "Médio",
+        "detailedPosition": "MDC",
+        "marketValue": "€5.6M"
+      },
+      {
+        "name": "Leandro Barreiro",
+        "number": 18,
+        "age": 26,
+        "height": 170,
+        "position": "Médio",
+        "detailedPosition": "MDC, MOC",
+        "marketValue": "€22M",
+        "photoUrl": "/uploads/players/benfica/leandro-barreiro.png"
+      },
+      {
+        "name": "João Palhinha",
+        "number": 36,
+        "age": 31,
+        "height": 190,
+        "position": "Médio",
+        "detailedPosition": "MDC, DC, MC",
+        "marketValue": "€15M",
+        "photoUrl": "/uploads/players/benfica/joao-palhinha.png"
+      },
+      {
+        "name": "Miguel Figueiredo",
+        "number": 73,
+        "age": 18,
+        "height": null,
+        "position": "Médio",
+        "detailedPosition": "MC",
+        "marketValue": "€1.7M"
+      },
+      {
+        "name": "José Neto",
+        "number": 62,
+        "age": 18,
+        "height": null,
+        "position": "Médio",
+        "detailedPosition": "ME, DE",
+        "marketValue": "€3M"
+      },
+      {
+        "name": "Georgiy Sudakov",
+        "number": 10,
+        "age": 24,
+        "height": null,
+        "position": "Médio",
+        "detailedPosition": "MOC, EE, MDC, MC, ME",
+        "marketValue": "€26M"
+      },
+      {
+        "name": "Jakub Kamiński",
+        "number": 13,
+        "age": 24,
+        "height": null,
+        "position": "Médio",
+        "detailedPosition": "MOC, EE, MC, ME, MDC, ADD",
+        "marketValue": "€17M",
+        "photoUrl": "/uploads/players/benfica/jakub-kaminski.png"
+      },
+      {
+        "name": "Claudio Echeverri",
+        "number": 30,
+        "age": 20,
+        "height": 170,
+        "position": "Médio",
+        "detailedPosition": "MOC, PL",
+        "marketValue": "€17M",
+        "photoUrl": "/uploads/players/benfica/claudio-echeverri.png"
+      },
+      {
+        "name": "Dodi Lukébakio",
+        "number": 11,
+        "age": 29,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "ED",
+        "marketValue": "€16M",
+        "photoUrl": "/uploads/players/benfica/dodi-lukebakio.png"
+      },
+      {
+        "name": "Gianluca Prestianni",
+        "number": 25,
+        "age": 20,
+        "height": 165,
+        "position": "Avançado",
+        "detailedPosition": "ED, EE, MOC, ME",
+        "marketValue": "€47M",
+        "photoUrl": "/uploads/players/benfica/gianluca-prestianni.png"
+      },
+      {
+        "name": "Rafa Silva",
+        "number": 27,
+        "age": 33,
+        "height": 170,
+        "position": "Avançado",
+        "detailedPosition": "ED, MOC, EE",
+        "marketValue": "€2M",
+        "photoUrl": "/uploads/players/benfica/rafa-silva.png"
+      },
+      {
+        "name": "Gonçalo Moreira",
+        "number": 77,
+        "age": 20,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "ED, MC",
+        "marketValue": "€1.9M"
+      },
+      {
+        "name": "Andreas Schjelderup",
+        "number": 21,
+        "age": 22,
+        "height": 176,
+        "position": "Avançado",
+        "detailedPosition": "EE, ED",
+        "marketValue": "€39M",
+        "photoUrl": "/uploads/players/benfica/andreas-schjelderup.png"
+      },
+      {
+        "name": "Anisse Saidi",
+        "number": null,
+        "age": 18,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": "€500K"
+      },
+      {
+        "name": "Vangelis Pavlidis",
+        "number": 14,
+        "age": 28,
+        "height": 180,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": "€39M",
+        "photoUrl": "/uploads/players/benfica/vangelis-pavlidis.png"
+      },
+      {
+        "name": "Jhon Durán",
+        "number": 22,
+        "age": 23,
+        "height": 185,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": "€18M",
+        "photoUrl": "/uploads/players/benfica/jhon-duran.png"
+      },
+      {
+        "name": "Anísio Cabral",
+        "number": 72,
+        "age": 18,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": ""
+      }
+    ]
+  },
+  "SCP": {
+    "name": "Sporting CP",
+    "coach": {
+      "name": "Paulo Fonseca",
+      "age": 53,
+      "height": null,
+      "marketValue": ""
+    },
+    "players": [
+      {
+        "name": "Rui Silva",
+        "number": 1,
+        "age": 32,
+        "height": 189,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€3.3M",
+        "photoUrl": "/uploads/players/sporting-cp/rui-silva.png"
+      },
+      {
+        "name": "Kaique Pereira",
+        "number": 30,
+        "age": 23,
+        "height": 190,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€4.8M",
+        "photoUrl": "/uploads/players/sporting-cp/kaique-pereira.png"
+      },
+      {
+        "name": "Diego Callai",
+        "number": 41,
+        "age": 22,
+        "height": 190,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€1.5M"
+      },
+      {
+        "name": "Georgios Vagiannidis",
+        "number": 13,
+        "age": 25,
+        "height": 182,
+        "position": "Defesa",
+        "detailedPosition": "DD",
+        "marketValue": "€6.1M",
+        "photoUrl": "/uploads/players/sporting-cp/georgios-vagiannidis.png"
+      },
+      {
+        "name": "Iván Fresneda",
+        "number": 22,
+        "age": 22,
+        "height": 183,
+        "position": "Defesa",
+        "detailedPosition": "DD, DE, DC",
+        "marketValue": "€21M",
+        "photoUrl": "/uploads/players/sporting-cp/ivan-fresneda.png"
+      },
+      {
+        "name": "Rodrigo Dias",
+        "number": 50,
+        "age": 21,
+        "height": 179,
+        "position": "Defesa",
+        "detailedPosition": "DD, DE, MD",
+        "marketValue": "€1.3M"
+      },
+      {
+        "name": "Salvador Blopa",
+        "number": 70,
+        "age": 19,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DD",
+        "marketValue": "€2.2M"
+      },
+      {
+        "name": "Zeno Debast",
+        "number": 6,
+        "age": 23,
+        "height": 191,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€26M",
+        "photoUrl": "/uploads/players/sporting-cp/zeno-debast.png"
+      },
+      {
+        "name": "Gonçalo Inácio",
+        "number": 25,
+        "age": 25,
+        "height": 186,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€39M",
+        "photoUrl": "/uploads/players/sporting-cp/goncalo-inacio.png"
+      },
+      {
+        "name": "Ibrahima Ba",
+        "number": 55,
+        "age": 21,
+        "height": 186,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€17M"
+      },
+      {
+        "name": "Eduardo Quaresma",
+        "number": 72,
+        "age": 24,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DC, DD",
+        "marketValue": "€17M",
+        "photoUrl": "/uploads/players/sporting-cp/eduardo-quaresma.png"
+      },
+      {
+        "name": "Eduardo Felicíssimo",
+        "number": 73,
+        "age": 19,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DC, MDC, MC",
+        "marketValue": "€2.1M"
+      },
+      {
+        "name": "Moncef Zekri",
+        "number": 18,
+        "age": 18,
+        "height": 171,
+        "position": "Defesa",
+        "detailedPosition": "DE, EE",
+        "marketValue": "€5.1M"
+      },
+      {
+        "name": "Maxi Araújo",
+        "number": 20,
+        "age": 26,
+        "height": 179,
+        "position": "Defesa",
+        "detailedPosition": "DE, ME, EE, ADE",
+        "marketValue": "€41M"
+      },
+      {
+        "name": "Nuno Santos",
+        "number": 11,
+        "age": 31,
+        "height": 176,
+        "position": "Defesa",
+        "detailedPosition": "DE",
+        "marketValue": "€1.1M"
+      },
+      {
+        "name": "Sotiris Alexandropoulos",
+        "number": null,
+        "age": 25,
+        "height": null,
+        "position": "Médio",
+        "detailedPosition": "MDC",
+        "marketValue": "€760K"
+      },
+      {
+        "name": "Silas Andersen",
+        "number": 4,
+        "age": 22,
+        "height": 190,
+        "position": "Médio",
+        "detailedPosition": "MDC, MC",
+        "marketValue": "€9M",
+        "photoUrl": "/uploads/players/sporting-cp/silas-andersen.png"
+      },
+      {
+        "name": "Sergi Altimira",
+        "number": 5,
+        "age": 25,
+        "height": 188,
+        "position": "Médio",
+        "detailedPosition": "MDC, MC",
+        "marketValue": "€25M",
+        "photoUrl": "/uploads/players/sporting-cp/sergi-altimira.png"
+      },
+      {
+        "name": "João Simões",
+        "number": 8,
+        "age": 19,
+        "height": 175,
+        "position": "Médio",
+        "detailedPosition": "MDC, MC",
+        "marketValue": "€19M"
+      },
+      {
+        "name": "Pedro Lima",
+        "number": 21,
+        "age": 23,
+        "height": 185,
+        "position": "Médio",
+        "detailedPosition": "MC, MOC",
+        "marketValue": "€2.3M"
+      },
+      {
+        "name": "Issa Doumbia",
+        "number": 77,
+        "age": 23,
+        "height": 187,
+        "position": "Médio",
+        "detailedPosition": "MC, MDC, MOC",
+        "marketValue": "€24M",
+        "photoUrl": "/uploads/players/sporting-cp/issa-doumbia.png"
+      },
+      {
+        "name": "Nestory Irankunda",
+        "number": 19,
+        "age": 20,
+        "height": 175,
+        "position": "Médio",
+        "detailedPosition": "MD, EE, ME, PL, MOC",
+        "marketValue": "€19M",
+        "photoUrl": "/uploads/players/sporting-cp/nestory-irankunda.png"
+      },
+      {
+        "name": "Geny Catamo",
+        "number": 10,
+        "age": 25,
+        "height": 174,
+        "position": "Avançado",
+        "detailedPosition": "ED, ADD",
+        "marketValue": "€39M",
+        "photoUrl": "/uploads/players/sporting-cp/geny-catamo.png"
+      },
+      {
+        "name": "Rodrigo Zalazar",
+        "number": 17,
+        "age": 27,
+        "height": 178,
+        "position": "Avançado",
+        "detailedPosition": "ED, MOC, PL",
+        "marketValue": "€33M",
+        "photoUrl": "/uploads/players/sporting-cp/rodrigo-zalazar.png"
+      },
+      {
+        "name": "Delcio Aurelio",
+        "number": null,
+        "age": 19,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "Avançado",
+        "marketValue": ""
+      },
+      {
+        "name": "Jesse Derry",
+        "number": 28,
+        "age": 19,
+        "height": 188,
+        "position": "Avançado",
+        "detailedPosition": "EE",
+        "marketValue": "€2.2M",
+        "photoUrl": "/uploads/players/sporting-cp/jesse-derry.png"
+      },
+      {
+        "name": "Luís Guilherme",
+        "number": 31,
+        "age": 20,
+        "height": 175,
+        "position": "Avançado",
+        "detailedPosition": "EE, ED, PL, MOC",
+        "marketValue": "€16M",
+        "photoUrl": "/uploads/players/sporting-cp/luis-guilherme.png"
+      },
+      {
+        "name": "Flávio Gonçalves",
+        "number": 58,
+        "age": 19,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "EE, ED",
+        "marketValue": "€19M",
+        "photoUrl": "/uploads/players/sporting-cp/flavio-goncalves.png"
+      },
+      {
+        "name": "Rodrigo Rodrigues",
+        "number": 76,
+        "age": 19,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "Avançado",
+        "marketValue": "€1.1M"
+      },
+      {
+        "name": "Fotis Ioannidis",
+        "number": 7,
+        "age": 26,
+        "height": 186,
+        "position": "Avançado",
+        "detailedPosition": "PL, MOC",
+        "marketValue": "€17M",
+        "photoUrl": "/uploads/players/sporting-cp/fotis-ioannidis.png"
+      },
+      {
+        "name": "Rafael Nel",
+        "number": 9,
+        "age": 21,
+        "height": 182,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": "€2.8M"
+      },
+      {
+        "name": "Luis Suárez",
+        "number": 97,
+        "age": 29,
+        "height": 185,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": "€33M",
+        "photoUrl": "/uploads/players/sporting-cp/luis-suarez.png"
+      }
+    ]
+  },
+  "STA": {
+    "name": "Santa Clara",
+    "coach": {
+      "name": "Petit",
+      "age": 50,
+      "height": null,
+      "marketValue": ""
+    },
+    "players": [
+      {
+        "name": "Lucas França",
+        "number": 1,
+        "age": 30,
+        "height": 194,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€660K"
+      },
+      {
+        "name": "Neneca",
+        "number": 12,
+        "age": 23,
+        "height": 192,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€320K"
+      },
+      {
+        "name": "Tomé Sousa",
+        "number": 76,
+        "age": 20,
+        "height": 190,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€490K"
+      },
+      {
+        "name": "Lucas Soares",
+        "number": 42,
+        "age": 28,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DD, ADD",
+        "marketValue": "€1.2M"
+      },
+      {
+        "name": "Tiago Duarte",
+        "number": 80,
+        "age": 22,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DD",
+        "marketValue": ""
+      },
+      {
+        "name": "Edgar Antunes",
+        "number": null,
+        "age": 19,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "Defesa",
+        "marketValue": ""
+      },
+      {
+        "name": "Henzo dos Santos",
+        "number": null,
+        "age": 19,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "Defesa",
+        "marketValue": ""
+      },
+      {
+        "name": "Henrique Silva",
+        "number": 3,
+        "age": 21,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€720K"
+      },
+      {
+        "name": "Pedro Pacheco",
+        "number": 4,
+        "age": 29,
+        "height": 187,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€530K"
+      },
+      {
+        "name": "Ythallo",
+        "number": 19,
+        "age": 22,
+        "height": 193,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€590K"
+      },
+      {
+        "name": "Emanuel Moreira",
+        "number": 21,
+        "age": 23,
+        "height": 190,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€930K"
+      },
+      {
+        "name": "Kamika",
+        "number": 85,
+        "age": 22,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": ""
+      },
+      {
+        "name": "Rodrigo Dias",
+        "number": 96,
+        "age": 20,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "Defesa",
+        "marketValue": ""
+      },
+      {
+        "name": "Guilherme Romão",
+        "number": 5,
+        "age": 29,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DE",
+        "marketValue": "€590K"
+      },
+      {
+        "name": "MT",
+        "number": 32,
+        "age": 25,
+        "height": 185,
+        "position": "Defesa",
+        "detailedPosition": "DE",
+        "marketValue": "€2.2M"
+      },
+      {
+        "name": "Daniel Borges",
+        "number": 41,
+        "age": 23,
+        "height": 183,
+        "position": "Médio",
+        "detailedPosition": "MDC, MC, MOC",
+        "marketValue": "€750K"
+      },
+      {
+        "name": "Pedro Jesus",
+        "number": null,
+        "age": 23,
+        "height": null,
+        "position": "Médio",
+        "detailedPosition": "Médio",
+        "marketValue": ""
+      },
+      {
+        "name": "Pedro Ferreira",
+        "number": 6,
+        "age": 28,
+        "height": 187,
+        "position": "Médio",
+        "detailedPosition": "MC, MDC",
+        "marketValue": "€1.9M"
+      },
+      {
+        "name": "Djé Tavares",
+        "number": 8,
+        "age": 23,
+        "height": 178,
+        "position": "Médio",
+        "detailedPosition": "MC, MDC, MOC",
+        "marketValue": "€1.4M"
+      },
+      {
+        "name": "Tiago Ribeiro",
+        "number": 20,
+        "age": 24,
+        "height": 185,
+        "position": "Médio",
+        "detailedPosition": "MC, MDC, MOC",
+        "marketValue": "€620K"
+      },
+      {
+        "name": "Frederico Silva",
+        "number": 25,
+        "age": 20,
+        "height": 187,
+        "position": "Médio",
+        "detailedPosition": "Médio",
+        "marketValue": ""
+      },
+      {
+        "name": "Seydou Fofana",
+        "number": 81,
+        "age": 19,
+        "height": null,
+        "position": "Médio",
+        "detailedPosition": "MC",
+        "marketValue": ""
+      },
+      {
+        "name": "Vasconcelos",
+        "number": 17,
+        "age": 21,
+        "height": 180,
+        "position": "Médio",
+        "detailedPosition": "MOC, MC",
+        "marketValue": "€1.2M"
+      },
+      {
+        "name": "Vinícius",
+        "number": 70,
+        "age": 27,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "ED, EE, PL",
+        "marketValue": "€1.7M"
+      },
+      {
+        "name": "Sorriso",
+        "number": 99,
+        "age": 20,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "ED",
+        "marketValue": ""
+      },
+      {
+        "name": "Brenner",
+        "number": 10,
+        "age": 24,
+        "height": 171,
+        "position": "Avançado",
+        "detailedPosition": "EE, ED",
+        "marketValue": "€1.3M"
+      },
+      {
+        "name": "Welinton",
+        "number": 11,
+        "age": 27,
+        "height": 183,
+        "position": "Avançado",
+        "detailedPosition": "EE, ME, ED",
+        "marketValue": "€480K"
+      },
+      {
+        "name": "Afonso Duarte",
+        "number": 18,
+        "age": 21,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "EE",
+        "marketValue": "€460K"
+      },
+      {
+        "name": "Vitinho",
+        "number": 22,
+        "age": 22,
+        "height": 173,
+        "position": "Avançado",
+        "detailedPosition": "EE",
+        "marketValue": "€670K"
+      },
+      {
+        "name": "Vital Maia",
+        "number": 51,
+        "age": 19,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "Avançado",
+        "marketValue": ""
+      },
+      {
+        "name": "Luis Fernando",
+        "number": 7,
+        "age": 21,
+        "height": 175,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": ""
+      },
+      {
+        "name": "Gonçalo Paciência",
+        "number": 9,
+        "age": 32,
+        "height": 184,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": "€590K",
+        "photoUrl": "/uploads/players/santa-clara/goncalo-paciencia.png"
+      },
+      {
+        "name": "Léo Jacó",
+        "number": 73,
+        "age": 21,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": ""
+      }
+    ]
+  },
+  "SCB": {
+    "name": "SC Braga",
+    "coach": {
+      "name": "Franclim Carvalho",
+      "age": 39,
+      "height": null,
+      "marketValue": ""
+    },
+    "players": [
+      {
+        "name": "Tiago Sá",
+        "number": 12,
+        "age": 31,
+        "height": null,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€200K"
+      },
+      {
+        "name": "Bernardo Fontes",
+        "number": 31,
+        "age": 24,
+        "height": 196,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": ""
+      },
+      {
+        "name": "João Carvalho",
+        "number": 78,
+        "age": 22,
+        "height": 192,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€1.3M"
+      },
+      {
+        "name": "Sikou Niakaté",
+        "number": 4,
+        "age": 27,
+        "height": 186,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€4M"
+      },
+      {
+        "name": "Carvalho",
+        "number": 6,
+        "age": 29,
+        "height": 183,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€2.2M"
+      },
+      {
+        "name": "Gustaf Lagerbielke",
+        "number": 14,
+        "age": 26,
+        "height": 191,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€11M"
+      },
+      {
+        "name": "Sergio Barcia",
+        "number": 22,
+        "age": 25,
+        "height": 194,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€1.2M"
+      },
+      {
+        "name": "Bright Arrey-Mbi",
+        "number": 26,
+        "age": 23,
+        "height": 187,
+        "position": "Defesa",
+        "detailedPosition": "DC, DE",
+        "marketValue": "€12M"
+      },
+      {
+        "name": "Adrian Barišić",
+        "number": 37,
+        "age": 25,
+        "height": 193,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€2.7M"
+      },
+      {
+        "name": "Adrian Bajrami",
+        "number": 44,
+        "age": 24,
+        "height": 188,
+        "position": "Defesa",
+        "detailedPosition": "DC, DE",
+        "marketValue": "€2.3M"
+      },
+      {
+        "name": "Afonso Sousa",
+        "number": 96,
+        "age": 19,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": ""
+      },
+      {
+        "name": "Diogo Travassos",
+        "number": 7,
+        "age": 22,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DE, ED, DD, MD, ME, ADD",
+        "marketValue": "€7.3M"
+      },
+      {
+        "name": "Demir Tıknaz",
+        "number": 34,
+        "age": 22,
+        "height": null,
+        "position": "Médio",
+        "detailedPosition": "MDC, MC, MOC",
+        "marketValue": "€12M"
+      },
+      {
+        "name": "João Moutinho",
+        "number": 8,
+        "age": 40,
+        "height": null,
+        "position": "Médio",
+        "detailedPosition": "MC, MDC",
+        "marketValue": "€310K",
+        "photoUrl": "/uploads/players/braga/joao-moutinho.png"
+      },
+      {
+        "name": "Tomás Marqués",
+        "number": 16,
+        "age": 20,
+        "height": 186,
+        "position": "Médio",
+        "detailedPosition": "MC",
+        "marketValue": "€16M"
+      },
+      {
+        "name": "Denis Huseinbašić",
+        "number": 23,
+        "age": 25,
+        "height": 184,
+        "position": "Médio",
+        "detailedPosition": "MC",
+        "marketValue": "€1.7M"
+      },
+      {
+        "name": "Jean-Baptiste Gorby",
+        "number": 29,
+        "age": 24,
+        "height": 181,
+        "position": "Médio",
+        "detailedPosition": "MC, MDC",
+        "marketValue": "€11M"
+      },
+      {
+        "name": "Víctor Gómez",
+        "number": 2,
+        "age": 26,
+        "height": 166,
+        "position": "Médio",
+        "detailedPosition": "MD, DD, ADD, DC",
+        "marketValue": "€11M"
+      },
+      {
+        "name": "Diego Rodrigues",
+        "number": 50,
+        "age": 21,
+        "height": 185,
+        "position": "Médio",
+        "detailedPosition": "ME, EE, MC",
+        "marketValue": ""
+      },
+      {
+        "name": "Gabri Martínez",
+        "number": 77,
+        "age": 23,
+        "height": 185,
+        "position": "Médio",
+        "detailedPosition": "ME, EE, ADE",
+        "marketValue": "€7.8M"
+      },
+      {
+        "name": "João Aragão",
+        "number": 72,
+        "age": 18,
+        "height": null,
+        "position": "Médio",
+        "detailedPosition": "MOC",
+        "marketValue": ""
+      },
+      {
+        "name": "Mario Dorgeles",
+        "number": 20,
+        "age": 22,
+        "height": 177,
+        "position": "Avançado",
+        "detailedPosition": "ED, MD, ME",
+        "marketValue": "€12M"
+      },
+      {
+        "name": "Gabriel Silva",
+        "number": 11,
+        "age": 24,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "EE, ED, PL, ME, MD, ADE",
+        "marketValue": "€8.2M"
+      },
+      {
+        "name": "Ricardo Horta",
+        "number": 21,
+        "age": 32,
+        "height": 173,
+        "position": "Avançado",
+        "detailedPosition": "EE, MOC, PL, ED",
+        "marketValue": "€6M",
+        "photoUrl": "/uploads/players/braga/ricardo-horta.png"
+      },
+      {
+        "name": "Flinto Costa",
+        "number": 98,
+        "age": 19,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "Avançado",
+        "marketValue": ""
+      },
+      {
+        "name": "Fran Navarro",
+        "number": 9,
+        "age": 28,
+        "height": 180,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": "€2.4M"
+      },
+      {
+        "name": "Pau Víctor",
+        "number": 10,
+        "age": 25,
+        "height": 184,
+        "position": "Avançado",
+        "detailedPosition": "PL, ED, EE, MOC",
+        "marketValue": "€17M",
+        "photoUrl": "/uploads/players/braga/pau-victor.png"
+      },
+      {
+        "name": "Jovan Milošević",
+        "number": 17,
+        "age": 21,
+        "height": 192,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": "€11M"
+      },
+      {
+        "name": "Jonas Wind",
+        "number": 19,
+        "age": 27,
+        "height": 190,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": "€2.5M",
+        "photoUrl": "/uploads/players/braga/jonas-wind.png"
+      }
+    ]
+  },
+  "GIL": {
+    "name": "Gil Vicente",
+    "coach": {
+      "name": "Luís Pinto",
+      "age": 37,
+      "height": null,
+      "marketValue": ""
+    },
+    "players": [
+      {
+        "name": "André Picornell",
+        "number": 1,
+        "age": 22,
+        "height": null,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€520K"
+      },
+      {
+        "name": "Lucão",
+        "number": 30,
+        "age": 25,
+        "height": 190,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€1.2M"
+      },
+      {
+        "name": "Tiago Ferreira",
+        "number": 44,
+        "age": 17,
+        "height": null,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": ""
+      },
+      {
+        "name": "Samuel Portugal",
+        "number": 94,
+        "age": 32,
+        "height": 188,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€480K"
+      },
+      {
+        "name": "José Silva",
+        "number": 2,
+        "age": 21,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DD",
+        "marketValue": "€1.2M"
+      },
+      {
+        "name": "Ricardo Esgaio",
+        "number": 47,
+        "age": 33,
+        "height": 171,
+        "position": "Defesa",
+        "detailedPosition": "DD",
+        "marketValue": "€570K"
+      },
+      {
+        "name": "Antonio Espigares",
+        "number": 3,
+        "age": 22,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€1M"
+      },
+      {
+        "name": "Marvin Gilbert",
+        "number": 4,
+        "age": 23,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€4.2M"
+      },
+      {
+        "name": "Jonathan Buatu",
+        "number": 39,
+        "age": 33,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€570K"
+      },
+      {
+        "name": "Arthur Tchaptchet",
+        "number": 59,
+        "age": 20,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": ""
+      },
+      {
+        "name": "Weverson",
+        "number": 26,
+        "age": 26,
+        "height": 185,
+        "position": "Defesa",
+        "detailedPosition": "DE",
+        "marketValue": "€750K"
+      },
+      {
+        "name": "David Moreira",
+        "number": 45,
+        "age": 22,
+        "height": 171,
+        "position": "Defesa",
+        "detailedPosition": "DE, DC",
+        "marketValue": "€1.5M"
+      },
+      {
+        "name": "Zé Carlos",
+        "number": 6,
+        "age": 25,
+        "height": 172,
+        "position": "Médio",
+        "detailedPosition": "MDC, MC",
+        "marketValue": "€840K"
+      },
+      {
+        "name": "Mohamed Bamba",
+        "number": 8,
+        "age": 22,
+        "height": 177,
+        "position": "Médio",
+        "detailedPosition": "MDC",
+        "marketValue": "€1.2M"
+      },
+      {
+        "name": "Andreas Lausen",
+        "number": 12,
+        "age": 24,
+        "height": 185,
+        "position": "Médio",
+        "detailedPosition": "MDC, MC",
+        "marketValue": "€680K"
+      },
+      {
+        "name": "Gonçalo Maia",
+        "number": 82,
+        "age": 21,
+        "height": null,
+        "position": "Médio",
+        "detailedPosition": "Médio",
+        "marketValue": "€370K"
+      },
+      {
+        "name": "Diogo Prioste",
+        "number": 86,
+        "age": 22,
+        "height": 179,
+        "position": "Médio",
+        "detailedPosition": "MC, MDC",
+        "marketValue": "€2M"
+      },
+      {
+        "name": "Santi García",
+        "number": 10,
+        "age": 25,
+        "height": 184,
+        "position": "Médio",
+        "detailedPosition": "MOC, MDC",
+        "marketValue": "€2.6M"
+      },
+      {
+        "name": "Sergio Bermejo",
+        "number": 17,
+        "age": 29,
+        "height": 170,
+        "position": "Avançado",
+        "detailedPosition": "ED",
+        "marketValue": "€270K"
+      },
+      {
+        "name": "Murilo",
+        "number": 77,
+        "age": 32,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "ED",
+        "marketValue": "€690K"
+      },
+      {
+        "name": "Tidjany Touré",
+        "number": 7,
+        "age": 24,
+        "height": 184,
+        "position": "Avançado",
+        "detailedPosition": "EE",
+        "marketValue": "€650K"
+      },
+      {
+        "name": "Joelson Fernandes",
+        "number": 11,
+        "age": 23,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "EE, ED",
+        "marketValue": "€1.2M"
+      },
+      {
+        "name": "Gil Martins",
+        "number": 20,
+        "age": 20,
+        "height": 180,
+        "position": "Avançado",
+        "detailedPosition": "EE",
+        "marketValue": ""
+      },
+      {
+        "name": "Agustín Moreira",
+        "number": 27,
+        "age": 25,
+        "height": 174,
+        "position": "Avançado",
+        "detailedPosition": "EE",
+        "marketValue": "€810K"
+      },
+      {
+        "name": "Martín Fernández",
+        "number": 32,
+        "age": 23,
+        "height": 171,
+        "position": "Avançado",
+        "detailedPosition": "EE",
+        "marketValue": "€610K"
+      },
+      {
+        "name": "Walace França",
+        "number": 9,
+        "age": 21,
+        "height": 187,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": "€670K"
+      },
+      {
+        "name": "Guilherme Gomes",
+        "number": 19,
+        "age": 20,
+        "height": 180,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": ""
+      },
+      {
+        "name": "Héctor Hernández",
+        "number": 23,
+        "age": 31,
+        "height": 180,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": "€410K"
+      },
+      {
+        "name": "Mohamed Kaba",
+        "number": 99,
+        "age": 24,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+Extrai este ZIP para dentro da pasta do projeto (minuto90-3-main) e substitui os ficheiros:
+- models/Match.js
+- controllers/leagueController.js
+- public/js/app.js
+- public/css/style.css
+- data/matches_2026_2027.json (90 jogos das 3 ligas + estatísticas extraídas dos 12 prints da Liga PT)
+
+Correções incluídas na Premier League (2.ª volta):
+- Tottenham x Liverpool (27/02)
+- Tottenham x City (10/02 - 20:15)

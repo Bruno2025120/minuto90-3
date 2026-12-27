@@ -1,0 +1,333 @@
+﻿/* =========================================================
+   Minuto 90+3 — Polish Visual Global (Dark & Light)
+   ========================================================= */
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--club-primary, #ff1737);
+  color: #ffffff;
+}
+
+/* Scrollbar fina e elegante */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.24);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--club-primary, rgba(255, 23, 55, 0.55));
+}
+
+/* Focus discreto e consistente */
+:focus-visible {
+  outline: 2px solid var(--club-primary, #ff1737);
+  outline-offset: 2px;
+}
+
+/* Cartões base com profundidade subtil de vidro */
+.card {
+  border: 1px solid rgba(255, 255, 255, 0.075);
+  box-shadow:
+    0 14px 36px rgba(0, 0, 0, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.055);
+  backdrop-filter: blur(10px);
+  transition: border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+html[data-theme="light"] .card {
+  border-color: rgba(15, 23, 42, 0.08);
+  box-shadow:
+    0 10px 28px rgba(15, 23, 42, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+/* Entrada suave dos blocos do clube */
+#clubDetailSection > .card,
+#clubDetailSection > .club-detail-header {
+  animation: m90FadeSlideUp 0.34s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes m90FadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Cabeçalho do Clube */
+.club-detail-header {
+  border-radius: 20px;
+  background:
+    radial-gradient(circle at 12% 20%, var(--club-glow, rgba(255, 23, 55, 0.16)), transparent 52%),
+    linear-gradient(145deg, rgba(16, 20, 32, 0.88) 0%, rgba(9, 12, 20, 0.92) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.085);
+  box-shadow:
+    0 18px 42px rgba(0, 0, 0, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+html[data-theme="light"] .club-detail-header {
+  background:
+    radial-gradient(circle at 12% 20%, var(--club-glow, rgba(255, 23, 55, 0.1)), transparent 52%),
+    linear-gradient(145deg, #ffffff 0%, #f4f7fc 100%);
+  border-color: rgba(15, 23, 42, 0.08);
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+}
+
+/* Pills do cabeçalho refinadas */
+.club-header-stats .stat-pill {
+  padding: 0.56rem 0.95rem;
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(8px);
+  font-variant-numeric: tabular-nums;
+  transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+}
+
+.club-header-stats .stat-pill:hover {
+  transform: translateY(-2px);
+  border-color: var(--club-border, rgba(255, 255, 255, 0.22));
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.club-header-stats .stat-pill span {
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.72;
+}
+
+.club-header-stats .stat-pill strong {
+  font-size: 0.98rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+html[data-theme="light"] .club-header-stats .stat-pill {
+  background: rgba(15, 23, 42, 0.035);
+  border-color: rgba(15, 23, 42, 0.09);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+html[data-theme="light"] .club-header-stats .stat-pill:hover {
+  background: rgba(15, 23, 42, 0.06);
+}
+
+/* Cartão "Sobre o Clube" mais elegante */
+.club-about-card {
+  border-radius: 20px;
+  padding: 1.4rem 1.5rem !important;
+  background:
+    radial-gradient(circle at 96% 0%, var(--club-glow, rgba(255, 23, 55, 0.13)), transparent 42%),
+    linear-gradient(155deg, rgba(16, 20, 32, 0.88) 0%, rgba(10, 13, 22, 0.94) 100%) !important;
+  box-shadow:
+    0 20px 44px rgba(0, 0, 0, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.065) !important;
+}
+
+html[data-theme="light"] .club-about-card {
+  background:
+    radial-gradient(circle at 96% 0%, var(--club-glow, rgba(255, 23, 55, 0.08)), transparent 44%),
+    linear-gradient(155deg, #ffffff 0%, #f6f8fc 100%) !important;
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.06) !important;
+}
+
+.club-about-card .club-about-title h3 {
+  font-size: 1.12rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.club-about-card .club-about-text {
+  font-size: 0.935rem;
+  line-height: 1.66;
+  max-width: 96ch;
+}
+
+.club-about-card .club-metric-box {
+  position: relative;
+  overflow: hidden;
+  padding: 0.85rem 1rem;
+  border-radius: 14px;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.048) 0%, rgba(255, 255, 255, 0.018) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  font-variant-numeric: tabular-nums;
+  transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+}
+
+.club-about-card .club-metric-box::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 28px;
+  height: 2px;
+  background: var(--club-primary, #ff1737);
+  opacity: 0;
+  transition: opacity 0.2s ease, width 0.24s ease;
+}
+
+.club-about-card .club-metric-box:hover {
+  transform: translateY(-2px);
+  border-color: var(--club-border, rgba(255, 255, 255, 0.18));
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.065) 0%, rgba(255, 255, 255, 0.025) 100%);
+}
+
+.club-about-card .club-metric-box:hover::before {
+  opacity: 0.9;
+  width: 100%;
+}
+
+.club-about-card .club-metric-box span {
+  font-size: 0.68rem;
+  letter-spacing: 0.09em;
+  opacity: 0.78;
+}
+
+.club-about-card .club-metric-box strong {
+  font-size: 1.18rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.club-about-card .club-metric-box small {
+  font-size: 0.73rem;
+  opacity: 0.8;
+}
+
+html[data-theme="light"] .club-about-card .club-metric-box {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.95) 0%, rgba(241, 245, 249, 0.78) 100%);
+  border-color: rgba(15, 23, 42, 0.085);
+}
+
+html[data-theme="light"] .club-about-card .club-metric-box:hover {
+  background: #ffffff;
+  border-color: rgba(15, 23, 42, 0.18);
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+}
+
+/* Cartão do Treinador */
+#clubDetailSection .coach-body {
+  gap: 1.1rem;
+  align-items: center;
+}
+
+/* Tabela do Plantel mais limpa e moderna */
+#clubDetailSection table {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+  font-variant-numeric: tabular-nums;
+}
+
+#clubDetailSection thead th {
+  font-size: 0.69rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--muted, #94a3b8);
+  padding: 0.78rem 0.9rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.02);
+  white-space: nowrap;
+}
+
+html[data-theme="light"] #clubDetailSection thead th {
+  background: rgba(15, 23, 42, 0.03);
+  border-bottom-color: rgba(15, 23, 42, 0.1);
+  color: #475569;
+}
+
+#clubDetailSection tbody td {
+  padding: 0.72rem 0.9rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.055);
+  vertical-align: middle;
+}
+
+html[data-theme="light"] #clubDetailSection tbody td {
+  border-bottom-color: rgba(15, 23, 42, 0.065);
+}
+
+#clubDetailSection tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Barra lateral subtil na cor do clube ao passar o rato */
+#clubDetailSection tbody tr.player-row-clickable {
+  transition: background 0.18s ease, box-shadow 0.18s ease;
+}
+
+#clubDetailSection tbody tr.player-row-clickable:hover {
+  background: linear-gradient(90deg, var(--club-glow, rgba(255, 23, 55, 0.12)) 0%, rgba(255, 255, 255, 0.03) 38%, transparent 100%) !important;
+  box-shadow: inset 3px 0 0 var(--club-primary, #ff1737);
+}
+
+html[data-theme="light"] #clubDetailSection tbody tr.player-row-clickable:hover {
+  background: linear-gradient(90deg, var(--club-glow, rgba(200, 16, 46, 0.08)) 0%, rgba(15, 23, 42, 0.02) 45%, transparent 100%) !important;
+  box-shadow: inset 3px 0 0 var(--club-primary, #c8102e);
+}
+
+/* Pill discreta para "Ver mais ↗" nas linhas dos jogadores */
+.player-open-hint {
+  font-size: 0.69rem;
+  font-weight: 700;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  background: var(--club-glow, rgba(255, 23, 55, 0.16));
+  border: 1px solid var(--club-border, rgba(255, 23, 55, 0.35));
+}
+
+html[data-theme="light"] .player-open-hint {
+  color: var(--club-primary, #c8102e);
+}
+
+/* Melhorias discretas em inputs/selects */
+input[type="search"],
+input[type="text"],
+select {
+  border-radius: 10px;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+}
+
+@media (max-width: 640px) {
+  .club-about-card {
+    padding: 1.1rem 1.05rem !important;
+  }
+
+  #clubDetailSection thead th,
+  #clubDetailSection tbody td {
+    padding: 0.62rem 0.58rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #clubDetailSection > .card,
+  #clubDetailSection > .club-detail-header,
+  .club-header-stats .stat-pill,
+  .club-about-card .club-metric-box,
+  #clubDetailSection tbody tr.player-row-clickable {
+    animation: none !important;
+    transition: none !important;
+  }
+}

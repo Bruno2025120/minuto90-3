@@ -1,4 +1,4 @@
-# Minuto90+3 — Gestor Web Dinâmico de Resultados de Futebol
+# Minuto90+3 — Gestor Web Dinâmico de Resultados e Plantéis de Futebol
 
 Projeto desenvolvido no âmbito da unidade curricular de **Programação de Computadores III** (Licenciatura em Engenharia Multimédia — ISTEC Porto).
 
@@ -8,28 +8,29 @@ Projeto desenvolvido no âmbito da unidade curricular de **Programação de Comp
 - Manuel Figueiroa
 
 ## Descrição
-Aplicação web full-stack inspirada no Flashscore, focada exclusivamente em futebol nas três principais ligas europeias acompanhadas em Portugal: **Liga Portugal**, **La Liga** e **Premier League**.
+Aplicação web full-stack focada nas 3 principais ligas europeias (**Liga Portugal**, **La Liga** e **Premier League**), com **6 clubes selecionados por liga** (18 clubes no total):
 
-## Tecnologias
-- **Backend:** Node.js, Express, Mongoose, JWT, Bcryptjs, Multer, CORS, Dotenv
-- **Base de Dados:** MongoDB Atlas (5 coleções relacionadas: `leagues`, `teams`, `matches`, `players`, `users`)
-- **Frontend:** HTML5, CSS3 e JavaScript (ES6+) servidos a partir da pasta `public/`
+- **Liga Portugal:** FC Porto, SL Benfica, Sporting CP, SC Braga, Vitória SC e Santa Clara
+- **La Liga:** Real Madrid, FC Barcelona, Atlético de Madrid, Real Betis, Sevilla e Athletic Club
+- **Premier League (Big 6):** Arsenal, Chelsea, Liverpool, Manchester City, Manchester United e Tottenham Hotspur
+
+Ao clicar em qualquer clube (na vista de Clubes, Classificações ou Jogos), é apresentada a ficha completa com **Treinador** e **Plantel** (Nome, Posição, Idade, Altura e Valor de Mercado). Campos sem informação aparecem automaticamente como **Dados em falta** e podem ser preenchidos no Painel Admin (`/admin.html`). Os modelos já estão preparados com `photoUrl` para adicionar fotos futuramente.
 
 ## Instalação e Execução
 
-1. Clonar o repositório e instalar dependências:
-   ```bash
-   npm install
-   ```
-
-2. Criar o ficheiro `.env` a partir do `.env.example` e preencher com a ligação do **MongoDB Atlas**:
+1. Copiar o ficheiro `.env` (ou criar a partir do `.env.example`) com a ligação do **MongoDB Atlas**:
    ```env
    PORT=3000
    MONGO_URI=mongodb+srv://<utilizador>:<password>@<cluster>.mongodb.net/minuto90
    JWT_SECRET=minuto90_segredo_2026
    ```
 
-3. Popular a base de dados com as 3 ligas, 12 equipas, jogadores, jogos e utilizadores demo:
+2. (Opcional, caso não use a pasta `node_modules` incluída) Instalar dependências:
+   ```bash
+   npm install
+   ```
+
+3. Popular a base de dados com as 3 ligas, os 18 clubes, os 552 jogadores dos plantéis, jogos e utilizadores demo:
    ```bash
    npm run seed
    ```
@@ -38,18 +39,4 @@ Aplicação web full-stack inspirada no Flashscore, focada exclusivamente em fut
    ```bash
    npm start
    ```
-   Aceder no navegador a `http://localhost:3000` (e ao painel admin em `http://localhost:3000/admin.html` com `admin@minuto90.pt` / `admin123`).
-
-## Principais Endpoints (API REST)
-
-| Método | Endpoint | Descrição | Acesso |
-| :--- | :--- | :--- | :--- |
-| `GET` | `/api/leagues` | Lista as 3 ligas | Público |
-| `GET` | `/api/leagues/:id/standings` | Classificação automática da liga | Público |
-| `GET` | `/api/teams?league=&search=` | Lista e pesquisa equipas | Público |
-| `POST` | `/api/teams` | Cria equipa (suporta upload de emblema) | Admin |
-| `GET` | `/api/matches?league=&status=&search=` | Lista jogos com filtros e paginação | Público |
-| `GET` | `/api/matches/:id` | Detalhes e eventos de um jogo | Público |
-| `POST / PUT / DELETE` | `/api/matches/:id` | Gestão CRUD de jogos e resultados | Admin |
-| `GET` | `/api/players?sort=goals` | Lista jogadores / melhores marcadores | Público |
-| `POST` | `/api/auth/login` | Autenticação e emissão de token JWT | Público |
+   Aceder a `http://localhost:3000` e ao painel admin em `http://localhost:3000/admin.html` (`admin@minuto90.pt` / `admin123`).

@@ -32,23 +32,22 @@ exports.getLeagueStandings = async (req, res, next) => {
     const teams = await Team.find({ leagueId: league._id });
     const finishedMatches = await Match.find({ leagueId: league._id, status: 'finished' });
 
-    // Inicializar tabela classificativa com as estatísticas base (época em curso)
+    // Classificação calculada exclusivamente a partir dos jogos terminados entre os 6 clubes
     const tableMap = {};
     teams.forEach((t) => {
-      const base = t.baseStats || {};
       tableMap[t._id.toString()] = {
         teamId: t._id,
         name: t.name,
         shortName: t.shortName,
         logoUrl: t.logoUrl,
-        played: base.played || 0,
-        won: base.won || 0,
-        drawn: base.drawn || 0,
-        lost: base.lost || 0,
-        goalsFor: base.goalsFor || 0,
-        goalsAgainst: base.goalsAgainst || 0,
+        played: 0,
+        won: 0,
+        drawn: 0,
+        lost: 0,
+        goalsFor: 0,
+        goalsAgainst: 0,
         goalDiff: 0,
-        points: base.points || 0,
+        points: 0,
       };
     });
 

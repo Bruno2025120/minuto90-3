@@ -1,0 +1,26 @@
+﻿/* Encaixe limpo do logo Minuto 90+3 com relâmpago no design original */
+.brand-logo {
+  height: 50px !important;
+  width: auto !important;
+  object-fit: contain;
+  filter: drop-shadow(0 0 10px rgba(255, 23, 55, 0.45));
+}
+
+.hero-logo {
+  width: 175px !important;
+  max-width: 82%;
+  height: auto !important;
+  object-fit: contain;
+  filter: drop-shadow(0 0 22px rgba(255, 23, 55, 0.55));
+}
+
+html[data-theme="light"] .brand-logo {
+  background: #07090f;
+  padding: 4px 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 23, 55, 0.35);
+}
+
+html[data-theme="light"] .hero-logo-halo {
+  background: radial-gradient(circle, rgba(10, 12, 20, 0.92) 55%, rgba(255, 23, 55, 0.22) 100%);
+}

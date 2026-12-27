@@ -1,0 +1,1104 @@
+module.exports = {
+  "ligaPortugal": [
+    {
+      "date": "29/11",
+      "home": "Porto",
+      "away": "Sporting",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "20/09",
+      "home": "Porto",
+      "away": "Benfica",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "05/12",
+      "home": "Santa Clara",
+      "away": "Porto",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "10/01",
+      "home": "Braga",
+      "away": "Porto",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 1,
+      "timeLabel": "20:30"
+    },
+    {
+      "date": "29/12",
+      "home": "Benfica",
+      "away": "Sporting",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 1,
+      "timeLabel": "20:45"
+    },
+    {
+      "date": "26/10",
+      "home": "Santa Clara",
+      "away": "Benfica",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "14/12",
+      "home": "Benfica",
+      "away": "Braga",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "02/01",
+      "home": "Sporting",
+      "away": "Santa Clara",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 1,
+      "timeLabel": "20:30"
+    },
+    {
+      "date": "09/10",
+      "home": "Braga",
+      "away": "Sporting",
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "20/09",
+      "home": "Santa Clara",
+      "away": "Braga",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "10/04",
+      "home": "Sporting",
+      "away": "Porto",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "28/02",
+      "home": "Benfica",
+      "away": "Porto",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "15/05",
+      "home": "Porto",
+      "away": "Braga",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "17/04",
+      "home": "Porto",
+      "away": "Santa Clara",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "08/05",
+      "home": "Sporting",
+      "away": "Benfica",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "24/04",
+      "home": "Braga",
+      "away": "Benfica",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "14/03",
+      "home": "Benfica",
+      "away": "Santa Clara",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "07/03",
+      "home": "Sporting",
+      "away": "Braga",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "15/05",
+      "home": "Santa Clara",
+      "away": "Sporting",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "28/02",
+      "home": "Braga",
+      "away": "Santa Clara",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    }
+  ],
+  "premierLeague": [
+    {
+      "date": "29/11",
+      "home": "Arsenal",
+      "away": "City",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "01/11",
+      "home": "Liverpool",
+      "away": "Arsenal",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "06/09",
+      "home": "Arsenal",
+      "away": "Chelsea",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "20/12",
+      "home": "Arsenal",
+      "away": "United",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "06/12",
+      "home": "Tottenham",
+      "away": "Arsenal",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "11/10",
+      "home": "Liverpool",
+      "away": "City",
+      "homeScore": 0,
+      "awayScore": 3,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "12/12",
+      "home": "City",
+      "away": "Chelsea",
+      "homeScore": 3,
+      "awayScore": 3,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "13/09",
+      "home": "United",
+      "away": "City",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "03/01",
+      "home": "City",
+      "away": "Tottenham",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 1,
+      "timeLabel": "16:30"
+    },
+    {
+      "date": "05/12",
+      "home": "Chelsea",
+      "away": "Liverpool",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "22/11",
+      "home": "Liverpool",
+      "away": "United",
+      "homeScore": 4,
+      "awayScore": 0,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "19/12",
+      "home": "Liverpool",
+      "away": "Tottenham",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "31/10",
+      "home": "Chelsea",
+      "away": "United",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "24/10",
+      "home": "Chelsea",
+      "away": "Tottenham",
+      "homeScore": 0,
+      "awayScore": 2,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "10/10",
+      "home": "United",
+      "away": "Tottenham",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "31/01",
+      "home": "City",
+      "away": "Arsenal",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "16:30"
+    },
+    {
+      "date": "07/02",
+      "home": "Arsenal",
+      "away": "Liverpool",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "16:30"
+    },
+    {
+      "date": "13/03",
+      "home": "Chelsea",
+      "away": "Arsenal",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "28/02",
+      "home": "United",
+      "away": "Arsenal",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "16:30"
+    },
+    {
+      "date": "01/05",
+      "home": "Arsenal",
+      "away": "Tottenham",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "08/05",
+      "home": "City",
+      "away": "Liverpool",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "24/04",
+      "home": "Chelsea",
+      "away": "City",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "20/03",
+      "home": "City",
+      "away": "United",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "10/02",
+      "home": "Tottenham",
+      "away": "City",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "20:15"
+    },
+    {
+      "date": "01/05",
+      "home": "Liverpool",
+      "away": "Chelsea",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "24/01",
+      "home": "United",
+      "away": "Liverpool",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "16:30"
+    },
+    {
+      "date": "27/02",
+      "home": "Tottenham",
+      "away": "Liverpool",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "17:30"
+    },
+    {
+      "date": "06/02",
+      "home": "United",
+      "away": "Chelsea",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "16:30"
+    },
+    {
+      "date": "08/05",
+      "home": "Tottenham",
+      "away": "Chelsea",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "23/05",
+      "home": "Tottenham",
+      "away": "United",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    }
+  ],
+  "laLiga": [
+    {
+      "date": "25/10",
+      "home": "Barcelona",
+      "away": "Real",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "20/09",
+      "home": "Atlético",
+      "away": "Real",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "04/09",
+      "home": "Betis",
+      "away": "Real",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "18/10",
+      "home": "Real",
+      "away": "Sevilla",
+      "homeScore": 4,
+      "awayScore": 1,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "06/12",
+      "home": "Bilbao",
+      "away": "Real",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "08/11",
+      "home": "Atlético",
+      "away": "Barcelona",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "17/10",
+      "home": "Betis",
+      "away": "Barcelona",
+      "homeScore": 2,
+      "awayScore": 5,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "19/09",
+      "home": "Sevilla",
+      "away": "Barcelona",
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "27/08",
+      "home": "Barcelona",
+      "away": "Bilbao",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "06/12",
+      "home": "Atlético",
+      "away": "Betis",
+      "homeScore": 5,
+      "awayScore": 6,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "29/08",
+      "home": "Sevilla",
+      "away": "Atlético",
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "05/09",
+      "home": "Bilbao",
+      "away": "Atlético",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "21/11",
+      "home": "Sevilla",
+      "away": "Betis",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "21/12",
+      "home": "Bilbao",
+      "away": "Betis",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "22/08",
+      "home": "Bilbao",
+      "away": "Sevilla",
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "finished",
+      "leg": 1,
+      "timeLabel": ""
+    },
+    {
+      "date": "09/05",
+      "home": "Real",
+      "away": "Barcelona",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "04/04",
+      "home": "Real",
+      "away": "Atlético",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "24/01",
+      "home": "Real",
+      "away": "Betis",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "21/02",
+      "home": "Sevilla",
+      "away": "Real",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "14/02",
+      "home": "Real",
+      "away": "Bilbao",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "02/12",
+      "home": "Barcelona",
+      "away": "Atlético",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "finished",
+      "leg": 2,
+      "timeLabel": ""
+    },
+    {
+      "date": "07/03",
+      "home": "Barcelona",
+      "away": "Betis",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "04/04",
+      "home": "Barcelona",
+      "away": "Sevilla",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "28/02",
+      "home": "Bilbao",
+      "away": "Barcelona",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "30/05",
+      "home": "Betis",
+      "away": "Atlético",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "18/04",
+      "home": "Atlético",
+      "away": "Sevilla",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "23/05",
+      "home": "Atlético",
+      "away": "Bilbao",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "07/02",
+      "home": "Betis",
+      "away": "Sevilla",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "18/04",
+      "home": "Betis",
+      "away": "Bilbao",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    },
+    {
+      "date": "31/01",
+      "home": "Sevilla",
+      "away": "Bilbao",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "scheduled",
+      "leg": 2,
+      "timeLabel": "Hora a definir"
+    }
+  ],
+  "ligaPortugalStats": {
+    "Porto vs Sporting": {
+      "shots": {
+        "home": 12,
+        "away": 7
+      },
+      "shotsOnTarget": {
+        "home": 7,
+        "away": 3
+      },
+      "possession": {
+        "home": 3386,
+        "away": 6780
+      },
+      "passes": {
+        "home": 226,
+        "away": 595
+      },
+      "passAccuracy": {
+        "home": 7586,
+        "away": 8780
+      },
+      "fouls": {
+        "home": 16,
+        "away": 12
+      },
+      "yellowCards": {
+        "home": 2,
+        "away": 1
+      },
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "offsides": {
+        "home": 5,
+        "away": 0
+      },
+      "corners": {
+        "home": 2,
+        "away": 4
+      }
+    },
+    "Porto vs Benfica": {
+      "shots": {
+        "home": 16,
+        "away": 11
+      },
+      "shotsOnTarget": {
+        "home": 7,
+        "away": 3
+      },
+      "possession": {
+        "home": 4286,
+        "away": 5880
+      },
+      "passes": {
+        "home": 354,
+        "away": 358
+      },
+      "passAccuracy": {
+        "home": 8080,
+        "away": 8386
+      },
+      "fouls": {
+        "home": 17,
+        "away": 12
+      },
+      "yellowCards": {
+        "home": 3,
+        "away": 4
+      },
+      "redCards": {
+        "home": 0,
+        "away": 1
+      },
+      "offsides": {
+        "home": 2,
+        "away": 0
+      },
+      "corners": {
+        "home": 3,
+        "away": 3
+      }
+    },
+    "Santa Clara vs Porto": {
+      "shots": {
+        "home": 12,
+        "away": 11
+      },
+      "shotsOnTarget": {
+        "home": 3,
+        "away": 4
+      },
+      "possession": {
+        "home": 4286,
+        "away": 5880
+      },
+      "passes": {
+        "home": 206,
+        "away": 383
+      },
+      "passAccuracy": {
+        "home": 6086,
+        "away": 8280
+      },
+      "fouls": {
+        "home": 15,
+        "away": 17
+      },
+      "yellowCards": {
+        "home": 4,
+        "away": 3
+      },
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "offsides": {
+        "home": 0,
+        "away": 5
+      },
+      "corners": {
+        "home": 5,
+        "away": 12
+      }
+    },
+    "Santa Clara vs Benfica": {
+      "shots": {
+        "home": 10,
+        "away": 14
+      },
+      "shotsOnTarget": {
+        "home": 5,
+        "away": 4
+      },
+      "possession": {
+        "home": 3886,
+        "away": 5280
+      },
+      "passes": {
+        "home": 287,
+        "away": 455
+      },
+      "passAccuracy": {
+        "home": 7586,
+        "away": 8480
+      },
+      "fouls": {
+        "home": 17,
+        "away": 12
+      },
+      "yellowCards": {
+        "home": 4,
+        "away": 5
+      },
+      "redCards": {
+        "home": 1,
+        "away": 1
+      },
+      "offsides": {
+        "home": 0,
+        "away": 3
+      },
+      "corners": {
+        "home": 2,
+        "away": 8
+      }
+    },
+    "Benfica vs Braga": {
+      "shots": {
+        "home": 20,
+        "away": 9
+      },
+      "shotsOnTarget": {
+        "home": 10,
+        "away": 5
+      },
+      "possession": {
+        "home": 5080,
+        "away": 4086
+      },
+      "passes": {
+        "home": 518,
+        "away": 278
+      },
+      "passAccuracy": {
+        "home": 8580,
+        "away": 7586
+      },
+      "fouls": {
+        "home": 11,
+        "away": 13
+      },
+      "yellowCards": {
+        "home": 2,
+        "away": 4
+      },
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "offsides": {
+        "home": 1,
+        "away": 0
+      },
+      "corners": {
+        "home": 8,
+        "away": 4
+      }
+    },
+    "Braga vs Sporting": {
+      "shots": {
+        "home": 12,
+        "away": 10
+      },
+      "shotsOnTarget": {
+        "home": 4,
+        "away": 3
+      },
+      "possession": {
+        "home": 5180,
+        "away": 4806
+      },
+      "passes": {
+        "home": 400,
+        "away": 452
+      },
+      "passAccuracy": {
+        "home": 8236,
+        "away": 8880
+      },
+      "fouls": {
+        "home": 11,
+        "away": 10
+      },
+      "yellowCards": {
+        "home": 1,
+        "away": 1
+      },
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "offsides": {
+        "home": 0,
+        "away": 2
+      },
+      "corners": {
+        "home": 5,
+        "away": 2
+      }
+    },
+    "Santa Clara vs Braga": {
+      "shots": {
+        "home": 9,
+        "away": 7
+      },
+      "shotsOnTarget": {
+        "home": 2,
+        "away": 1
+      },
+      "possession": {
+        "home": 4736,
+        "away": 5380
+      },
+      "passes": {
+        "home": 415,
+        "away": 422
+      },
+      "passAccuracy": {
+        "home": 7586,
+        "away": 8880
+      },
+      "fouls": {
+        "home": 13,
+        "away": 13
+      },
+      "yellowCards": {
+        "home": 4,
+        "away": 8
+      },
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "offsides": {
+        "home": 2,
+        "away": 2
+      },
+      "corners": {
+        "home": 5,
+        "away": 5
+      }
+    }
+  }
+};

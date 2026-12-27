@@ -1,0 +1,11 @@
+{
+ "matches":[
+ {"home":"SLB","away":"GIL","date":"2026-09-13","round":6,"score":[3,1],"events":[[7,"GIL","Héctor Hernández"],[29,"SLB","Vangelis Pavlidis"],[88,"SLB","Vangelis Pavlidis"],[93,"SLB","Gianluca Prestianni"]],"source":"https://www.rtp.pt/noticias/desporto/benfica-gil-vicente_e1765152"},
+ {"home":"SCB","away":"GIL","date":"2026-10-19","round":2,"score":[1,2],"events":[[33,"SCB","Pau Víctor"],[49,"GIL","Walace França"],[72,"GIL","Diogo Travassos (p.b.)",true]],"source":"https://www.rtp.pt/noticias/desporto/i-liga-sc-braga-gil-vicente_e1772720"},
+ {"home":"GIL","away":"FCP","date":"2026-10-24","round":9,"score":[0,1],"events":[[63,"FCP","Borja Sainz"]],"source":"https://fcporto.vsports.pt/vod/132141/m/30429/fcp/58ae1189401a5bd12c53d18b4d6adaf6"},
+ {"home":"STA","away":"GIL","date":"2026-11-08","round":11,"score":[1,2],"events":[[29,"STA","Antonio Espigares (p.b.)",true],[52,"GIL","Walace França"],[81,"GIL","Murilo Souza"]],"source":"https://ligaportugal.vsports.pt/vod/133350/m/0/vsports/8987706e8af83f9dad86d03550bfcc06"},
+ {"home":"GIL","away":"SCP","date":"2026-12-12","round":14,"score":[0,4],"events":[[49,"SCP","Rodrigo Zalazar"],[68,"SCP","Gonçalo Inácio"],[73,"SCP","Rodrigo Zalazar"],[77,"SCP","Rodrigo Zalazar"]],"source":"https://ligaportugal.vsports.pt/vod/135001/m/0/vsports/5738e797bd59ed3f5af04b7d4340b631"}
+ ],
+ "goals":[["MCI","Erling Haaland",16],["LIV","Alexander Isak",7],["MUN","Bruno Fernandes",7],["ARS","Kai Havertz",6],["TOT","James Maddison",5],["SLB","Vangelis Pavlidis",18],["SCP","Luis Suárez",9],["FCP","Borja Sainz",8],["FCP","Gabri Veiga",7],["FCP","Victor Froholdt",5],["FCP","André Silva",4],["FCP","Samu",4],["BAR","Raphinha",24],["RMA","Kylian Mbappé",17],["BAR","Lamine Yamal",12],["BAR","Fermín López",10]],
+ "sources":["https://theyshoot.com/stats/premier-league/players/top-scorers/","https://ca.sports.yahoo.com/news/premier-league-live-golden-boot-151746900.html","https://balonario.com/en/top-scorers/liga-portugal/","https://apitofinal.pt/liga-portugal/marcadores/","https://almanacstats.com/football/spain/laliga"]
+}

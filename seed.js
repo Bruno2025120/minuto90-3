@@ -6,11 +6,14 @@ const Team = require('./models/Team');
 const Player = require('./models/Player');
 const Match = require('./models/Match');
 const User = require('./models/User');
+const squadsByShort = require('./data/squadsData');
+const laligaStatsData = require('./data/laligaStats.json');
+const ligaPtStatsData = require('./data/ligaPtStats.json');
+const premierLeagueStatsData = require('./data/premierLeagueStats.json');
 
 // Desconta das baseStats os jogos que são inseridos abaixo com status 'finished'.
-// Assim, a soma (baseStats + jogos terminados em Match) reproduz exatamente a tabela
-// real à data de 21/12/2026 — e qualquer edição/remoção/novo jogo no painel admin
-// continua a atualizar a classificação automaticamente.
+// Assim, a soma (baseStats + jogos terminados em Match) mantém a tabela coerente
+// e qualquer edição/novo jogo no painel admin atualiza a classificação automaticamente.
 const subtractFinishedMatchesFromBase = (teamDocs, matches) => {
   const byId = new Map(teamDocs.map((doc) => [doc._id.toString(), doc]));
   const modified = new Set();
@@ -50,6 +53,14 @@ const subtractFinishedMatchesFromBase = (teamDocs, matches) => {
   return [...modified];
 };
 
+const emptyCoach = () => ({
+  name: '',
+  age: null,
+  height: null,
+  marketValue: '',
+  photoUrl: '',
+});
+
 const seedData = async () => {
   try {
     await connectDB();
@@ -78,166 +89,258 @@ const seedData = async () => {
       { name: 'Premier League', country: 'Inglaterra', season: '2026/2027' },
     ]);
 
-    // 3. Equipas completas — 58 clubes (18 Liga Portugal + 20 La Liga + 20 Premier League)
-    // Estatísticas base correspondentes às classificações de 21/12/2026
+    // 3. Apenas os 18 Clubes selecionados (6 por liga)
+    // Treinadores ficam vazios (aparecem como 'Dados em falta' até serem preenchidos no Painel Admin)
     const teamInputs = [
-      // Liga Portugal Betclic (18 clubes)
-      { name: 'FC Porto', shortName: 'FCP', stadium: 'Estádio do Dragão', leagueId: ligaPT._id, baseStats: { played: 14, won: 13, drawn: 1, lost: 0, goalsFor: 34, goalsAgainst: 9, points: 40 } },
-      { name: 'SL Benfica', shortName: 'SLB', stadium: 'Estádio da Luz', leagueId: ligaPT._id, baseStats: { played: 14, won: 12, drawn: 1, lost: 1, goalsFor: 41, goalsAgainst: 12, points: 37 } },
-      { name: 'Sporting CP', shortName: 'SCP', stadium: 'Estádio José Alvalade', leagueId: ligaPT._id, baseStats: { played: 14, won: 9, drawn: 3, lost: 2, goalsFor: 31, goalsAgainst: 15, points: 30 } },
-      { name: 'Santa Clara', shortName: 'STA', stadium: 'Estádio de São Miguel', leagueId: ligaPT._id, baseStats: { played: 15, won: 7, drawn: 5, lost: 3, goalsFor: 21, goalsAgainst: 13, points: 26 } },
-      { name: 'Gil Vicente FC', shortName: 'GVC', stadium: 'Estádio Cidade de Barcelos', leagueId: ligaPT._id, baseStats: { played: 15, won: 7, drawn: 3, lost: 5, goalsFor: 15, goalsAgainst: 14, points: 24 } },
-      { name: 'FC Arouca', shortName: 'FCA', stadium: 'Estádio Municipal de Arouca', leagueId: ligaPT._id, baseStats: { played: 15, won: 6, drawn: 5, lost: 4, goalsFor: 17, goalsAgainst: 13, points: 23 } },
-      { name: 'SC Braga', shortName: 'SCB', stadium: 'Estádio Municipal de Braga', leagueId: ligaPT._id, baseStats: { played: 14, won: 6, drawn: 3, lost: 5, goalsFor: 19, goalsAgainst: 17, points: 21 } },
-      { name: 'Académico de Viseu', shortName: 'ACV', stadium: 'Estádio do Fontelo', leagueId: ligaPT._id, baseStats: { played: 14, won: 6, drawn: 3, lost: 5, goalsFor: 18, goalsAgainst: 19, points: 21 } },
-      { name: 'FC Alverca', shortName: 'ALV', stadium: 'Complexo Desportivo FC Alverca', leagueId: ligaPT._id, baseStats: { played: 15, won: 5, drawn: 3, lost: 7, goalsFor: 21, goalsAgainst: 21, points: 18 } },
-      { name: 'FC Famalicão', shortName: 'FAM', stadium: 'Estádio Municipal de Famalicão', leagueId: ligaPT._id, baseStats: { played: 14, won: 4, drawn: 5, lost: 5, goalsFor: 20, goalsAgainst: 21, points: 17 } },
-      { name: 'CD Nacional', shortName: 'CDN', stadium: 'Estádio da Madeira', leagueId: ligaPT._id, baseStats: { played: 15, won: 5, drawn: 2, lost: 8, goalsFor: 15, goalsAgainst: 25, points: 17 } },
-      { name: 'Moreirense FC', shortName: 'MFC', stadium: 'Parque Joaquim de Almeida Freitas', leagueId: ligaPT._id, baseStats: { played: 15, won: 4, drawn: 4, lost: 7, goalsFor: 18, goalsAgainst: 27, points: 16 } },
-      { name: 'Vitória SC', shortName: 'VSC', stadium: 'Estádio D. Afonso Henriques', leagueId: ligaPT._id, baseStats: { played: 15, won: 3, drawn: 6, lost: 6, goalsFor: 15, goalsAgainst: 15, points: 15 } },
-      { name: 'Estrela Amadora', shortName: 'CFE', stadium: 'Estádio José Gomes', leagueId: ligaPT._id, baseStats: { played: 15, won: 3, drawn: 6, lost: 6, goalsFor: 22, goalsAgainst: 27, points: 15 } },
-      { name: 'Rio Ave FC', shortName: 'RAF', stadium: 'Estádio dos Arcos', leagueId: ligaPT._id, baseStats: { played: 14, won: 3, drawn: 3, lost: 8, goalsFor: 13, goalsAgainst: 27, points: 12 } },
-      { name: 'Casa Pia AC', shortName: 'CPA', stadium: 'Estádio Municipal de Rio Maior', leagueId: ligaPT._id, baseStats: { played: 15, won: 2, drawn: 5, lost: 8, goalsFor: 10, goalsAgainst: 25, points: 11 } },
-      { name: 'Marítimo', shortName: 'MAR', stadium: 'Estádio do Marítimo', leagueId: ligaPT._id, baseStats: { played: 14, won: 2, drawn: 3, lost: 9, goalsFor: 14, goalsAgainst: 29, points: 9 } },
-      { name: 'Estoril Praia', shortName: 'EST', stadium: 'Estádio António Coimbra da Mota', leagueId: ligaPT._id, baseStats: { played: 13, won: 1, drawn: 3, lost: 9, goalsFor: 8, goalsAgainst: 23, points: 6 } },
+      // Liga Portugal (6 clubes)
+      { name: 'FC Porto', shortName: 'FCP', stadium: 'Estádio do Dragão', logoUrl: '/uploads/fc-porto.png', leagueId: ligaPT._id, coach: emptyCoach(), baseStats: { played: 0, won: 0, drawn: 0, lost: 0, goalsFor: 0, goalsAgainst: 0, points: 0 } },
+      { name: 'SL Benfica', shortName: 'SLB', stadium: 'Estádio da Luz', logoUrl: '/uploads/benfica.png', leagueId: ligaPT._id, coach: emptyCoach(), baseStats: { played: 0, won: 0, drawn: 0, lost: 0, goalsFor: 0, goalsAgainst: 0, points: 0 } },
+      { name: 'Sporting CP', shortName: 'SCP', stadium: 'Estádio José Alvalade', logoUrl: '/uploads/sporting-cp.png', leagueId: ligaPT._id, coach: emptyCoach(), baseStats: { played: 0, won: 0, drawn: 0, lost: 0, goalsFor: 0, goalsAgainst: 0, points: 0 } },
+      { name: 'Santa Clara', shortName: 'STA', stadium: 'Estádio de São Miguel', logoUrl: '/uploads/santa-clara.png', leagueId: ligaPT._id, coach: emptyCoach(), baseStats: { played: 0, won: 0, drawn: 0, lost: 0, goalsFor: 0, goalsAgainst: 0, points: 0 } },
+      { name: 'SC Braga', shortName: 'SCB', stadium: 'Estádio Municipal de Braga', logoUrl: '/uploads/braga.png', leagueId: ligaPT._id, coach: emptyCoach(), baseStats: { played: 0, won: 0, drawn: 0, lost: 0, goalsFor: 0, goalsAgainst: 0, points: 0 } },
+      { name: 'Gil Vicente', shortName: 'GIL', stadium: 'Estádio Cidade de Barcelos', logoUrl: '/uploads/gil-vicente.png', leagueId: ligaPT._id, coach: {"name":"Luís Pinto","age":37,"height":null,"marketValue":""}, baseStats: { played: 0, won: 0, drawn: 0, lost: 0, goalsFor: 0, goalsAgainst: 0, points: 0 } },
 
-      // La Liga (20 clubes)
-      { name: 'FC Barcelona', shortName: 'BAR', stadium: 'Spotify Camp Nou', leagueId: laLiga._id, baseStats: { played: 18, won: 17, drawn: 0, lost: 1, goalsFor: 71, goalsAgainst: 18, points: 51 } },
-      { name: 'Real Madrid', shortName: 'RMA', stadium: 'Santiago Bernabéu', leagueId: laLiga._id, baseStats: { played: 18, won: 14, drawn: 1, lost: 3, goalsFor: 47, goalsAgainst: 14, points: 43 } },
-      { name: 'Atlético de Madrid', shortName: 'ATM', stadium: 'Riyadh Air Metropolitano', leagueId: laLiga._id, baseStats: { played: 18, won: 12, drawn: 2, lost: 4, goalsFor: 39, goalsAgainst: 22, points: 38 } },
-      { name: 'Real Betis', shortName: 'BET', stadium: 'Estadio Benito Villamarín', leagueId: laLiga._id, baseStats: { played: 16, won: 9, drawn: 4, lost: 3, goalsFor: 28, goalsAgainst: 23, points: 31 } },
-      { name: 'Sevilla', shortName: 'SEV', stadium: 'Estadio Ramón Sánchez-Pizjuán', leagueId: laLiga._id, baseStats: { played: 17, won: 8, drawn: 5, lost: 4, goalsFor: 32, goalsAgainst: 23, points: 29 } },
-      { name: 'Villarreal', shortName: 'VIL', stadium: 'Estadio de la Cerámica', leagueId: laLiga._id, baseStats: { played: 17, won: 8, drawn: 3, lost: 6, goalsFor: 29, goalsAgainst: 21, points: 27 } },
-      { name: 'Real Sociedad', shortName: 'RSO', stadium: 'Reale Arena', leagueId: laLiga._id, baseStats: { played: 18, won: 8, drawn: 1, lost: 9, goalsFor: 28, goalsAgainst: 37, points: 25 } },
-      { name: 'Athletic Club', shortName: 'ATH', stadium: 'San Mamés', leagueId: laLiga._id, baseStats: { played: 16, won: 6, drawn: 6, lost: 4, goalsFor: 26, goalsAgainst: 17, points: 24 } },
-      { name: 'Deportivo Alavés', shortName: 'ALA', stadium: 'Estadio de Mendizorroza', leagueId: laLiga._id, baseStats: { played: 17, won: 6, drawn: 6, lost: 5, goalsFor: 27, goalsAgainst: 24, points: 24 } },
-      { name: 'Espanyol', shortName: 'ESP', stadium: 'RCDE Stadium', leagueId: laLiga._id, baseStats: { played: 17, won: 5, drawn: 6, lost: 6, goalsFor: 19, goalsAgainst: 17, points: 21 } },
-      { name: 'Rayo Vallecano', shortName: 'RAY', stadium: 'Estadio de Vallecas', leagueId: laLiga._id, baseStats: { played: 17, won: 6, drawn: 3, lost: 8, goalsFor: 21, goalsAgainst: 32, points: 21 } },
-      { name: 'Racing Santander', shortName: 'RAC', stadium: 'Campos de Sport de El Sardinero', leagueId: laLiga._id, baseStats: { played: 17, won: 6, drawn: 3, lost: 8, goalsFor: 25, goalsAgainst: 40, points: 21 } },
-      { name: 'Deportivo de A Coruña', shortName: 'DEP', stadium: 'Estadio Abanca-Riazor', leagueId: laLiga._id, baseStats: { played: 17, won: 4, drawn: 7, lost: 6, goalsFor: 20, goalsAgainst: 27, points: 19 } },
-      { name: 'Osasuna', shortName: 'OSA', stadium: 'Estadio El Sadar', leagueId: laLiga._id, baseStats: { played: 17, won: 5, drawn: 4, lost: 8, goalsFor: 17, goalsAgainst: 32, points: 19 } },
-      { name: 'Valencia', shortName: 'VAL', stadium: 'Mestalla', leagueId: laLiga._id, baseStats: { played: 17, won: 4, drawn: 5, lost: 8, goalsFor: 15, goalsAgainst: 25, points: 17 } },
-      { name: 'Getafe', shortName: 'GET', stadium: 'Coliseum', leagueId: laLiga._id, baseStats: { played: 17, won: 4, drawn: 4, lost: 9, goalsFor: 9, goalsAgainst: 26, points: 16 } },
-      { name: 'Celta de Vigo', shortName: 'CEL', stadium: 'Abanca-Balaídos', leagueId: laLiga._id, baseStats: { played: 17, won: 2, drawn: 8, lost: 7, goalsFor: 14, goalsAgainst: 21, points: 14 } },
-      { name: 'Levante', shortName: 'LEV', stadium: 'Estadio Ciutat de València', leagueId: laLiga._id, baseStats: { played: 17, won: 2, drawn: 7, lost: 8, goalsFor: 22, goalsAgainst: 31, points: 13 } },
-      { name: 'Elche', shortName: 'ELC', stadium: 'Estadio Martínez Valero', leagueId: laLiga._id, baseStats: { played: 17, won: 2, drawn: 6, lost: 9, goalsFor: 17, goalsAgainst: 28, points: 12 } },
-      { name: 'Málaga', shortName: 'MAL', stadium: 'Estadio La Rosaleda', leagueId: laLiga._id, baseStats: { played: 17, won: 0, drawn: 5, lost: 12, goalsFor: 15, goalsAgainst: 43, points: 5 } },
+      // La Liga (6 clubes)
+      { name: 'FC Barcelona', shortName: 'BAR', stadium: 'Spotify Camp Nou', logoUrl: '/uploads/barcelona.png', leagueId: laLiga._id, coach: emptyCoach(), baseStats: { played: 0, won: 0, drawn: 0, lost: 0, goalsFor: 0, goalsAgainst: 0, points: 0 } },
+      { name: 'Real Madrid', shortName: 'RMA', stadium: 'Santiago Bernabéu', logoUrl: '/uploads/real-madrid.png', leagueId: laLiga._id, coach: emptyCoach(), baseStats: { played: 0, won: 0, drawn: 0, lost: 0, goalsFor: 0, goalsAgainst: 0, points: 0 } },
+      { name: 'Atlético de Madrid', shortName: 'ATM', stadium: 'Riyadh Air Metropolitano', logoUrl: '/uploads/atletico-madrid.png', leagueId: laLiga._id, coach: emptyCoach(), baseStats: { played: 0, won: 0, drawn: 0, lost: 0, goalsFor: 0, goalsAgainst: 0, points: 0 } },
+      { name: 'Real Betis', shortName: 'BET', stadium: 'Estadio Benito Villamarín', logoUrl: '/uploads/real-betis.png', leagueId: laLiga._id, coach: emptyCoach(), baseStats: { played: 0, won: 0, drawn: 0, lost: 0, goalsFor: 0, goalsAgainst: 0, points: 0 } },
+      { name: 'Sevilla', shortName: 'SEV', stadium: 'Estadio Ramón Sánchez-Pizjuán', logoUrl: '/uploads/sevilla.png', leagueId: laLiga._id, coach: emptyCoach(), baseStats: { played: 0, won: 0, drawn: 0, lost: 0, goalsFor: 0, goalsAgainst: 0, points: 0 } },
+      { name: 'Athletic Club', shortName: 'ATH', stadium: 'San Mamés', logoUrl: '/uploads/athletic-club.png', leagueId: laLiga._id, coach: emptyCoach(), baseStats: { played: 0, won: 0, drawn: 0, lost: 0, goalsFor: 0, goalsAgainst: 0, points: 0 } },
 
-      // Premier League (20 clubes)
-      { name: 'Arsenal', shortName: 'ARS', stadium: 'Emirates Stadium', leagueId: premier._id, baseStats: { played: 16, won: 11, drawn: 4, lost: 1, goalsFor: 28, goalsAgainst: 14, points: 37 } },
-      { name: 'Manchester City', shortName: 'MCI', stadium: 'Etihad Stadium', leagueId: premier._id, baseStats: { played: 16, won: 9, drawn: 4, lost: 3, goalsFor: 32, goalsAgainst: 21, points: 31 } },
-      { name: 'Brighton & Hove Albion', shortName: 'BHA', stadium: 'Amex Stadium', leagueId: premier._id, baseStats: { played: 16, won: 9, drawn: 3, lost: 4, goalsFor: 32, goalsAgainst: 11, points: 30 } },
-      { name: 'Liverpool', shortName: 'LIV', stadium: 'Anfield', leagueId: premier._id, baseStats: { played: 16, won: 8, drawn: 5, lost: 3, goalsFor: 23, goalsAgainst: 16, points: 29 } },
-      { name: 'Leeds United', shortName: 'LEE', stadium: 'Elland Road', leagueId: premier._id, baseStats: { played: 16, won: 7, drawn: 6, lost: 3, goalsFor: 22, goalsAgainst: 12, points: 27 } },
-      { name: 'Brentford', shortName: 'BRE', stadium: 'Gtech Community Stadium', leagueId: premier._id, baseStats: { played: 16, won: 6, drawn: 7, lost: 3, goalsFor: 29, goalsAgainst: 17, points: 25 } },
-      { name: 'Newcastle United', shortName: 'NEW', stadium: 'St James\' Park', leagueId: premier._id, baseStats: { played: 16, won: 7, drawn: 4, lost: 5, goalsFor: 25, goalsAgainst: 21, points: 25 } },
-      { name: 'Hull City', shortName: 'HUL', stadium: 'MKM Stadium', leagueId: premier._id, baseStats: { played: 16, won: 6, drawn: 6, lost: 4, goalsFor: 22, goalsAgainst: 16, points: 24 } },
-      { name: 'Chelsea', shortName: 'CHE', stadium: 'Stamford Bridge', leagueId: premier._id, baseStats: { played: 15, won: 7, drawn: 2, lost: 6, goalsFor: 30, goalsAgainst: 27, points: 23 } },
-      { name: 'Bournemouth', shortName: 'BOU', stadium: 'Vitality Stadium', leagueId: premier._id, baseStats: { played: 16, won: 6, drawn: 5, lost: 5, goalsFor: 22, goalsAgainst: 22, points: 23 } },
-      { name: 'Aston Villa', shortName: 'AVL', stadium: 'Villa Park', leagueId: premier._id, baseStats: { played: 15, won: 5, drawn: 7, lost: 3, goalsFor: 27, goalsAgainst: 23, points: 22 } },
-      { name: 'Tottenham Hotspur', shortName: 'TOT', stadium: 'Tottenham Hotspur Stadium', leagueId: premier._id, baseStats: { played: 16, won: 5, drawn: 5, lost: 6, goalsFor: 17, goalsAgainst: 17, points: 20 } },
-      { name: 'Nottingham Forest', shortName: 'NFO', stadium: 'City Ground', leagueId: premier._id, baseStats: { played: 16, won: 4, drawn: 6, lost: 6, goalsFor: 17, goalsAgainst: 21, points: 18 } },
-      { name: 'Everton', shortName: 'EVE', stadium: 'Everton Stadium', leagueId: premier._id, baseStats: { played: 16, won: 4, drawn: 6, lost: 6, goalsFor: 18, goalsAgainst: 23, points: 18 } },
-      { name: 'Coventry City', shortName: 'COV', stadium: 'Coventry Building Society Arena', leagueId: premier._id, baseStats: { played: 16, won: 5, drawn: 1, lost: 10, goalsFor: 17, goalsAgainst: 34, points: 16 } },
-      { name: 'Sunderland', shortName: 'SUN', stadium: 'Stadium of Light', leagueId: premier._id, baseStats: { played: 16, won: 3, drawn: 5, lost: 8, goalsFor: 14, goalsAgainst: 25, points: 14 } },
-      { name: 'Fulham', shortName: 'FUL', stadium: 'Craven Cottage', leagueId: premier._id, baseStats: { played: 16, won: 2, drawn: 7, lost: 7, goalsFor: 15, goalsAgainst: 23, points: 13 } },
-      { name: 'Crystal Palace', shortName: 'CRY', stadium: 'Selhurst Park', leagueId: premier._id, baseStats: { played: 16, won: 3, drawn: 3, lost: 10, goalsFor: 22, goalsAgainst: 38, points: 12 } },
-      { name: 'Ipswich Town', shortName: 'IPS', stadium: 'Portman Road', leagueId: premier._id, baseStats: { played: 16, won: 3, drawn: 3, lost: 10, goalsFor: 18, goalsAgainst: 35, points: 12 } },
-      { name: 'Manchester United', shortName: 'MUN', stadium: 'Old Trafford', leagueId: premier._id, baseStats: { played: 16, won: 2, drawn: 5, lost: 9, goalsFor: 21, goalsAgainst: 35, points: 11 } },
+      // Premier League — Big 6 (6 clubes)
+      { name: 'Arsenal', shortName: 'ARS', stadium: 'Emirates Stadium', logoUrl: '/uploads/arsenal.png', leagueId: premier._id, coach: emptyCoach(), baseStats: { played: 0, won: 0, drawn: 0, lost: 0, goalsFor: 0, goalsAgainst: 0, points: 0 } },
+      { name: 'Manchester City', shortName: 'MCI', stadium: 'Etihad Stadium', logoUrl: '/uploads/manchester-city.png', leagueId: premier._id, coach: emptyCoach(), baseStats: { played: 0, won: 0, drawn: 0, lost: 0, goalsFor: 0, goalsAgainst: 0, points: 0 } },
+      { name: 'Liverpool', shortName: 'LIV', stadium: 'Anfield', logoUrl: '/uploads/liverpool.png', leagueId: premier._id, coach: emptyCoach(), baseStats: { played: 0, won: 0, drawn: 0, lost: 0, goalsFor: 0, goalsAgainst: 0, points: 0 } },
+      { name: 'Chelsea', shortName: 'CHE', stadium: 'Stamford Bridge', logoUrl: '/uploads/chelsea.png', leagueId: premier._id, coach: emptyCoach(), baseStats: { played: 0, won: 0, drawn: 0, lost: 0, goalsFor: 0, goalsAgainst: 0, points: 0 } },
+      { name: 'Tottenham Hotspur', shortName: 'TOT', stadium: 'Tottenham Hotspur Stadium', logoUrl: '/uploads/tottenham.png', leagueId: premier._id, coach: emptyCoach(), baseStats: { played: 0, won: 0, drawn: 0, lost: 0, goalsFor: 0, goalsAgainst: 0, points: 0 } },
+      { name: 'Manchester United', shortName: 'MUN', stadium: 'Old Trafford', logoUrl: '/uploads/manchester-united.png', leagueId: premier._id, coach: emptyCoach(), baseStats: { played: 0, won: 0, drawn: 0, lost: 0, goalsFor: 0, goalsAgainst: 0, points: 0 } },
     ];
 
     const teams = await Team.insertMany(teamInputs);
     const t = Object.fromEntries(teams.map((team) => [team.shortName, team]));
 
-    // 4. Jogadores de destaque
-    const players = await Player.insertMany([
-      { name: 'Samu Aghehowa', position: 'Avançado', number: 9, goals: 11, teamId: t.FCP._id },
-      { name: 'Vangelis Pavlidis', position: 'Avançado', number: 14, goals: 10, teamId: t.SLB._id },
-      { name: 'Pedro Gonçalves', position: 'Médio', number: 8, goals: 9, teamId: t.SCP._id },
-      { name: 'Ricardo Horta', position: 'Avançado', number: 21, goals: 7, teamId: t.SCB._id },
-      { name: 'Kylian Mbappé', position: 'Avançado', number: 9, goals: 14, teamId: t.RMA._id },
-      { name: 'Lamine Yamal', position: 'Avançado', number: 19, goals: 8, teamId: t.BAR._id },
-      { name: 'Julián Álvarez', position: 'Avançado', number: 19, goals: 9, teamId: t.ATM._id },
-      { name: 'Nico Williams', position: 'Avançado', number: 10, goals: 6, teamId: t.ATH._id },
-      { name: 'Bukayo Saka', position: 'Avançado', number: 7, goals: 10, teamId: t.ARS._id },
-      { name: 'Mohamed Salah', position: 'Avançado', number: 11, goals: 13, teamId: t.LIV._id },
-      { name: 'Erling Haaland', position: 'Avançado', number: 9, goals: 15, teamId: t.MCI._id },
-      { name: 'Cole Palmer', position: 'Médio', number: 20, goals: 11, teamId: t.CHE._id },
-    ]);
+    // 4. Plantéis completos (552 jogadores do documento Word; Athletic Club fica sem plantel -> 'Dados em falta')
+    const featuredGoals = {
+      'ARS:Saka Bukayo': 10,
+      'ARS:Bukayo Saka': 10,
+      'LIV:Isak Alexander': 13,
+      'LIV:Alexander Isak': 13,
+      'MCI:Haaland Erling': 15,
+      'MCI:Erling Haaland': 15,
+      'CHE:Palmer Cole': 11,
+      'CHE:Cole Palmer': 11,
+    };
 
-    const p = Object.fromEntries(players.map((pl) => [pl.name, pl]));
+    const playerDocsToInsert = [];
+    for (const [shortName, squad] of Object.entries(squadsByShort)) {
+      const team = t[shortName];
+      if (!team || !Array.isArray(squad)) continue;
+      for (const pl of squad) {
+        const key = `${shortName}:${pl.name}`;
+        playerDocsToInsert.push({
+          name: pl.name,
+          position: pl.position,
+          age: pl.age ?? null,
+          height: pl.height ?? null,
+          marketValue: pl.marketValue || '',
+          photoUrl: '',
+          number: null,
+          goals: featuredGoals[key] || 0,
+          teamId: team._id,
+        });
+      }
+    }
+
+    const insertedPlayers = await Player.insertMany(playerDocsToInsert);
+    const findPlayer = (shortName, name) => {
+      const teamId = t[shortName]._id.toString();
+      return insertedPlayers.find(
+        (pl) => pl.teamId.toString() === teamId && pl.name === name
+      );
+    };
+
     const now = new Date();
     const daysAgo = (d) => new Date(now.getTime() - d * 86400000);
     const daysAhead = (d) => new Date(now.getTime() + d * 86400000);
 
-    // 5. Jogos de demonstração (Terminados, Ao Vivo e Agendados)
+    const makeGoalEvent = (minute, shortName, playerName) => {
+      const pl = findPlayer(shortName, playerName);
+      return {
+        minute,
+        type: 'goal',
+        team: t[shortName]._id,
+        ...(pl ? { player: pl._id } : {}),
+        playerName,
+      };
+    };
+
+    // Mapa das 16 estatísticas confirmadas da La Liga (chave: "HOME-AWAY")
+    const laligaStatsMap = new Map(
+      (laligaStatsData.matches || []).map((entry) => [
+        `${entry.home}-${entry.away}`,
+        entry.stats,
+      ])
+    );
+
+    // 12:00 UTC evita desvios de dia na conversão para Europe/Lisbon (WET/WEST)
+    const utcDate = (isoDate) => new Date(`${isoDate}T12:00:00Z`);
+
+    const makeLaLigaMatch = ({ date, home, away, homeScore = 0, awayScore = 0, round, leg, status, timeLabel = '' }) => ({
+      leagueId: laLiga._id,
+      homeTeam: t[home]._id,
+      awayTeam: t[away]._id,
+      homeScore,
+      awayScore,
+      round,
+      leg,
+      timeLabel,
+      date: utcDate(date),
+      status,
+      events: [],
+      stats: status === 'finished' ? (laligaStatsMap.get(`${home}-${away}`) || null) : null,
+    });
+
+    // Mapa das 12 estatísticas confirmadas da Liga Portugal (chave: "HOME-AWAY")
+    const ligaPtStatsMap = new Map(
+      (ligaPtStatsData.matches || []).map((entry) => [
+        `${entry.home}-${entry.away}`,
+        entry.stats,
+      ])
+    );
+
+    const makeLigaPtMatch = ({ date, time = '', home, away, homeScore = 0, awayScore = 0, round, leg, status, timeLabel = '' }) => ({
+      leagueId: ligaPT._id,
+      homeTeam: t[home]._id,
+      awayTeam: t[away]._id,
+      homeScore,
+      awayScore,
+      round,
+      leg,
+      timeLabel,
+      date: time ? new Date(`${date}T${time}:00Z`) : utcDate(date),
+      status,
+      events: [],
+      stats: status === 'finished' ? (ligaPtStatsMap.get(`${home}-${away}`) || null) : null,
+    });
+
+    // Mapa das 14 estatísticas confirmadas da Premier League (chave: "HOME-AWAY")
+    const premierStatsMap = new Map(
+      (premierLeagueStatsData.matches || []).map((entry) => [
+        `${entry.home}-${entry.away}`,
+        entry.stats,
+      ])
+    );
+
+    const makePremierMatch = ({ date, time = '', home, away, homeScore = 0, awayScore = 0, round, leg, status, timeLabel = '', dateLabel = '' }) => ({
+      leagueId: premier._id,
+      homeTeam: t[home]._id,
+      awayTeam: t[away]._id,
+      homeScore,
+      awayScore,
+      round,
+      leg,
+      timeLabel,
+      dateLabel,
+      date: time ? new Date(`${date}T${time}:00Z`) : utcDate(date),
+      status,
+      events: [],
+      stats: status === 'finished' ? (premierStatsMap.get(`${home}-${away}`) || null) : null,
+    });
+
+    // 5. Jogos (30 reais da Liga Portugal + 30 reais da La Liga + 30 reais da Premier League)
     const matchInputs = [
-      // Liga Portugal
-      {
-        leagueId: ligaPT._id, homeTeam: t.FCP._id, awayTeam: t.SLB._id,
-        homeScore: 2, awayScore: 1, round: 14, date: daysAgo(2), status: 'finished',
-        events: [
-          { minute: 23, type: 'goal', team: t.FCP._id, player: p['Samu Aghehowa']._id, playerName: 'Samu Aghehowa' },
-          { minute: 58, type: 'goal', team: t.SLB._id, player: p['Vangelis Pavlidis']._id, playerName: 'Vangelis Pavlidis' },
-          { minute: 81, type: 'goal', team: t.FCP._id, player: p['Samu Aghehowa']._id, playerName: 'Samu Aghehowa' },
-        ],
-      },
-      {
-        leagueId: ligaPT._id, homeTeam: t.SCP._id, awayTeam: t.SCB._id,
-        homeScore: 1, awayScore: 1, round: 15, date: now, status: 'live',
-        events: [
-          { minute: 19, type: 'goal', team: t.SCP._id, player: p['Pedro Gonçalves']._id, playerName: 'Pedro Gonçalves' },
-          { minute: 64, type: 'goal', team: t.SCB._id, player: p['Ricardo Horta']._id, playerName: 'Ricardo Horta' },
-        ],
-      },
-      {
-        leagueId: ligaPT._id, homeTeam: t.SLB._id, awayTeam: t.SCP._id,
-        homeScore: 0, awayScore: 0, round: 16, date: daysAhead(4), status: 'scheduled',
-      },
+      // Liga Portugal — 1.ª Volta (12 terminados em 2026 com estatísticas + 3 agendados)
+      makeLigaPtMatch({ date: '2026-11-29', home: 'FCP', away: 'SCP', homeScore: 2, awayScore: 0, round: 1, leg: 1, status: 'finished' }),
+      makeLigaPtMatch({ date: '2026-10-26', home: 'STA', away: 'SLB', homeScore: 1, awayScore: 2, round: 1, leg: 1, status: 'finished' }),
+      makeLigaPtMatch({ date: '2026-09-20', home: 'FCP', away: 'SLB', homeScore: 3, awayScore: 1, round: 2, leg: 1, status: 'finished' }),
+      makeLigaPtMatch({ date: '2026-09-20', home: 'STA', away: 'SCB', homeScore: 0, awayScore: 0, round: 2, leg: 1, status: 'finished' }),
+      makeLigaPtMatch({ date: '2026-12-05', home: 'STA', away: 'FCP', homeScore: 2, awayScore: 2, round: 3, leg: 1, status: 'finished' }),
+      makeLigaPtMatch({ date: '2026-10-09', home: 'SCB', away: 'SCP', homeScore: 1, awayScore: 3, round: 3, leg: 1, status: 'finished' }),
+      makeLigaPtMatch({ date: '2026-12-14', home: 'SLB', away: 'SCB', homeScore: 3, awayScore: 2, round: 4, leg: 1, status: 'finished' }),
+      makeLigaPtMatch({ date: '2027-01-02', time: '20:30', home: 'SCP', away: 'STA', round: 4, leg: 1, status: 'scheduled', timeLabel: '20:30' }),
+      makeLigaPtMatch({ date: '2027-01-10', time: '20:30', home: 'SCB', away: 'FCP', round: 5, leg: 1, status: 'scheduled', timeLabel: '20:30' }),
+      makeLigaPtMatch({ date: '2026-12-29', time: '20:45', home: 'SLB', away: 'SCP', round: 5, leg: 1, status: 'scheduled', timeLabel: '20:45' }),
 
-      // La Liga
-      {
-        leagueId: laLiga._id, homeTeam: t.RMA._id, awayTeam: t.BAR._id,
-        homeScore: 3, awayScore: 2, round: 18, date: daysAgo(1), status: 'finished',
-        events: [
-          { minute: 14, type: 'goal', team: t.RMA._id, player: p['Kylian Mbappé']._id, playerName: 'Kylian Mbappé' },
-          { minute: 37, type: 'goal', team: t.BAR._id, player: p['Lamine Yamal']._id, playerName: 'Lamine Yamal' },
-          { minute: 76, type: 'goal', team: t.RMA._id, player: p['Kylian Mbappé']._id, playerName: 'Kylian Mbappé' },
-        ],
-      },
-      {
-        leagueId: laLiga._id, homeTeam: t.ATM._id, awayTeam: t.ATH._id,
-        homeScore: 2, awayScore: 0, round: 19, date: now, status: 'live',
-        events: [
-          { minute: 31, type: 'goal', team: t.ATM._id, player: p['Julián Álvarez']._id, playerName: 'Julián Álvarez' },
-        ],
-      },
-      {
-        leagueId: laLiga._id, homeTeam: t.BAR._id, awayTeam: t.ATM._id,
-        homeScore: 0, awayScore: 0, round: 19, date: daysAhead(5), status: 'scheduled',
-      },
+      // Liga Portugal — 2.ª Volta (15 jogos agendados em 2027)
+      makeLigaPtMatch({ date: '2027-04-10', home: 'SCP', away: 'FCP', round: 6, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makeLigaPtMatch({ date: '2027-03-14', home: 'SLB', away: 'STA', round: 6, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makeLigaPtMatch({ date: '2027-02-28', home: 'SLB', away: 'FCP', round: 7, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makeLigaPtMatch({ date: '2027-02-28', home: 'SCB', away: 'STA', round: 7, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makeLigaPtMatch({ date: '2027-04-17', home: 'FCP', away: 'STA', round: 8, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makeLigaPtMatch({ date: '2027-03-07', home: 'SCP', away: 'SCB', round: 8, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makeLigaPtMatch({ date: '2027-04-24', home: 'SCB', away: 'SLB', round: 9, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makeLigaPtMatch({ date: '2027-05-15', home: 'STA', away: 'SCP', round: 9, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makeLigaPtMatch({ date: '2027-05-15', home: 'FCP', away: 'SCB', round: 10, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makeLigaPtMatch({ date: '2027-05-08', home: 'SCP', away: 'SLB', round: 10, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
 
-      // Premier League
-      {
-        leagueId: premier._id, homeTeam: t.LIV._id, awayTeam: t.MCI._id,
-        homeScore: 2, awayScore: 2, round: 16, date: daysAgo(1), status: 'finished',
-        events: [
-          { minute: 12, type: 'goal', team: t.LIV._id, player: p['Mohamed Salah']._id, playerName: 'Mohamed Salah' },
-          { minute: 49, type: 'goal', team: t.MCI._id, player: p['Erling Haaland']._id, playerName: 'Erling Haaland' },
-        ],
-      },
-      {
-        leagueId: premier._id, homeTeam: t.ARS._id, awayTeam: t.CHE._id,
-        homeScore: 3, awayScore: 1, round: 15, date: daysAgo(2), status: 'finished',
-        events: [
-          { minute: 28, type: 'goal', team: t.ARS._id, player: p['Bukayo Saka']._id, playerName: 'Bukayo Saka' },
-          { minute: 55, type: 'goal', team: t.CHE._id, player: p['Cole Palmer']._id, playerName: 'Cole Palmer' },
-        ],
-      },
-      {
-        leagueId: premier._id, homeTeam: t.MCI._id, awayTeam: t.ARS._id,
-        homeScore: 0, awayScore: 0, round: 17, date: daysAhead(3), status: 'scheduled',
-      },
+      // La Liga — 1.ª Volta (15 jogos terminados em 2026, com estatísticas)
+      makeLaLigaMatch({ date: '2026-08-22', home: 'ATH', away: 'SEV', homeScore: 1, awayScore: 3, round: 4, leg: 1, status: 'finished' }),
+      makeLaLigaMatch({ date: '2026-08-27', home: 'BAR', away: 'ATH', homeScore: 2, awayScore: 0, round: 1, leg: 1, status: 'finished' }),
+      makeLaLigaMatch({ date: '2026-08-29', home: 'SEV', away: 'ATM', homeScore: 1, awayScore: 3, round: 1, leg: 1, status: 'finished' }),
+      makeLaLigaMatch({ date: '2026-09-04', home: 'BET', away: 'RMA', homeScore: 1, awayScore: 0, round: 1, leg: 1, status: 'finished' }),
+      makeLaLigaMatch({ date: '2026-09-05', home: 'ATH', away: 'ATM', homeScore: 3, awayScore: 0, round: 3, leg: 1, status: 'finished' }),
+      makeLaLigaMatch({ date: '2026-09-19', home: 'SEV', away: 'BAR', homeScore: 1, awayScore: 3, round: 2, leg: 1, status: 'finished' }),
+      makeLaLigaMatch({ date: '2026-09-20', home: 'ATM', away: 'RMA', homeScore: 2, awayScore: 1, round: 2, leg: 1, status: 'finished' }),
+      makeLaLigaMatch({ date: '2026-10-17', home: 'BET', away: 'BAR', homeScore: 2, awayScore: 5, round: 3, leg: 1, status: 'finished' }),
+      makeLaLigaMatch({ date: '2026-10-18', home: 'RMA', away: 'SEV', homeScore: 4, awayScore: 1, round: 3, leg: 1, status: 'finished' }),
+      makeLaLigaMatch({ date: '2026-10-25', home: 'BAR', away: 'RMA', homeScore: 1, awayScore: 2, round: 4, leg: 1, status: 'finished' }),
+      makeLaLigaMatch({ date: '2026-11-08', home: 'ATM', away: 'BAR', homeScore: 1, awayScore: 2, round: 5, leg: 1, status: 'finished' }),
+      makeLaLigaMatch({ date: '2026-11-21', home: 'SEV', away: 'BET', homeScore: 1, awayScore: 1, round: 5, leg: 1, status: 'finished' }),
+      makeLaLigaMatch({ date: '2026-12-06', home: 'ATH', away: 'RMA', homeScore: 1, awayScore: 1, round: 5, leg: 1, status: 'finished' }),
+      makeLaLigaMatch({ date: '2026-12-06', home: 'ATM', away: 'BET', homeScore: 5, awayScore: 6, round: 4, leg: 1, status: 'finished' }),
+      makeLaLigaMatch({ date: '2026-12-21', home: 'ATH', away: 'BET', homeScore: 2, awayScore: 1, round: 2, leg: 1, status: 'finished' }),
+
+      // La Liga — 2.ª Volta (1 jogo terminado antecipado em 02/12/2026 + 14 agendados em 2027)
+      makeLaLigaMatch({ date: '2026-12-02', home: 'BAR', away: 'ATM', homeScore: 2, awayScore: 1, round: 10, leg: 2, status: 'finished' }),
+      makeLaLigaMatch({ date: '2027-01-24', home: 'RMA', away: 'BET', round: 6, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makeLaLigaMatch({ date: '2027-01-31', home: 'SEV', away: 'ATH', round: 9, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makeLaLigaMatch({ date: '2027-02-07', home: 'BET', away: 'SEV', round: 10, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makeLaLigaMatch({ date: '2027-02-14', home: 'RMA', away: 'ATH', round: 10, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makeLaLigaMatch({ date: '2027-02-21', home: 'SEV', away: 'RMA', round: 8, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makeLaLigaMatch({ date: '2027-02-28', home: 'ATH', away: 'BAR', round: 6, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makeLaLigaMatch({ date: '2027-03-07', home: 'BAR', away: 'BET', round: 8, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makeLaLigaMatch({ date: '2027-04-04', home: 'BAR', away: 'SEV', round: 7, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makeLaLigaMatch({ date: '2027-04-04', home: 'RMA', away: 'ATM', round: 7, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makeLaLigaMatch({ date: '2027-04-18', home: 'ATM', away: 'SEV', round: 6, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makeLaLigaMatch({ date: '2027-04-18', home: 'BET', away: 'ATH', round: 7, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makeLaLigaMatch({ date: '2027-05-09', home: 'RMA', away: 'BAR', round: 9, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makeLaLigaMatch({ date: '2027-05-23', home: 'ATM', away: 'ATH', round: 8, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makeLaLigaMatch({ date: '2027-05-30', home: 'BET', away: 'ATM', round: 9, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+
+      // Premier League — 1.ª Volta (14 terminados em 2026 com estatísticas + 1 agendado)
+      makePremierMatch({ date: '2026-11-29', home: 'ARS', away: 'MCI', homeScore: 2, awayScore: 2, round: 3, leg: 1, status: 'finished' }),
+      makePremierMatch({ date: '2026-11-01', home: 'LIV', away: 'ARS', homeScore: 0, awayScore: 1, round: 4, leg: 1, status: 'finished' }),
+      makePremierMatch({ date: '2026-09-06', home: 'ARS', away: 'CHE', homeScore: 2, awayScore: 1, round: 1, leg: 1, status: 'finished' }),
+      makePremierMatch({ date: '2026-12-20', home: 'ARS', away: 'MUN', homeScore: 3, awayScore: 2, round: 2, leg: 1, status: 'finished' }),
+      makePremierMatch({ date: '2026-12-06', home: 'TOT', away: 'ARS', homeScore: 1, awayScore: 1, round: 5, leg: 1, status: 'finished' }),
+      makePremierMatch({ date: '2026-10-11', home: 'LIV', away: 'MCI', homeScore: 0, awayScore: 3, round: 2, leg: 1, status: 'finished' }),
+      makePremierMatch({ date: '2026-12-12', home: 'MCI', away: 'CHE', homeScore: 3, awayScore: 3, round: 5, leg: 1, status: 'finished' }),
+      makePremierMatch({ date: '2026-09-13', home: 'MUN', away: 'MCI', homeScore: 0, awayScore: 1, round: 1, leg: 1, status: 'finished' }),
+      makePremierMatch({ date: '2027-01-03', time: '16:30', home: 'MCI', away: 'TOT', round: 4, leg: 1, status: 'scheduled', timeLabel: '16:30' }),
+      makePremierMatch({ date: '2026-12-05', home: 'CHE', away: 'LIV', homeScore: 3, awayScore: 0, round: 3, leg: 1, status: 'finished' }),
+      makePremierMatch({ date: '2026-11-22', home: 'LIV', away: 'MUN', homeScore: 4, awayScore: 0, round: 5, leg: 1, status: 'finished' }),
+      makePremierMatch({ date: '2026-12-19', home: 'LIV', away: 'TOT', homeScore: 2, awayScore: 1, round: 1, leg: 1, status: 'finished' }),
+      makePremierMatch({ date: '2026-10-31', home: 'CHE', away: 'MUN', homeScore: 2, awayScore: 0, round: 4, leg: 1, status: 'finished' }),
+      makePremierMatch({ date: '2026-10-24', home: 'CHE', away: 'TOT', homeScore: 0, awayScore: 2, round: 2, leg: 1, status: 'finished' }),
+      makePremierMatch({ date: '2026-10-10', home: 'MUN', away: 'TOT', homeScore: 1, awayScore: 1, round: 3, leg: 1, status: 'finished' }),
+
+      // Premier League — 2.ª Volta (15 jogos agendados em 2027)
+      makePremierMatch({ date: '2027-01-31', time: '16:30', home: 'MCI', away: 'ARS', round: 8, leg: 2, status: 'scheduled', timeLabel: '16:30' }),
+      makePremierMatch({ date: '2027-02-07', time: '16:30', home: 'ARS', away: 'LIV', round: 9, leg: 2, status: 'scheduled', timeLabel: '16:30' }),
+      makePremierMatch({ date: '2027-03-13', home: 'CHE', away: 'ARS', round: 6, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makePremierMatch({ date: '2027-02-28', time: '16:30', home: 'MUN', away: 'ARS', round: 7, leg: 2, status: 'scheduled', timeLabel: '16:30' }),
+      makePremierMatch({ date: '2027-05-01', home: 'ARS', away: 'TOT', round: 10, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makePremierMatch({ date: '2027-05-08', home: 'MCI', away: 'LIV', round: 7, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makePremierMatch({ date: '2027-04-24', home: 'CHE', away: 'MCI', round: 10, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makePremierMatch({ date: '2027-03-20', home: 'MCI', away: 'MUN', round: 6, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makePremierMatch({ date: '2027-05-24', home: 'TOT', away: 'MCI', round: 9, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir', dateLabel: 'A definir' }),
+      makePremierMatch({ date: '2027-05-01', home: 'LIV', away: 'CHE', round: 8, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makePremierMatch({ date: '2027-01-24', time: '16:30', home: 'MUN', away: 'LIV', round: 10, leg: 2, status: 'scheduled', timeLabel: '16:30' }),
+      makePremierMatch({ date: '2027-02-27', time: '17:30', home: 'TOT', away: 'LIV', round: 6, leg: 2, status: 'scheduled', timeLabel: '17:30' }),
+      makePremierMatch({ date: '2027-02-06', time: '16:30', home: 'MUN', away: 'CHE', round: 9, leg: 2, status: 'scheduled', timeLabel: '16:30' }),
+      makePremierMatch({ date: '2027-05-08', home: 'TOT', away: 'CHE', round: 7, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
+      makePremierMatch({ date: '2027-05-23', home: 'TOT', away: 'MUN', round: 8, leg: 2, status: 'scheduled', timeLabel: 'Hora a definir' }),
     ];
 
     // Ajusta baseStats das equipas dos jogos já terminados acima para não contar a dobrar
@@ -245,7 +348,21 @@ const seedData = async () => {
     await Promise.all(modifiedTeams.map((team) => team.save()));
     await Match.insertMany(matchInputs);
 
-    console.log('[Seed] Base de dados populada com sucesso! (3 ligas, 58 equipas, 12 jogadores, 9 jogos)');
+    console.log(
+      `[Seed] Base de dados populada com sucesso! (3 ligas, ${teams.length} equipas, ${insertedPlayers.length} jogadores, ${matchInputs.length} jogos)`
+    );
+    const ligaPtWithStats = matchInputs.filter(
+      (m) => m.leagueId.toString() === ligaPT._id.toString() && m.stats
+    ).length;
+    const laligaWithStats = matchInputs.filter(
+      (m) => m.leagueId.toString() === laLiga._id.toString() && m.stats
+    ).length;
+    console.log(` -> Liga Portugal: 30 jogos (12 terminados, ${ligaPtWithStats} com estatísticas, 18 agendados)`);
+    const premierWithStats = matchInputs.filter(
+      (m) => m.leagueId.toString() === premier._id.toString() && m.stats
+    ).length;
+    console.log(` -> La Liga: 30 jogos (16 terminados, ${laligaWithStats} com estatísticas, 14 agendados)`);
+    console.log(` -> Premier League: 30 jogos (14 terminados, ${premierWithStats} com estatísticas, 16 agendados)`);
     console.log(' -> Admin: admin@minuto90.pt / admin123');
     console.log(' -> User:  user@minuto90.pt  / user123');
     process.exit(0);

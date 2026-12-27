@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#060911" />
+  <title>Minuto 90+3 — Resultados, Classificações e Plantéis</title>
+  <link rel="icon" type="image/png" href="/img/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" href="/img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="/" class="brand" aria-label="Minuto 90+3 — Início">
+        <img src="/img/logo-minuto90.png" alt="Minuto 90+3" class="brand-logo" />
+      </a>
+      <nav class="nav-actions">
+        <span class="season-chip"><span class="live-dot"></span> Época 2026/27</span>
+        <a href="/admin.html" class="btn btn-primary">Painel Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-banner">
+      <div class="hero-content">
+        <div class="hero-kicker">
+          <span class="hero-pill">Match Center</span>
+          <span>Liga Portugal · La Liga · Premier League</span>
+        </div>
+        <h1>Acompanha cada jornada até ao último minuto.</h1>
+        <p>Resultados, estatísticas detalhadas por partida, tabelas classificativas atualizadas e plantéis completos das três grandes ligas.</p>
+      </div>
+      <div class="hero-brand-art" aria-hidden="true">
+        <img src="/img/logo-minuto90.png" alt="" class="hero-logo" />
+      </div>
+    </section>
+
+    <section class="controls">
+      <div id="leagueTabs" class="tabs">
+        <button class="tab active" data-league="">Todas as Ligas</button>
+      </div>
+
+      <div class="filters">
+        <select id="statusFilter" aria-label="Filtrar por estado">
+          <option value="">Todos os Estados</option>
+          <option value="live">Ao Vivo</option>
+          <option value="finished">Terminados</option>
+          <option value="scheduled">Agendados</option>
+        </select>
+        <input type="text" id="searchInput" placeholder="Pesquisar clube ou jogador..." aria-label="Pesquisar clube ou jogador" />
+      </div>
+    </section>
+
+    <div class="view-bar" role="tablist" aria-label="Secções">
+      <button id="btnViewClubs" class="btn btn-primary btn-sm">Clubes e Plantéis</button>
+      <button id="btnViewMatches" class="btn btn-sm">Jogos e Resultados</button>
+      <button id="btnViewStandings" class="btn btn-sm">Classificações</button>
+      <button id="btnViewScorers" class="btn btn-sm">Melhores Marcadores</button>
+    </div>
+
+    <section id="clubsSection"></section>
+    <section id="clubDetailSection" style="display:none;"></section>
+    <section id="matchesSection" style="display:none;"></section>
+    <section id="standingsSection" style="display:none;"></section>
+    <section id="scorersSection" style="display:none;"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <img src="/img/logo-minuto90.png" alt="Minuto 90+3" class="footer-logo" />
+      <p>Minuto 90+3 · Centro de Resultados, Estatísticas e Plantéis — Época 2026/2027</p>
+    </div>
+  </footer>
+
+  <!-- Modal de Detalhe do Jogo -->
+  <div id="matchModal" class="modal-backdrop">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="modalTitle">Detalhe do Jogo</h3>
+        <button id="closeModal" class="btn btn-sm">Fechar</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

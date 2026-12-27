@@ -7,16 +7,43 @@ const playerSchema = new mongoose.Schema(
       required: [true, 'O nome do jogador é obrigatório'],
       trim: true,
     },
+    nationality: { type: String, trim: true, uppercase: true, default: "", match: /^(?:[A-Z]{2}|ENG|SCO|WAL|NIR)?$/ },
     position: {
       type: String,
       enum: ['Guarda-Redes', 'Defesa', 'Médio', 'Avançado'],
       default: 'Avançado',
     },
+    detailedPosition: {
+      type: String,
+      trim: true,
+      default: '',
+    },
+    age: {
+      type: Number,
+      min: 14,
+      max: 60,
+      default: null,
+    },
+    height: {
+      type: Number,
+      min: 130,
+      max: 240,
+      default: null,
+    },
+    marketValue: {
+      type: String,
+      trim: true,
+      default: '',
+    },
+    photoUrl: {
+      type: String,
+      default: '',
+    },
     number: {
       type: Number,
       min: 1,
       max: 99,
-      default: 9,
+      default: null,
     },
     goals: {
       type: Number,
@@ -33,3 +60,4 @@ const playerSchema = new mongoose.Schema(
 );
 
 module.exports = mongoose.model('Player', playerSchema);
+

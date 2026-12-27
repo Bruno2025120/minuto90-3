@@ -1,0 +1,1510 @@
+{
+  "BAR": {
+    "name": "Barcelona",
+    "coach": {
+      "name": "Hans-Dieter Flick",
+      "age": 61,
+      "height": null,
+      "marketValue": ""
+    },
+    "players": [
+      {
+        "name": "Joan García",
+        "number": 1,
+        "age": 25,
+        "height": 180,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€43M",
+        "photoUrl": "/uploads/players/barcelona/joan-garcia.png"
+      },
+      {
+        "name": "Wojciech Szczęsny",
+        "number": 13,
+        "age": 36,
+        "height": 195,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€420K",
+        "photoUrl": "/uploads/players/barcelona/wojciech-szczesny.png"
+      },
+      {
+        "name": "Dominik Livaković",
+        "number": 25,
+        "age": 31,
+        "height": 188,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€2.2M",
+        "photoUrl": "/uploads/players/barcelona/dominik-livakovic.png"
+      },
+      {
+        "name": "Brian Fariñas",
+        "number": 4,
+        "age": 20,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DD, MC",
+        "marketValue": "",
+        "photoUrl": "/uploads/players/barcelona/brian-farinas.png"
+      },
+      {
+        "name": "Jules Koundé",
+        "number": 23,
+        "age": 28,
+        "height": 178,
+        "position": "Defesa",
+        "detailedPosition": "DD, DC",
+        "marketValue": "€53M",
+        "photoUrl": "/uploads/players/barcelona/jules-kounde.png"
+      },
+      {
+        "name": "Pau Cubarsí",
+        "number": 5,
+        "age": 19,
+        "height": 184,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€140M",
+        "photoUrl": "/uploads/players/barcelona/pau-cubarsi.png"
+      },
+      {
+        "name": "Andreas Christensen",
+        "number": 15,
+        "age": 30,
+        "height": 188,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€5.8M",
+        "photoUrl": "/uploads/players/barcelona/andreas-christensen.png"
+      },
+      {
+        "name": "Gerard Martín",
+        "number": 18,
+        "age": 24,
+        "height": 186,
+        "position": "Defesa",
+        "detailedPosition": "DC, DE",
+        "marketValue": "€37M",
+        "photoUrl": "/uploads/players/barcelona/gerard-martin.png"
+      },
+      {
+        "name": "Eric García",
+        "number": 24,
+        "age": 25,
+        "height": 182,
+        "position": "Defesa",
+        "detailedPosition": "DC, DD, MDC",
+        "marketValue": "€47M",
+        "photoUrl": "/uploads/players/barcelona/eric-garcia.png"
+      },
+      {
+        "name": "João Cancelo",
+        "number": 2,
+        "age": 32,
+        "height": 182,
+        "position": "Defesa",
+        "detailedPosition": "DE, DD",
+        "marketValue": "€5.1M",
+        "photoUrl": "/uploads/players/barcelona/joao-cancelo.png"
+      },
+      {
+        "name": "Alejandro Balde",
+        "number": 3,
+        "age": 23,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DE",
+        "marketValue": "€43M",
+        "photoUrl": "/uploads/players/barcelona/alejandro-balde.png"
+      },
+      {
+        "name": "Xavi Espart",
+        "number": 12,
+        "age": 19,
+        "height": 175,
+        "position": "Defesa",
+        "detailedPosition": "DE, DD, MC",
+        "marketValue": "€30M",
+        "photoUrl": "/uploads/players/barcelona/xavi-espart.png"
+      },
+      {
+        "name": "Gavi",
+        "number": 6,
+        "age": 22,
+        "height": 173,
+        "position": "Médio",
+        "detailedPosition": "MDC, EE, MC",
+        "marketValue": "€32M"
+      },
+      {
+        "name": "Pedri",
+        "number": 8,
+        "age": 24,
+        "height": 177,
+        "position": "Médio",
+        "detailedPosition": "MDC, MC, MOC",
+        "marketValue": "€88M"
+      },
+      {
+        "name": "Rodri",
+        "number": 16,
+        "age": 30,
+        "height": 190,
+        "position": "Médio",
+        "detailedPosition": "MDC, MC",
+        "marketValue": "€53M",
+        "photoUrl": "/uploads/players/barcelona/rodri.png"
+      },
+      {
+        "name": "Frenkie de Jong",
+        "number": 21,
+        "age": 29,
+        "height": 179,
+        "position": "Médio",
+        "detailedPosition": "MDC, MC, DC",
+        "marketValue": "€24M",
+        "photoUrl": "/uploads/players/barcelona/frenkie-de-jong.png"
+      },
+      {
+        "name": "Marc Bernal",
+        "number": 22,
+        "age": 19,
+        "height": 188,
+        "position": "Médio",
+        "detailedPosition": "MDC, MC",
+        "marketValue": "€49M",
+        "photoUrl": "/uploads/players/barcelona/marc-bernal.png"
+      },
+      {
+        "name": "Fermín López",
+        "number": 7,
+        "age": 23,
+        "height": 176,
+        "position": "Médio",
+        "detailedPosition": "MOC, MC, EE",
+        "marketValue": "€96M",
+        "photoUrl": "/uploads/players/barcelona/fermin-lopez.png"
+      },
+      {
+        "name": "Dani Olmo",
+        "number": 20,
+        "age": 28,
+        "height": 179,
+        "position": "Médio",
+        "detailedPosition": "MOC, MC, EE, MDC, PL",
+        "marketValue": "€56M",
+        "photoUrl": "/uploads/players/barcelona/dani-olmo.png"
+      },
+      {
+        "name": "Lamine Yamal",
+        "number": 10,
+        "age": 19,
+        "height": 180,
+        "position": "Avançado",
+        "detailedPosition": "ED",
+        "marketValue": "€210M",
+        "photoUrl": "/uploads/players/barcelona/lamine-yamal.png"
+      },
+      {
+        "name": "Karim Adeyemi",
+        "number": 14,
+        "age": 24,
+        "height": 177,
+        "position": "Avançado",
+        "detailedPosition": "ED, EE, MOC, PL",
+        "marketValue": "€42M",
+        "photoUrl": "/uploads/players/barcelona/karim-adeyemi.png"
+      },
+      {
+        "name": "Roony Bardghji",
+        "number": 19,
+        "age": 21,
+        "height": 173,
+        "position": "Avançado",
+        "detailedPosition": "ED",
+        "marketValue": "€12M",
+        "photoUrl": "/uploads/players/barcelona/roony-bardghji.png"
+      },
+      {
+        "name": "Anthony Gordon",
+        "number": 17,
+        "age": 25,
+        "height": 173,
+        "position": "Avançado",
+        "detailedPosition": "EE, PL",
+        "marketValue": "€73M",
+        "photoUrl": "/uploads/players/barcelona/anthony-gordon.png"
+      },
+      {
+        "name": "Gabriel Jesus",
+        "number": 9,
+        "age": 29,
+        "height": 175,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": "€15M",
+        "photoUrl": "/uploads/players/barcelona/gabriel-jesus.png"
+      },
+      {
+        "name": "Raphinha",
+        "number": 11,
+        "age": 30,
+        "height": 176,
+        "position": "Avançado",
+        "detailedPosition": "PL, EE, MOC, ED, ME",
+        "marketValue": "€54M",
+        "photoUrl": "/uploads/players/barcelona/raphinha.png"
+      }
+    ]
+  },
+  "RMA": {
+    "name": "Real Madrid",
+    "coach": {
+      "name": "José Mourinho",
+      "age": 63,
+      "height": null,
+      "marketValue": ""
+    },
+    "players": [
+      {
+        "name": "Thibaut Courtois",
+        "number": 1,
+        "age": 34,
+        "height": null,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€13M",
+        "photoUrl": "/uploads/players/real-madrid/thibaut-courtois.png"
+      },
+      {
+        "name": "Andriy Lunin",
+        "number": 13,
+        "age": 27,
+        "height": 191,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€13M",
+        "photoUrl": "/uploads/players/real-madrid/andriy-lunin.png"
+      },
+      {
+        "name": "Trent Alexander-Arnold",
+        "number": 12,
+        "age": 28,
+        "height": 175,
+        "position": "Defesa",
+        "detailedPosition": "DD, MDC",
+        "marketValue": "€55M",
+        "photoUrl": "/uploads/players/real-madrid/trent-alexander-arnold.png"
+      },
+      {
+        "name": "Denzel Dumfries",
+        "number": 24,
+        "age": 30,
+        "height": 183,
+        "position": "Defesa",
+        "detailedPosition": "DD, MD",
+        "marketValue": "€23M",
+        "photoUrl": "/uploads/players/real-madrid/denzel-dumfries.png"
+      },
+      {
+        "name": "Federico Valverde",
+        "number": 8,
+        "age": 28,
+        "height": 181,
+        "position": "Defesa",
+        "detailedPosition": "DD, MD, MDC, MC, ED, MOC",
+        "marketValue": "€96M",
+        "photoUrl": "/uploads/players/real-madrid/federico-valverde.png"
+      },
+      {
+        "name": "Raúl Asencio",
+        "number": 2,
+        "age": 23,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€21M",
+        "photoUrl": "/uploads/players/real-madrid/raul-asencio.png"
+      },
+      {
+        "name": "Éder Militão",
+        "number": 3,
+        "age": 28,
+        "height": 186,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€15M",
+        "photoUrl": "/uploads/players/real-madrid/eder-militao.png"
+      },
+      {
+        "name": "Dean Huijsen",
+        "number": 4,
+        "age": 21,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€67M",
+        "photoUrl": "/uploads/players/real-madrid/dean-huijsen.png"
+      },
+      {
+        "name": "Ibrahima Konaté",
+        "number": 16,
+        "age": 27,
+        "height": 193,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€44M",
+        "photoUrl": "/uploads/players/real-madrid/ibrahima-konate.png"
+      },
+      {
+        "name": "Antonio Rüdiger",
+        "number": 22,
+        "age": 33,
+        "height": 190,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€2.1M",
+        "photoUrl": "/uploads/players/real-madrid/antonio-rudiger.png"
+      },
+      {
+        "name": "Marc Cucurella",
+        "number": 17,
+        "age": 28,
+        "height": 175,
+        "position": "Defesa",
+        "detailedPosition": "DE, ADE",
+        "marketValue": "€55M",
+        "photoUrl": "/uploads/players/real-madrid/marc-cucurella.png"
+      },
+      {
+        "name": "Álvaro Carreras",
+        "number": 18,
+        "age": 23,
+        "height": 186,
+        "position": "Defesa",
+        "detailedPosition": "DE",
+        "marketValue": "€56M",
+        "photoUrl": "/uploads/players/real-madrid/alvaro-carreras.png"
+      },
+      {
+        "name": "Ferland Mendy",
+        "number": 23,
+        "age": 31,
+        "height": 178,
+        "position": "Defesa",
+        "detailedPosition": "DE",
+        "marketValue": "€2.5M",
+        "photoUrl": "/uploads/players/real-madrid/ferland-mendy.png"
+      },
+      {
+        "name": "Eduardo Camavinga",
+        "number": 6,
+        "age": 24,
+        "height": 182,
+        "position": "Médio",
+        "detailedPosition": "MDC, MC, ME, DE",
+        "marketValue": "€59M",
+        "photoUrl": "/uploads/players/real-madrid/eduardo-camavinga.png"
+      },
+      {
+        "name": "Aurélien Tchouaméni",
+        "number": 14,
+        "age": 26,
+        "height": 185,
+        "position": "Médio",
+        "detailedPosition": "MDC, MC, DC",
+        "marketValue": "€66M",
+        "photoUrl": "/uploads/players/real-madrid/aurelien-tchouameni.png"
+      },
+      {
+        "name": "Bernardo Silva",
+        "number": 20,
+        "age": 32,
+        "height": 173,
+        "position": "Médio",
+        "detailedPosition": "MDC, MOC, ED, MC",
+        "marketValue": "€15M",
+        "photoUrl": "/uploads/players/real-madrid/bernardo-silva.png"
+      },
+      {
+        "name": "Rodrygo",
+        "number": 11,
+        "age": 25,
+        "height": 173,
+        "position": "Médio",
+        "detailedPosition": "MD",
+        "marketValue": "€41M",
+        "photoUrl": "/uploads/players/real-madrid/rodrygo.png"
+      },
+      {
+        "name": "Jude Bellingham",
+        "number": 5,
+        "age": 23,
+        "height": 186,
+        "position": "Médio",
+        "detailedPosition": "MOC, MC, ME",
+        "marketValue": "€150M",
+        "photoUrl": "/uploads/players/real-madrid/jude-bellingham.png"
+      },
+      {
+        "name": "Arda Güler",
+        "number": 15,
+        "age": 21,
+        "height": 175,
+        "position": "Médio",
+        "detailedPosition": "MOC, ED, MC, ME, MD, PL, MDC",
+        "marketValue": "€95M",
+        "photoUrl": "/uploads/players/real-madrid/arda-guler.png"
+      },
+      {
+        "name": "Endrick",
+        "number": 9,
+        "age": 20,
+        "height": 173,
+        "position": "Avançado",
+        "detailedPosition": "ED, PL",
+        "marketValue": "€49M",
+        "photoUrl": "/uploads/players/real-madrid/endrick.png"
+      },
+      {
+        "name": "Brahim Díaz",
+        "number": 21,
+        "age": 27,
+        "height": 171,
+        "position": "Avançado",
+        "detailedPosition": "ED, PL, MD, ME, MOC",
+        "marketValue": "€23M",
+        "photoUrl": "/uploads/players/real-madrid/brahim-diaz.png"
+      },
+      {
+        "name": "Vinícius Júnior",
+        "number": 7,
+        "age": 26,
+        "height": 177,
+        "position": "Avançado",
+        "detailedPosition": "EE, PL",
+        "marketValue": "€99M"
+      },
+      {
+        "name": "Yan Diomande",
+        "number": 25,
+        "age": 20,
+        "height": 180,
+        "position": "Avançado",
+        "detailedPosition": "EE, ED, MD, ME",
+        "marketValue": "€110M",
+        "photoUrl": "/uploads/players/real-madrid/yan-diomande.png"
+      },
+      {
+        "name": "Kylian Mbappé",
+        "number": 10,
+        "age": 28,
+        "height": 178,
+        "position": "Avançado",
+        "detailedPosition": "PL, EE",
+        "marketValue": "€120M",
+        "photoUrl": "/uploads/players/real-madrid/kylian-mbappe.png"
+      },
+      {
+        "name": "Carlos Espí",
+        "number": 19,
+        "age": 21,
+        "height": 185,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": "€28M",
+        "photoUrl": "/uploads/players/real-madrid/carlos-espi.png"
+      }
+    ]
+  },
+  "ATM": {
+    "name": "Atlético Madrid",
+    "coach": {
+      "name": "Diego Simeone",
+      "age": 56,
+      "height": null,
+      "marketValue": "",
+      "photoUrl": "/uploads/coaches/atletico-madrid/diego-simeone.png"
+    },
+    "players": [
+      {
+        "name": "Juan Musso",
+        "number": 1,
+        "age": 32,
+        "height": 191,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€2M",
+        "photoUrl": "/uploads/players/atletico-madrid/juan-musso.png"
+      },
+      {
+        "name": "Jan Oblak",
+        "number": 13,
+        "age": 33,
+        "height": 189,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€12M",
+        "photoUrl": "/uploads/players/atletico-madrid/jan-oblak.png"
+      },
+      {
+        "name": "Salvi Esquivel",
+        "number": 25,
+        "age": 21,
+        "height": 193,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€1.7M"
+      },
+      {
+        "name": "Marcos Llorente",
+        "number": 14,
+        "age": 31,
+        "height": 184,
+        "position": "Defesa",
+        "detailedPosition": "DD, MC, MD, MDC",
+        "marketValue": "€12M",
+        "photoUrl": "/uploads/players/atletico-madrid/marcos-llorente.png"
+      },
+      {
+        "name": "Dávid Hancko",
+        "number": 17,
+        "age": 29,
+        "height": 188,
+        "position": "Defesa",
+        "detailedPosition": "DC, DE",
+        "marketValue": "€39M",
+        "photoUrl": "/uploads/players/atletico-madrid/david-hancko.png"
+      },
+      {
+        "name": "Marc Pubill",
+        "number": 18,
+        "age": 23,
+        "height": 190,
+        "position": "Defesa",
+        "detailedPosition": "DC, DD",
+        "marketValue": "€68M",
+        "photoUrl": "/uploads/players/atletico-madrid/marc-pubill.png"
+      },
+      {
+        "name": "Cristian Romero",
+        "number": 21,
+        "age": 28,
+        "height": 185,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€41M",
+        "photoUrl": "/uploads/players/atletico-madrid/cristian-romero.png"
+      },
+      {
+        "name": "Robin Le Normand",
+        "number": 24,
+        "age": 30,
+        "height": 187,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€18M",
+        "photoUrl": "/uploads/players/atletico-madrid/robin-le-normand.png"
+      },
+      {
+        "name": "Dani Martínez",
+        "number": 30,
+        "age": 22,
+        "height": 186,
+        "position": "Defesa",
+        "detailedPosition": "DE",
+        "marketValue": ""
+      },
+      {
+        "name": "Alejandro Grimaldo",
+        "number": 22,
+        "age": 31,
+        "height": 170,
+        "position": "Defesa",
+        "detailedPosition": "ADE, DE, ME",
+        "marketValue": "€20M"
+      },
+      {
+        "name": "Morten Hjulmand",
+        "number": 23,
+        "age": 27,
+        "height": 185,
+        "position": "Médio",
+        "detailedPosition": "MDC, MC",
+        "marketValue": "€42M",
+        "photoUrl": "/uploads/players/atletico-madrid/morten-hjulmand.png"
+      },
+      {
+        "name": "Obed Vargas",
+        "number": 3,
+        "age": 21,
+        "height": null,
+        "position": "Médio",
+        "detailedPosition": "MC, ME",
+        "marketValue": "€14M"
+      },
+      {
+        "name": "Rodrigo Mendoza",
+        "number": 4,
+        "age": 21,
+        "height": null,
+        "position": "Médio",
+        "detailedPosition": "MC, MDC, MOC, ME",
+        "marketValue": "€24M"
+      },
+      {
+        "name": "Johnny Cardoso",
+        "number": 5,
+        "age": 25,
+        "height": 182,
+        "position": "Médio",
+        "detailedPosition": "MC, MDC",
+        "marketValue": "€22M",
+        "photoUrl": "/uploads/players/atletico-madrid/johnny-cardoso.png"
+      },
+      {
+        "name": "Koke",
+        "number": 6,
+        "age": 34,
+        "height": 177,
+        "position": "Médio",
+        "detailedPosition": "MC, MDC",
+        "marketValue": "€2.8M",
+        "photoUrl": "/uploads/players/atletico-madrid/koke.png"
+      },
+      {
+        "name": "Pablo Barrios",
+        "number": 8,
+        "age": 23,
+        "height": 181,
+        "position": "Médio",
+        "detailedPosition": "MC, MDC",
+        "marketValue": "€69M",
+        "photoUrl": "/uploads/players/atletico-madrid/pablo-barrios.png"
+      },
+      {
+        "name": "Giuliano Simeone",
+        "number": 20,
+        "age": 24,
+        "height": 184,
+        "position": "Médio",
+        "detailedPosition": "MD, ED, ADD",
+        "marketValue": "€41M",
+        "photoUrl": "/uploads/players/atletico-madrid/giuliano-simeone.png"
+      },
+      {
+        "name": "Álex Baena",
+        "number": 10,
+        "age": 25,
+        "height": 174,
+        "position": "Médio",
+        "detailedPosition": "ME, EE, MOC, PL, MD, MC",
+        "marketValue": "€44M",
+        "photoUrl": "/uploads/players/atletico-madrid/alex-baena.png"
+      },
+      {
+        "name": "Ademola Lookman",
+        "number": 11,
+        "age": 29,
+        "height": 174,
+        "position": "Médio",
+        "detailedPosition": "ME, PL, MOC, EE",
+        "marketValue": "€40M",
+        "photoUrl": "/uploads/players/atletico-madrid/ademola-lookman.png"
+      },
+      {
+        "name": "Arnau Ortiz",
+        "number": 16,
+        "age": 25,
+        "height": 175,
+        "position": "Médio",
+        "detailedPosition": "ME",
+        "marketValue": "€5.7M"
+      },
+      {
+        "name": "Lee Kang-In",
+        "number": 7,
+        "age": 25,
+        "height": 173,
+        "position": "Avançado",
+        "detailedPosition": "PL, ED, MD, MOC, MC",
+        "marketValue": "€39M",
+        "photoUrl": "/uploads/players/atletico-madrid/lee-kang-in.png"
+      },
+      {
+        "name": "Alexander Sørloth",
+        "number": 9,
+        "age": 31,
+        "height": 194,
+        "position": "Avançado",
+        "detailedPosition": "PL, ED",
+        "marketValue": "€12M"
+      },
+      {
+        "name": "Jonathan David",
+        "number": 15,
+        "age": 26,
+        "height": 177,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": "€33M",
+        "photoUrl": "/uploads/players/atletico-madrid/jonathan-david.png"
+      },
+      {
+        "name": "Julián Álvarez",
+        "number": 19,
+        "age": 26,
+        "height": 170,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": "€100M",
+        "photoUrl": "/uploads/players/atletico-madrid/julian-alvarez.png"
+      }
+    ]
+  },
+  "BET": {
+    "name": "Real Betis",
+    "coach": {
+      "name": "Manuel Pellegrini",
+      "age": 73,
+      "height": null,
+      "marketValue": "",
+      "photoUrl": "/uploads/coaches/real-betis/manuel-pellegrini.png"
+    },
+    "players": [
+      {
+        "name": "Álvaro Vallés",
+        "number": 1,
+        "age": 29,
+        "height": null,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€11M",
+        "photoUrl": "/uploads/players/real-betis/alvaro-valles.png"
+      },
+      {
+        "name": "Diego Conde",
+        "number": 13,
+        "age": 28,
+        "height": 185,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€2.2M",
+        "photoUrl": "/uploads/players/real-betis/diego-conde.png"
+      },
+      {
+        "name": "Héctor Bellerín",
+        "number": 2,
+        "age": 31,
+        "height": 178,
+        "position": "Defesa",
+        "detailedPosition": "DD",
+        "marketValue": "€2M",
+        "photoUrl": "/uploads/players/real-betis/hector-bellerin.png"
+      },
+      {
+        "name": "Ángel Ortiz",
+        "number": 12,
+        "age": 22,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DD",
+        "marketValue": "€7.7M",
+        "photoUrl": "/uploads/players/real-betis/angel-ortiz.png"
+      },
+      {
+        "name": "Aitor Ruibal",
+        "number": 24,
+        "age": 30,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DD, EE, PL, ED",
+        "marketValue": "€2.4M",
+        "photoUrl": "/uploads/players/real-betis/aitor-ruibal.png"
+      },
+      {
+        "name": "Diego Llorente",
+        "number": 3,
+        "age": 33,
+        "height": 185,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€1.9M",
+        "photoUrl": "/uploads/players/real-betis/diego-llorente.png"
+      },
+      {
+        "name": "Natan",
+        "number": 4,
+        "age": 25,
+        "height": 188,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€33M",
+        "photoUrl": "/uploads/players/real-betis/natan.png"
+      },
+      {
+        "name": "Marc Bartra",
+        "number": 5,
+        "age": 35,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€690K",
+        "photoUrl": "/uploads/players/real-betis/marc-bartra.png"
+      },
+      {
+        "name": "Valentín Gómez",
+        "number": 16,
+        "age": 23,
+        "height": 180,
+        "position": "Defesa",
+        "detailedPosition": "DC, DE",
+        "marketValue": "€15M",
+        "photoUrl": "/uploads/players/real-betis/valentin-gomez.png"
+      },
+      {
+        "name": "Fran García",
+        "number": 11,
+        "age": 27,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DE",
+        "marketValue": "€8.9M",
+        "photoUrl": "/uploads/players/real-betis/fran-garcia.png"
+      },
+      {
+        "name": "Júnior Firpo",
+        "number": 23,
+        "age": 30,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DE",
+        "marketValue": "€2.3M",
+        "photoUrl": "/uploads/players/real-betis/junior-firpo.png"
+      },
+      {
+        "name": "Facundo Bernal",
+        "number": 6,
+        "age": 23,
+        "height": null,
+        "position": "Médio",
+        "detailedPosition": "MDC, MC",
+        "marketValue": "€13M",
+        "photoUrl": "/uploads/players/real-betis/facundo-bernal.png"
+      },
+      {
+        "name": "Nelson Deossa",
+        "number": 18,
+        "age": 26,
+        "height": 185,
+        "position": "Médio",
+        "detailedPosition": "MDC, MOC, MC, PL",
+        "marketValue": "€10M",
+        "photoUrl": "/uploads/players/real-betis/nelson-deossa.png"
+      },
+      {
+        "name": "Marc Roca",
+        "number": 21,
+        "age": 30,
+        "height": 184,
+        "position": "Médio",
+        "detailedPosition": "MDC, MC",
+        "marketValue": "€2.7M",
+        "photoUrl": "/uploads/players/real-betis/marc-roca.png"
+      },
+      {
+        "name": "Dani Ceballos",
+        "number": 25,
+        "age": 30,
+        "height": 179,
+        "position": "Médio",
+        "detailedPosition": "MDC",
+        "marketValue": "€4.9M",
+        "photoUrl": "/uploads/players/real-betis/dani-ceballos.png"
+      },
+      {
+        "name": "Álvaro Fidalgo",
+        "number": 15,
+        "age": 29,
+        "height": 176,
+        "position": "Médio",
+        "detailedPosition": "MC, MOC, MDC",
+        "marketValue": "€4.2M",
+        "photoUrl": "/uploads/players/real-betis/alvaro-fidalgo.png"
+      },
+      {
+        "name": "Giovani Lo Celso",
+        "number": 20,
+        "age": 30,
+        "height": null,
+        "position": "Médio",
+        "detailedPosition": "MC, ED, MOC",
+        "marketValue": "€5.3M",
+        "photoUrl": "/uploads/players/real-betis/giovani-lo-celso.png"
+      },
+      {
+        "name": "Pablo Fornals",
+        "number": 8,
+        "age": 30,
+        "height": 178,
+        "position": "Médio",
+        "detailedPosition": "MOC, MC, MDC, ED",
+        "marketValue": "€6.5M",
+        "photoUrl": "/uploads/players/real-betis/pablo-fornals.png"
+      },
+      {
+        "name": "Isco",
+        "number": 22,
+        "age": 34,
+        "height": 176,
+        "position": "Médio",
+        "detailedPosition": "MOC",
+        "marketValue": "€2.2M",
+        "photoUrl": "/uploads/players/real-betis/isco.png"
+      },
+      {
+        "name": "Antony",
+        "number": 7,
+        "age": 26,
+        "height": 172,
+        "position": "Avançado",
+        "detailedPosition": "ED, MD",
+        "marketValue": "€41M",
+        "photoUrl": "/uploads/players/real-betis/antony.png"
+      },
+      {
+        "name": "Abdessamad Ezzalzouli",
+        "number": 10,
+        "age": 25,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "EE, ME",
+        "marketValue": "€40M"
+      },
+      {
+        "name": "Iker Losada",
+        "number": 14,
+        "age": 25,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "EE, MOC",
+        "marketValue": "€1.5M",
+        "photoUrl": "/uploads/players/real-betis/iker-losada.png"
+      },
+      {
+        "name": "Rodrigo Riquelme",
+        "number": 17,
+        "age": 26,
+        "height": 173,
+        "position": "Avançado",
+        "detailedPosition": "EE, ED",
+        "marketValue": "€3.9M",
+        "photoUrl": "/uploads/players/real-betis/rodrigo-riquelme.png"
+      },
+      {
+        "name": "Juan Hernández",
+        "number": 9,
+        "age": 27,
+        "height": 175,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": "€19M"
+      },
+      {
+        "name": "Troy Parrott",
+        "number": 19,
+        "age": 24,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": "€35M",
+        "photoUrl": "/uploads/players/real-betis/troy-parrott.png"
+      }
+    ]
+  },
+  "SEV": {
+    "name": "Sevilla",
+    "coach": {
+      "name": "Luis García",
+      "age": 54,
+      "height": null,
+      "marketValue": ""
+    },
+    "players": [
+      {
+        "name": "Odysseas Vlachodimos",
+        "number": 1,
+        "age": 32,
+        "height": 188,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€2.1M",
+        "photoUrl": "/uploads/players/sevilla/odysseas-vlachodimos.png"
+      },
+      {
+        "name": "Fran González",
+        "number": 13,
+        "age": 21,
+        "height": 201,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€4.7M"
+      },
+      {
+        "name": "Juan Iglesias",
+        "number": 2,
+        "age": 28,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DD, ADE, ADD, DC",
+        "marketValue": "€6.3M",
+        "photoUrl": "/uploads/players/sevilla/juan-iglesias.png"
+      },
+      {
+        "name": "José Ángel Carmona",
+        "number": 22,
+        "age": 24,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DD, DC, ADD",
+        "marketValue": "€11M"
+      },
+      {
+        "name": "Kike Salas",
+        "number": 4,
+        "age": 24,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€16M",
+        "photoUrl": "/uploads/players/sevilla/kike-salas.png"
+      },
+      {
+        "name": "Andrés López",
+        "number": 5,
+        "age": 23,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": ""
+      },
+      {
+        "name": "Arouna Sangante",
+        "number": 12,
+        "age": 24,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DC, DD",
+        "marketValue": "€9.4M",
+        "photoUrl": "/uploads/players/sevilla/arouna-sangante.png"
+      },
+      {
+        "name": "Fábio Cardoso",
+        "number": 15,
+        "age": 32,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€1.1M"
+      },
+      {
+        "name": "Marcão",
+        "number": 23,
+        "age": 30,
+        "height": null,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€1.7M",
+        "photoUrl": "/uploads/players/sevilla/marcao.png"
+      },
+      {
+        "name": "Julio Díaz",
+        "number": 3,
+        "age": 21,
+        "height": 170,
+        "position": "Defesa",
+        "detailedPosition": "DE",
+        "marketValue": ""
+      },
+      {
+        "name": "Gabriel Suazo",
+        "number": 17,
+        "age": 29,
+        "height": 178,
+        "position": "Defesa",
+        "detailedPosition": "DE, ADE, ME",
+        "marketValue": "€5.8M",
+        "photoUrl": "/uploads/players/sevilla/gabriel-suazo.png"
+      },
+      {
+        "name": "Giorgi Kochorashvili",
+        "number": 8,
+        "age": 27,
+        "height": 178,
+        "position": "Médio",
+        "detailedPosition": "MDC, MC",
+        "marketValue": "€2.5M",
+        "photoUrl": "/uploads/players/sevilla/giorgi-kochorashvili.png"
+      },
+      {
+        "name": "Lucien Agoumé",
+        "number": 6,
+        "age": 24,
+        "height": null,
+        "position": "Médio",
+        "detailedPosition": "MC, MDC",
+        "marketValue": "€17M",
+        "photoUrl": "/uploads/players/sevilla/lucien-agoume.png"
+      },
+      {
+        "name": "Manu Bueno",
+        "number": 14,
+        "age": 22,
+        "height": null,
+        "position": "Médio",
+        "detailedPosition": "MC, MDC",
+        "marketValue": "",
+        "photoUrl": "/uploads/players/sevilla/manu-bueno.png"
+      },
+      {
+        "name": "Jon Guridi",
+        "number": 18,
+        "age": 31,
+        "height": 178,
+        "position": "Médio",
+        "detailedPosition": "MC, MOC, MDC",
+        "marketValue": "€1.3M",
+        "photoUrl": "/uploads/players/sevilla/jon-guridi.png"
+      },
+      {
+        "name": "Youssouf Fofana",
+        "number": 24,
+        "age": 27,
+        "height": null,
+        "position": "Médio",
+        "detailedPosition": "MC, MDC, MOC",
+        "marketValue": "€13M",
+        "photoUrl": "/uploads/players/sevilla/youssouf-fofana.png"
+      },
+      {
+        "name": "Alfon González",
+        "number": 7,
+        "age": 27,
+        "height": 173,
+        "position": "Médio",
+        "detailedPosition": "ME",
+        "marketValue": "€2M"
+      },
+      {
+        "name": "Chidera Ejuke",
+        "number": 21,
+        "age": 28,
+        "height": null,
+        "position": "Médio",
+        "detailedPosition": "ME, EE, MD",
+        "marketValue": "€1.9M",
+        "photoUrl": "/uploads/players/sevilla/chidera-ejuke.png"
+      },
+      {
+        "name": "Peque Fernández",
+        "number": 10,
+        "age": 24,
+        "height": null,
+        "position": "Médio",
+        "detailedPosition": "MOC, MC",
+        "marketValue": "€2.4M"
+      },
+      {
+        "name": "Rubén Vargas",
+        "number": 11,
+        "age": 28,
+        "height": 178,
+        "position": "Avançado",
+        "detailedPosition": "ED, EE, MD",
+        "marketValue": "€16M",
+        "photoUrl": "/uploads/players/sevilla/ruben-vargas.png"
+      },
+      {
+        "name": "Félix Correia",
+        "number": 20,
+        "age": 25,
+        "height": 178,
+        "position": "Avançado",
+        "detailedPosition": "EE, ME, ED",
+        "marketValue": "€11M",
+        "photoUrl": "/uploads/players/sevilla/felix-correia.png"
+      },
+      {
+        "name": "Robbie Ure",
+        "number": 9,
+        "age": 22,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": "€9.4M"
+      },
+      {
+        "name": "Isaac Romero",
+        "number": 16,
+        "age": 26,
+        "height": 183,
+        "position": "Avançado",
+        "detailedPosition": "PL, MOC",
+        "marketValue": "€5.4M",
+        "photoUrl": "/uploads/players/sevilla/isaac-romero.png"
+      },
+      {
+        "name": "Lucas Stassin",
+        "number": 19,
+        "age": 22,
+        "height": null,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": "€16M",
+        "photoUrl": "/uploads/players/sevilla/lucas-stassin.png"
+      }
+    ]
+  },
+  "ATH": {
+    "name": "Athletic Bilbao",
+    "coach": {
+      "name": "Edin Terzić",
+      "age": 44,
+      "height": null,
+      "marketValue": ""
+    },
+    "players": [
+      {
+        "name": "Unai Simón",
+        "number": 1,
+        "age": 29,
+        "height": 190,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "€22M",
+        "photoUrl": "/uploads/players/athletic-club/unai-simon.png"
+      },
+      {
+        "name": "Álex Padilla",
+        "number": 13,
+        "age": 23,
+        "height": 190,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "marketValue": "",
+        "photoUrl": "/uploads/players/athletic-club/alex-padilla.png"
+      },
+      {
+        "name": "Jesús Areso",
+        "number": 12,
+        "age": 27,
+        "height": 182,
+        "position": "Defesa",
+        "detailedPosition": "DD",
+        "marketValue": "€4.9M"
+      },
+      {
+        "name": "Hugo Rincón",
+        "number": 15,
+        "age": 23,
+        "height": 183,
+        "position": "Defesa",
+        "detailedPosition": "DD",
+        "marketValue": "€4.1M",
+        "photoUrl": "/uploads/players/athletic-club/hugo-rincon.png"
+      },
+      {
+        "name": "Daniel Vivian",
+        "number": 3,
+        "age": 27,
+        "height": 183,
+        "position": "Defesa",
+        "detailedPosition": "DC, DD",
+        "marketValue": "€22M",
+        "photoUrl": "/uploads/players/athletic-club/daniel-vivian.png"
+      },
+      {
+        "name": "Aitor Paredes",
+        "number": 4,
+        "age": 26,
+        "height": 186,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€9M"
+      },
+      {
+        "name": "Yeray Álvarez",
+        "number": 5,
+        "age": 31,
+        "height": 183,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€840K"
+      },
+      {
+        "name": "Aymeric Laporte",
+        "number": 14,
+        "age": 32,
+        "height": 191,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "marketValue": "€5.8M",
+        "photoUrl": "/uploads/players/athletic-club/aymeric-laporte.png"
+      },
+      {
+        "name": "Yuri Berchiche",
+        "number": 17,
+        "age": 36,
+        "height": 180,
+        "position": "Defesa",
+        "detailedPosition": "DE, DC",
+        "marketValue": "€950K",
+        "photoUrl": "/uploads/players/athletic-club/yuri-berchiche.png"
+      },
+      {
+        "name": "Beñat Prados",
+        "number": 6,
+        "age": 25,
+        "height": 178,
+        "position": "Médio",
+        "detailedPosition": "MDC",
+        "marketValue": "€14M"
+      },
+      {
+        "name": "Iñigo Ruiz de Galarreta",
+        "number": 16,
+        "age": 33,
+        "height": 174,
+        "position": "Médio",
+        "detailedPosition": "MDC",
+        "marketValue": "€1.3M"
+      },
+      {
+        "name": "Mikel Jauregizar",
+        "number": 18,
+        "age": 23,
+        "height": 177,
+        "position": "Médio",
+        "detailedPosition": "MDC, MC",
+        "marketValue": "€26M"
+      },
+      {
+        "name": "Alejandro Rego",
+        "number": 20,
+        "age": 23,
+        "height": 192,
+        "position": "Médio",
+        "detailedPosition": "MDC, DC",
+        "marketValue": "€6.4M"
+      },
+      {
+        "name": "Beñat Gerenabarrena",
+        "number": 24,
+        "age": 23,
+        "height": 173,
+        "position": "Médio",
+        "detailedPosition": "MC, MDC, DD",
+        "marketValue": "€6.1M"
+      },
+      {
+        "name": "Álvaro Djaló",
+        "number": 25,
+        "age": 27,
+        "height": 175,
+        "position": "Médio",
+        "detailedPosition": "ME, MOC",
+        "marketValue": "€2.4M"
+      },
+      {
+        "name": "Oihan Sancet",
+        "number": 8,
+        "age": 26,
+        "height": 188,
+        "position": "Médio",
+        "detailedPosition": "MOC",
+        "marketValue": "€25M",
+        "photoUrl": "/uploads/players/athletic-club/oihan-sancet.png"
+      },
+      {
+        "name": "Peio Canales",
+        "number": 28,
+        "age": 21,
+        "height": 175,
+        "position": "Médio",
+        "detailedPosition": "MOC, MDC, PL",
+        "marketValue": "€13M",
+        "photoUrl": "/uploads/players/athletic-club/peio-canales.png"
+      },
+      {
+        "name": "Alex Berenguer",
+        "number": 7,
+        "age": 31,
+        "height": 175,
+        "position": "Avançado",
+        "detailedPosition": "ED, EE, MOC",
+        "marketValue": "€2M",
+        "photoUrl": "/uploads/players/athletic-club/alex-berenguer.png"
+      },
+      {
+        "name": "Nico Serrano",
+        "number": 22,
+        "age": 23,
+        "height": 178,
+        "position": "Avançado",
+        "detailedPosition": "ED",
+        "marketValue": "€1.5M"
+      },
+      {
+        "name": "Robert Navarro",
+        "number": 23,
+        "age": 24,
+        "height": 178,
+        "position": "Avançado",
+        "detailedPosition": "ED, EE, MOC",
+        "marketValue": "€7.7M",
+        "photoUrl": "/uploads/players/athletic-club/robert-navarro.png"
+      },
+      {
+        "name": "Nico Williams",
+        "number": 10,
+        "age": 24,
+        "height": 181,
+        "position": "Avançado",
+        "detailedPosition": "EE, ME",
+        "marketValue": "€67M",
+        "photoUrl": "/uploads/players/athletic-club/nico-williams.png"
+      },
+      {
+        "name": "Iñaki Williams",
+        "number": 9,
+        "age": 32,
+        "height": 186,
+        "position": "Avançado",
+        "detailedPosition": "PL, ED, EE",
+        "marketValue": "€5.9M",
+        "photoUrl": "/uploads/players/athletic-club/inaki-williams.png"
+      },
+      {
+        "name": "Gorka Guruzeta",
+        "number": 11,
+        "age": 30,
+        "height": 188,
+        "position": "Avançado",
+        "detailedPosition": "PL, MOC",
+        "marketValue": "€4.3M",
+        "photoUrl": "/uploads/players/athletic-club/gorka-guruzeta.png"
+      },
+      {
+        "name": "Maroan Sannadi",
+        "number": 21,
+        "age": 25,
+        "height": 192,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "marketValue": "€2.4M",
+        "photoUrl": "/uploads/players/athletic-club/maroan-sannadi.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,741 @@
+{
+  "description": "16 estatísticas confirmadas da La Liga prontas a ligar ao seed.js (formato models/Match.js)",
+  "matches": [
+    {
+      "home": "ATH",
+      "away": "SEV",
+      "stats": {
+        "shots": {
+          "home": 14,
+          "away": 7
+        },
+        "shotsOnTarget": {
+          "home": 6,
+          "away": 4
+        },
+        "possession": {
+          "home": 65,
+          "away": 35
+        },
+        "passes": {
+          "home": 499,
+          "away": 243
+        },
+        "passAccuracy": {
+          "home": 85,
+          "away": 78
+        },
+        "fouls": {
+          "home": 11,
+          "away": 17
+        },
+        "yellowCards": {
+          "home": 2,
+          "away": 4
+        },
+        "redCards": {
+          "home": 1,
+          "away": 0
+        },
+        "offsides": {
+          "home": 0,
+          "away": 3
+        },
+        "corners": {
+          "home": 10,
+          "away": 3
+        }
+      }
+    },
+    {
+      "home": "ATH",
+      "away": "BET",
+      "stats": {
+        "shots": {
+          "home": 18,
+          "away": 11
+        },
+        "shotsOnTarget": {
+          "home": 4,
+          "away": 4
+        },
+        "possession": {
+          "home": 49,
+          "away": 51
+        },
+        "passes": {
+          "home": 391,
+          "away": 468
+        },
+        "passAccuracy": {
+          "home": 84,
+          "away": 82
+        },
+        "fouls": {
+          "home": 9,
+          "away": 8
+        },
+        "yellowCards": {
+          "home": 1,
+          "away": 3
+        },
+        "redCards": {
+          "home": 1,
+          "away": 0
+        },
+        "offsides": {
+          "home": 3,
+          "away": 4
+        },
+        "corners": {
+          "home": 5,
+          "away": 3
+        }
+      }
+    },
+    {
+      "home": "SEV",
+      "away": "BET",
+      "stats": {
+        "shots": {
+          "home": 20,
+          "away": 5
+        },
+        "shotsOnTarget": {
+          "home": 5,
+          "away": 3
+        },
+        "possession": {
+          "home": 50,
+          "away": 50
+        },
+        "passes": {
+          "home": 387,
+          "away": 338
+        },
+        "passAccuracy": {
+          "home": 82,
+          "away": 80
+        },
+        "fouls": {
+          "home": 21,
+          "away": 15
+        },
+        "yellowCards": {
+          "home": 7,
+          "away": 4
+        },
+        "redCards": {
+          "home": 0,
+          "away": 0
+        },
+        "offsides": {
+          "home": 2,
+          "away": 1
+        },
+        "corners": {
+          "home": 7,
+          "away": 2
+        }
+      }
+    },
+    {
+      "home": "ATH",
+      "away": "ATM",
+      "stats": {
+        "shots": {
+          "home": 9,
+          "away": 13
+        },
+        "shotsOnTarget": {
+          "home": 4,
+          "away": 5
+        },
+        "possession": {
+          "home": 39,
+          "away": 61
+        },
+        "passes": {
+          "home": 370,
+          "away": 598
+        },
+        "passAccuracy": {
+          "home": 86,
+          "away": 91
+        },
+        "fouls": {
+          "home": 8,
+          "away": 6
+        },
+        "yellowCards": {
+          "home": 0,
+          "away": 1
+        },
+        "redCards": {
+          "home": 0,
+          "away": 0
+        },
+        "offsides": {
+          "home": 0,
+          "away": 2
+        },
+        "corners": {
+          "home": 3,
+          "away": 8
+        }
+      }
+    },
+    {
+      "home": "SEV",
+      "away": "ATM",
+      "stats": {
+        "shots": {
+          "home": 16,
+          "away": 11
+        },
+        "shotsOnTarget": {
+          "home": 5,
+          "away": 5
+        },
+        "possession": {
+          "home": 42,
+          "away": 58
+        },
+        "passes": {
+          "home": 319,
+          "away": 477
+        },
+        "passAccuracy": {
+          "home": 83,
+          "away": 87
+        },
+        "fouls": {
+          "home": 20,
+          "away": 16
+        },
+        "yellowCards": {
+          "home": 2,
+          "away": 2
+        },
+        "redCards": {
+          "home": 0,
+          "away": 0
+        },
+        "offsides": {
+          "home": 1,
+          "away": 1
+        },
+        "corners": {
+          "home": 4,
+          "away": 2
+        }
+      }
+    },
+    {
+      "home": "ATM",
+      "away": "BET",
+      "stats": {
+        "shots": {
+          "home": 13,
+          "away": 11
+        },
+        "shotsOnTarget": {
+          "home": 6,
+          "away": 8
+        },
+        "possession": {
+          "home": 60,
+          "away": 40
+        },
+        "passes": {
+          "home": 681,
+          "away": 455
+        },
+        "passAccuracy": {
+          "home": 90,
+          "away": 85
+        },
+        "fouls": {
+          "home": 12,
+          "away": 5
+        },
+        "yellowCards": {
+          "home": 0,
+          "away": 2
+        },
+        "redCards": {
+          "home": 0,
+          "away": 0
+        },
+        "offsides": {
+          "home": 3,
+          "away": 5
+        },
+        "corners": {
+          "home": 8,
+          "away": 3
+        }
+      }
+    },
+    {
+      "home": "BAR",
+      "away": "ATH",
+      "stats": {
+        "shots": {
+          "home": 20,
+          "away": 4
+        },
+        "shotsOnTarget": {
+          "home": 10,
+          "away": 0
+        },
+        "possession": {
+          "home": 72,
+          "away": 28
+        },
+        "passes": {
+          "home": 593,
+          "away": 265
+        },
+        "passAccuracy": {
+          "home": 92,
+          "away": 76
+        },
+        "fouls": {
+          "home": 13,
+          "away": 6
+        },
+        "yellowCards": {
+          "home": 1,
+          "away": 2
+        },
+        "redCards": {
+          "home": 0,
+          "away": 0
+        },
+        "offsides": {
+          "home": 8,
+          "away": 5
+        },
+        "corners": {
+          "home": 12,
+          "away": 5
+        }
+      }
+    },
+    {
+      "home": "SEV",
+      "away": "BAR",
+      "stats": {
+        "shots": {
+          "home": 7,
+          "away": 24
+        },
+        "shotsOnTarget": {
+          "home": 4,
+          "away": 7
+        },
+        "possession": {
+          "home": 31,
+          "away": 69
+        },
+        "passes": {
+          "home": 232,
+          "away": 617
+        },
+        "passAccuracy": {
+          "home": 73,
+          "away": 92
+        },
+        "fouls": {
+          "home": 10,
+          "away": 11
+        },
+        "yellowCards": {
+          "home": 1,
+          "away": 0
+        },
+        "redCards": {
+          "home": 0,
+          "away": 0
+        },
+        "offsides": {
+          "home": 5,
+          "away": 2
+        },
+        "corners": {
+          "home": 1,
+          "away": 3
+        }
+      }
+    },
+    {
+      "home": "BET",
+      "away": "BAR",
+      "stats": {
+        "shots": {
+          "home": 6,
+          "away": 16
+        },
+        "shotsOnTarget": {
+          "home": 5,
+          "away": 10
+        },
+        "possession": {
+          "home": 42,
+          "away": 58
+        },
+        "passes": {
+          "home": 307,
+          "away": 729
+        },
+        "passAccuracy": {
+          "home": 83,
+          "away": 94
+        },
+        "fouls": {
+          "home": 10,
+          "away": 11
+        },
+        "yellowCards": {
+          "home": 3,
+          "away": 2
+        },
+        "redCards": {
+          "home": 1,
+          "away": 0
+        },
+        "offsides": {
+          "home": 1,
+          "away": 2
+        },
+        "corners": {
+          "home": 2,
+          "away": 5
+        }
+      }
+    },
+    {
+      "home": "BAR",
+      "away": "ATM",
+      "stats": {
+        "shots": {
+          "home": 13,
+          "away": 9
+        },
+        "shotsOnTarget": {
+          "home": 7,
+          "away": 5
+        },
+        "possession": {
+          "home": 58,
+          "away": 42
+        },
+        "passes": {
+          "home": 620,
+          "away": 460
+        },
+        "passAccuracy": {
+          "home": 92,
+          "away": 84
+        },
+        "fouls": {
+          "home": 10,
+          "away": 10
+        },
+        "yellowCards": {
+          "home": 3,
+          "away": 1
+        },
+        "redCards": {
+          "home": 0,
+          "away": 0
+        },
+        "offsides": {
+          "home": 1,
+          "away": 3
+        },
+        "corners": {
+          "home": 5,
+          "away": 7
+        }
+      }
+    },
+    {
+      "home": "ATM",
+      "away": "BAR",
+      "stats": {
+        "shots": {
+          "home": 7,
+          "away": 15
+        },
+        "shotsOnTarget": {
+          "home": 3,
+          "away": 5
+        },
+        "possession": {
+          "home": 48,
+          "away": 52
+        },
+        "passes": {
+          "home": 337,
+          "away": 656
+        },
+        "passAccuracy": {
+          "home": 85,
+          "away": 93
+        },
+        "fouls": {
+          "home": 14,
+          "away": 14
+        },
+        "yellowCards": {
+          "home": 4,
+          "away": 1
+        },
+        "redCards": {
+          "home": 0,
+          "away": 0
+        },
+        "offsides": {
+          "home": 5,
+          "away": 1
+        },
+        "corners": {
+          "home": 4,
+          "away": 2
+        }
+      }
+    },
+    {
+      "home": "ATH",
+      "away": "RMA",
+      "stats": {
+        "shots": {
+          "home": 14,
+          "away": 9
+        },
+        "shotsOnTarget": {
+          "home": 3,
+          "away": 3
+        },
+        "possession": {
+          "home": 60,
+          "away": 40
+        },
+        "passes": {
+          "home": 479,
+          "away": 325
+        },
+        "passAccuracy": {
+          "home": 90,
+          "away": 83
+        },
+        "fouls": {
+          "home": 27,
+          "away": 8
+        },
+        "yellowCards": {
+          "home": 6,
+          "away": 2
+        },
+        "redCards": {
+          "home": 0,
+          "away": 1
+        },
+        "offsides": {
+          "home": 1,
+          "away": 3
+        },
+        "corners": {
+          "home": 8,
+          "away": 4
+        }
+      }
+    },
+    {
+      "home": "RMA",
+      "away": "SEV",
+      "stats": {
+        "shots": {
+          "home": 17,
+          "away": 11
+        },
+        "shotsOnTarget": {
+          "home": 8,
+          "away": 5
+        },
+        "possession": {
+          "home": 64,
+          "away": 36
+        },
+        "passes": {
+          "home": 628,
+          "away": 321
+        },
+        "passAccuracy": {
+          "home": 92,
+          "away": 81
+        },
+        "fouls": {
+          "home": 10,
+          "away": 13
+        },
+        "yellowCards": {
+          "home": 2,
+          "away": 2
+        },
+        "redCards": {
+          "home": 0,
+          "away": 0
+        },
+        "offsides": {
+          "home": 1,
+          "away": 0
+        },
+        "corners": {
+          "home": 1,
+          "away": 2
+        }
+      }
+    },
+    {
+      "home": "BET",
+      "away": "RMA",
+      "stats": {
+        "shots": {
+          "home": 10,
+          "away": 17
+        },
+        "shotsOnTarget": {
+          "home": 6,
+          "away": 6
+        },
+        "possession": {
+          "home": 45,
+          "away": 55
+        },
+        "passes": {
+          "home": 363,
+          "away": 575
+        },
+        "passAccuracy": {
+          "home": 89,
+          "away": 92
+        },
+        "fouls": {
+          "home": 10,
+          "away": 13
+        },
+        "yellowCards": {
+          "home": 3,
+          "away": 4
+        },
+        "redCards": {
+          "home": 0,
+          "away": 0
+        },
+        "offsides": {
+          "home": 1,
+          "away": 2
+        },
+        "corners": {
+          "home": 6,
+          "away": 10
+        }
+      }
+    },
+    {
+      "home": "ATM",
+      "away": "RMA",
+      "stats": {
+        "shots": {
+          "home": 12,
+          "away": 6
+        },
+        "shotsOnTarget": {
+          "home": 7,
+          "away": 3
+        },
+        "possession": {
+          "home": 65,
+          "away": 35
+        },
+        "passes": {
+          "home": 618,
+          "away": 398
+        },
+        "passAccuracy": {
+          "home": 91,
+          "away": 85
+        },
+        "fouls": {
+          "home": 19,
+          "away": 6
+        },
+        "yellowCards": {
+          "home": 2,
+          "away": 2
+        },
+        "redCards": {
+          "home": 0,
+          "away": 0
+        },
+        "offsides": {
+          "home": 2,
+          "away": 2
+        },
+        "corners": {
+          "home": 3,
+          "away": 1
+        }
+      }
+    },
+    {
+      "home": "BAR",
+      "away": "RMA",
+      "stats": {
+        "shots": {
+          "home": 16,
+          "away": 9
+        },
+        "shotsOnTarget": {
+          "home": 6,
+          "away": 5
+        },
+        "possession": {
+          "home": 63,
+          "away": 37
+        },
+        "passes": {
+          "home": 643,
+          "away": 363
+        },
+        "passAccuracy": {
+          "home": 90,
+          "away": 86
+        },
+        "fouls": {
+          "home": 15,
+          "away": 11
+        },
+        "yellowCards": {
+          "home": 3,
+          "away": 3
+        },
+        "redCards": {
+          "home": 0,
+          "away": 0
+        },
+        "offsides": {
+          "home": 3,
+          "away": 3
+        },
+        "corners": {
+          "home": 6,
+          "away": 6
+        }
+      }
+    }
+  ]
+}

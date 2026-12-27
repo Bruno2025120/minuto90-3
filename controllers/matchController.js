@@ -4,7 +4,7 @@ const Team = require('../models/Team');
 // GET /api/matches?league=&status=&round=&search=&page=&limit=
 exports.getMatches = async (req, res, next) => {
   try {
-    const { league, status, round, search, page = 1, limit = 50 } = req.query;
+    const { league, status, round, search, page = 1, limit = 200 } = req.query;
     const filter = {};
 
     if (league) filter.leagueId = league;

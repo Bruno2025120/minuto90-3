@@ -1,0 +1,615 @@
+﻿/* =========================================================
+   Minuto 90+3 — Cartão "Sobre o Clube" + Palmarés Minimalista
+   ========================================================= */
+
+.club-header-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.club-header-stats .stat-pill.club-value-pill {
+  border-color: var(--club-border, rgba(255, 23, 55, 0.45));
+  background: linear-gradient(135deg, var(--club-glow, rgba(255, 23, 55, 0.16)), rgba(255, 255, 255, 0.03));
+}
+
+.club-header-stats .stat-pill.club-value-pill strong {
+  color: var(--club-accent, #ffffff);
+}
+
+html[data-theme="light"] .club-header-stats .stat-pill.club-value-pill strong {
+  color: var(--club-primary, #c8102e);
+}
+
+.club-header-stats .stat-pill.club-trophy-pill {
+  cursor: pointer;
+  border-color: rgba(245, 196, 81, 0.45);
+  background: linear-gradient(135deg, rgba(245, 196, 81, 0.16), rgba(255, 255, 255, 0.03));
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.club-header-stats .stat-pill.club-trophy-pill:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(245, 196, 81, 0.22);
+}
+
+.club-header-stats .stat-pill.club-trophy-pill strong {
+  color: #ffd56b;
+}
+
+html[data-theme="light"] .club-header-stats .stat-pill.club-trophy-pill strong {
+  color: #9a6700;
+}
+
+.club-about-card {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 1.1rem;
+  border-left: 3px solid var(--club-primary, var(--accent, #ff1737)) !important;
+}
+
+.club-about-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.club-about-title {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.club-about-title h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.club-founded-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.22rem 0.68rem;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  background: var(--club-glow, rgba(255, 23, 55, 0.18));
+  border: 1px solid var(--club-border, rgba(255, 23, 55, 0.42));
+  color: #ffffff;
+}
+
+html[data-theme="light"] .club-founded-chip {
+  color: #0f172a;
+}
+
+.club-nickname-tag {
+  font-size: 0.8rem;
+  color: var(--muted, #94a3b8);
+  font-weight: 600;
+}
+
+.club-about-text {
+  margin: 0 0 1rem;
+  line-height: 1.62;
+  font-size: 0.93rem;
+  color: var(--text-soft, #cbd5e1);
+}
+
+html[data-theme="light"] .club-about-text {
+  color: #334155;
+}
+
+.club-about-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 0.75rem;
+}
+
+.club-metric-box {
+  padding: 0.72rem 0.9rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+html[data-theme="light"] .club-metric-box {
+  background: rgba(15, 23, 42, 0.035);
+  border-color: rgba(15, 23, 42, 0.1);
+}
+
+.club-metric-box span {
+  display: block;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--muted, #94a3b8);
+  margin-bottom: 0.2rem;
+}
+
+.club-metric-box strong {
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.club-metric-box small {
+  display: block;
+  margin-top: 0.14rem;
+  font-size: 0.74rem;
+  color: var(--muted, #94a3b8);
+}
+
+/* =========================================================
+   Palmarés & Troféus — Visual Simples e Limpo
+   ========================================================= */
+.club-trophies-section {
+  margin-top: 1.2rem;
+  padding-top: 1.05rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+html[data-theme="light"] .club-trophies-section {
+  border-top-color: rgba(15, 23, 42, 0.09);
+}
+
+.club-trophies-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  margin-bottom: 0.65rem;
+}
+
+.club-trophies-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.55rem;
+}
+
+.club-trophies-title h4 {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.club-trophies-ref {
+  font-size: 0.73rem;
+  color: var(--muted, #94a3b8);
+  font-weight: 400;
+  opacity: 0.85;
+}
+
+.club-trophies-actions {
+  display: flex;
+  align-items: center;
+}
+
+.club-trophies-toggle-all {
+  padding: 0.24rem 0.62rem;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: transparent;
+  color: var(--muted, #94a3b8);
+  font-size: 0.74rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+}
+
+.club-trophies-toggle-all:hover {
+  color: #f8fafc;
+  border-color: rgba(255, 255, 255, 0.26);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+html[data-theme="light"] .club-trophies-toggle-all {
+  border-color: rgba(15, 23, 42, 0.14);
+  color: #475569;
+}
+
+html[data-theme="light"] .club-trophies-toggle-all:hover {
+  color: #0f172a;
+  border-color: rgba(15, 23, 42, 0.3);
+  background: rgba(15, 23, 42, 0.04);
+}
+
+/* Linha única minimalista de totais (sem caixas pesadas) */
+.club-trophies-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0;
+  margin-bottom: 0.8rem;
+  padding: 0.15rem 0 0.25rem;
+}
+
+.trophy-sum-box {
+  display: inline-flex;
+  flex-direction: row-reverse;
+  align-items: baseline;
+  gap: 0.38rem;
+  padding: 0 1.15rem 0 0;
+  margin: 0;
+  background: none;
+  border: none;
+  border-radius: 0;
+}
+
+.trophy-sum-box + .trophy-sum-box {
+  padding-left: 1.15rem;
+  border-left: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+html[data-theme="light"] .trophy-sum-box + .trophy-sum-box {
+  border-left-color: rgba(15, 23, 42, 0.14);
+}
+
+.trophy-sum-box span {
+  font-size: 0.78rem;
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--muted, #94a3b8);
+  font-weight: 500;
+}
+
+.trophy-sum-box strong {
+  font-family: inherit;
+  font-variant-numeric: tabular-nums;
+  font-size: 1rem;
+  font-weight: 700;
+  color: inherit;
+}
+
+.trophy-sum-box.is-total strong {
+  font-size: 1.32rem;
+  font-weight: 800;
+  color: #f5c451;
+}
+
+html[data-theme="light"] .trophy-sum-box.is-total strong {
+  color: #9a6700;
+}
+
+/* Lista vertical elegante separada apenas por linhas finas */
+.club-trophies-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+html[data-theme="light"] .club-trophies-grid {
+  border-top-color: rgba(15, 23, 42, 0.1);
+  border-bottom-color: rgba(15, 23, 42, 0.1);
+}
+
+.trophy-item {
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  overflow: visible;
+  transition: background 0.16s ease;
+}
+
+.trophy-item + .trophy-item {
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+html[data-theme="light"] .trophy-item + .trophy-item {
+  border-top-color: rgba(15, 23, 42, 0.07);
+}
+
+.trophy-item:hover {
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.trophy-item[open] {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+html[data-theme="light"] .trophy-item:hover,
+html[data-theme="light"] .trophy-item[open] {
+  background: rgba(15, 23, 42, 0.025);
+}
+
+.trophy-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 0.72rem 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  user-select: none;
+}
+
+.trophy-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.trophy-item-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.trophy-icon {
+  width: 22px;
+  text-align: center;
+  font-size: 1rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.trophy-name-wrap {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.85rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.trophy-name {
+  font-size: 0.89rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: inherit;
+}
+
+.trophy-last {
+  font-size: 0.76rem;
+  color: var(--muted, #94a3b8);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.trophy-item-right {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-shrink: 0;
+}
+
+/* Número limpo e nítido (sem fonte técnica espremida) */
+.trophy-count-badge {
+  min-width: 34px;
+  height: 24px;
+  padding: 0 0.45rem;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: inherit;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.84rem;
+  font-weight: 700;
+  background: rgba(245, 196, 81, 0.13);
+  border: none;
+  color: #f5c451;
+}
+
+html[data-theme="light"] .trophy-count-badge {
+  background: rgba(202, 138, 4, 0.14);
+  color: #8a5a00;
+}
+
+/* Seta vetorial discreta desenhada por CSS */
+.trophy-chevron {
+  position: relative;
+  width: 16px;
+  height: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0;
+  color: var(--muted, #94a3b8);
+}
+
+.trophy-chevron::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg) translateY(-1px);
+  transition: transform 0.18s ease, color 0.18s ease;
+}
+
+.trophy-item[open] .trophy-chevron {
+  color: #f5c451;
+}
+
+html[data-theme="light"] .trophy-item[open] .trophy-chevron {
+  color: #9a6700;
+}
+
+.trophy-item[open] .trophy-chevron::before {
+  transform: rotate(225deg) translateY(-1px);
+}
+
+/* Anos alinhados por baixo do nome da competição */
+.trophy-years-wrap {
+  padding: 0 0.5rem 0.82rem 2.4rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.34rem;
+}
+
+.trophy-year-chip {
+  padding: 0.16rem 0.52rem;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  background: rgba(255, 255, 255, 0.05);
+  border: none;
+  color: rgba(226, 232, 240, 0.88);
+}
+
+.trophy-year-chip.is-latest {
+  background: var(--club-glow, rgba(245, 196, 81, 0.2));
+  color: #ffffff;
+  font-weight: 700;
+}
+
+html[data-theme="light"] .trophy-year-chip {
+  background: rgba(15, 23, 42, 0.055);
+  color: #334155;
+}
+
+html[data-theme="light"] .trophy-year-chip.is-latest {
+  background: var(--club-primary, #c8102e);
+  color: #ffffff;
+}
+
+.trophy-footnote {
+  margin: 0.7rem 0 0;
+  font-size: 0.71rem;
+  color: var(--muted, #94a3b8);
+  opacity: 0.78;
+  line-height: 1.45;
+}
+
+@media (max-width: 600px) {
+  .club-trophies-summary {
+    gap: 0.45rem 1rem;
+  }
+
+  .trophy-sum-box,
+  .trophy-sum-box + .trophy-sum-box {
+    padding: 0;
+    border-left: none;
+  }
+
+  .trophy-name-wrap {
+    flex-direction: column;
+    gap: 0.1rem;
+  }
+
+  .trophy-years-wrap {
+    padding: 0 0.5rem 0.75rem 0.5rem;
+  }
+}
+
+/* === TROPHIES-COLLAPSE-START === */
+.club-trophies-summary {
+  margin-bottom: 0.15rem;
+}
+
+.club-trophies-more-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.28rem 0.72rem;
+  border-radius: 7px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.03);
+  color: #e2e8f0;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.club-trophies-more-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.28);
+  color: #ffffff;
+}
+
+.club-trophies-more-btn[aria-expanded="true"] {
+  border-color: rgba(245, 196, 81, 0.4);
+  background: rgba(245, 196, 81, 0.1);
+  color: #f5c451;
+}
+
+html[data-theme="light"] .club-trophies-more-btn {
+  border-color: rgba(15, 23, 42, 0.16);
+  background: rgba(15, 23, 42, 0.03);
+  color: #1e293b;
+}
+
+html[data-theme="light"] .club-trophies-more-btn:hover {
+  background: rgba(15, 23, 42, 0.07);
+  border-color: rgba(15, 23, 42, 0.3);
+}
+
+html[data-theme="light"] .club-trophies-more-btn[aria-expanded="true"] {
+  border-color: rgba(202, 138, 4, 0.45);
+  background: rgba(245, 196, 81, 0.16);
+  color: #8a5a00;
+}
+
+.club-trophies-more-btn .more-chevron {
+  width: 5.5px;
+  height: 5.5px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg) translateY(-1px);
+  transition: transform 0.2s ease;
+}
+
+.club-trophies-more-btn[aria-expanded="true"] .more-chevron {
+  transform: rotate(225deg) translateY(-1px);
+}
+
+/* Painel escondido por defeito, abre suavemente ao clicar em "Ver mais" */
+.club-trophies-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  visibility: hidden;
+  transition: grid-template-rows 0.28s ease, opacity 0.22s ease, visibility 0.28s ease;
+}
+
+.club-trophies-panel.is-open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  visibility: visible;
+}
+
+.club-trophies-panel-inner {
+  overflow: hidden;
+  padding-top: 0;
+  transition: padding-top 0.28s ease;
+}
+
+.club-trophies-panel.is-open .club-trophies-panel-inner {
+  padding-top: 0.78rem;
+}
+
+.club-trophies-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.5rem;
+}
+
+.club-trophies-hint {
+  font-size: 0.73rem;
+  color: var(--muted, #94a3b8);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .club-trophies-panel,
+  .club-trophies-panel-inner,
+  .club-trophies-more-btn .more-chevron {
+    transition: none !important;
+  }
+}
+/* === TROPHIES-COLLAPSE-END === */

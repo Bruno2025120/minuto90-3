@@ -1,0 +1,26 @@
+#m90Entrance{position:fixed;inset:0;z-index:2147483000;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#381117 0%,#101019 42%,#05060b 78%);color:#fff;font-family:Outfit,system-ui,sans-serif;isolation:isolate;transition:opacity .55s ease,visibility .55s;}
+#m90Entrance.m90-exit{opacity:0;visibility:hidden;pointer-events:none}
+#m90Entrance .m90-grid{position:absolute;inset:55% -50% -70%;background:repeating-linear-gradient(90deg,transparent 0 79px,#fe432925 80px 81px),repeating-linear-gradient(0deg,transparent 0 55px,#fe432925 56px 57px);transform:perspective(350px) rotateX(55deg);mask-image:linear-gradient(transparent,#000);pointer-events:none}
+#m90Entrance .m90-ring{position:absolute;width:min(78vw,540px);aspect-ratio:1;border:1px solid #ff9a503b;border-radius:50%;box-shadow:0 0 55px #ff40152b,inset 0 0 70px #ff40151a;animation:m90-ring 2.8s ease-out both;pointer-events:none}
+#m90Entrance .m90-bolts{position:absolute;inset:0;width:100%;height:100%;opacity:.8;pointer-events:none;filter:drop-shadow(0 0 8px #ff482b)}
+#m90Entrance .m90-bolts path{fill:none;stroke:#ffb36b;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:900;stroke-dashoffset:900;animation:m90-bolt 1.4s .15s ease-out forwards}
+#m90Entrance .m90-bolts path:nth-child(2){animation-delay:.45s;stroke:#ff4767}
+#m90Entrance .m90-core{position:relative;text-align:center;padding:24px;animation:m90-core 1.05s cubic-bezier(.15,.7,.2,1) both}
+#m90Entrance .m90-logo{display:block;width:min(70vw,340px);max-height:45vh;object-fit:contain;margin:auto;filter:drop-shadow(0 0 25px #ff4d3466)}
+#m90Entrance .m90-tag{font-size:clamp(10px,2vw,14px);letter-spacing:.28em;text-transform:uppercase;color:#ffd2ae;margin:18px 0}
+#m90Entrance .m90-line{width:min(220px,60vw);height:2px;background:#ffffff20;margin:24px auto;overflow:hidden;border-radius:5px}
+#m90Entrance .m90-line:after{content:'';display:block;height:100%;background:linear-gradient(90deg,#ff315d,#ffbb46);transform-origin:left;animation:m90-load 3.2s linear both}
+#m90Entrance button{color:#fff;background:#15151f;border:1px solid #ff99665c;border-radius:999px;padding:10px 24px;font:inherit;cursor:pointer;letter-spacing:.05em}
+#m90Entrance button:focus-visible{outline:2px solid #ffc76b;outline-offset:4px}
+@keyframes m90-core{from{opacity:0;transform:scale(.88) translateY(14px)}to{opacity:1;transform:none}}
+@keyframes m90-ring{from{transform:scale(.65);opacity:0}50%{opacity:1}to{transform:scale(1.15);opacity:.35}}
+@keyframes m90-bolt{0%{stroke-dashoffset:900;opacity:0}25%{opacity:.9}60%{stroke-dashoffset:0;opacity:.8}100%{stroke-dashoffset:0;opacity:.16}}
+@keyframes m90-load{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){#m90Entrance *,#m90Entrance *:after{animation:none!important;transition:none!important}#m90Entrance .m90-bolts{display:none}}
+
+/* m90IntroFix2 */
+html.m90-intro-open #m90Entrance,html.m90-intro-open #m90Entrance *{cursor:auto!important}
+html.m90-intro-open #m90Entrance button,html.m90-intro-open #m90Entrance button *{cursor:pointer!important;pointer-events:auto!important}
+html.m90-intro-open #m90Entrance .m90-core{z-index:3;pointer-events:auto}
+html.m90-intro-open #m90Entrance{pointer-events:auto;z-index:2147483647}
+html.m90-intro-open .neon-cursor-dot,html.m90-intro-open .neon-cursor-ring,html.m90-intro-open #fx-cursor-canvas{visibility:hidden!important;pointer-events:none!important}

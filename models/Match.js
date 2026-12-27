@@ -1,5 +1,29 @@
 const mongoose = require('mongoose');
 
+const statPairSchema = new mongoose.Schema(
+  {
+    home: { type: Number, default: null, min: 0 },
+    away: { type: Number, default: null, min: 0 },
+  },
+  { _id: false }
+);
+
+const matchStatsSchema = new mongoose.Schema(
+  {
+    shots: { type: statPairSchema, default: () => ({}) },
+    shotsOnTarget: { type: statPairSchema, default: () => ({}) },
+    possession: { type: statPairSchema, default: () => ({}) },
+    passes: { type: statPairSchema, default: () => ({}) },
+    passAccuracy: { type: statPairSchema, default: () => ({}) },
+    fouls: { type: statPairSchema, default: () => ({}) },
+    yellowCards: { type: statPairSchema, default: () => ({}) },
+    redCards: { type: statPairSchema, default: () => ({}) },
+    offsides: { type: statPairSchema, default: () => ({}) },
+    corners: { type: statPairSchema, default: () => ({}) },
+  },
+  { _id: false }
+);
+
 const matchEventSchema = new mongoose.Schema(
   {
     minute: { type: Number, required: true, min: 1, max: 120 },
@@ -54,6 +78,21 @@ const matchSchema = new mongoose.Schema(
       min: 1,
       default: 1,
     },
+    leg: {
+      type: Number,
+      enum: [1, 2],
+      default: 1,
+    },
+    timeLabel: {
+      type: String,
+      trim: true,
+      default: '',
+    },
+    dateLabel: {
+      type: String,
+      trim: true,
+      default: '',
+    },
     date: {
       type: Date,
       required: [true, 'A data do jogo é obrigatória'],
@@ -64,6 +103,10 @@ const matchSchema = new mongoose.Schema(
       default: 'scheduled',
     },
     events: [matchEventSchema],
+    stats: {
+      type: matchStatsSchema,
+      default: null,
+    },
   },
   { timestamps: true }
 );

@@ -1,0 +1,522 @@
+﻿/* =========================================================
+   Minuto 90+3 — Controlo de Áudio Neon Vermelho (ao lado do FX)
+   - Borda Saber giratória + vidro escuro + barra de volume laser
+   - Sem texto: apenas [ −  🔊  + ]
+   - Popup de % no body (position: fixed) para ficar sempre por cima
+   ========================================================= */
+
+@property --m90-aud-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+#m90AnthemWidget,
+#m90AnthemWidget *,
+#m90VolPop,
+#m90AnthemTip {
+  box-sizing: border-box;
+}
+
+/* Aro exterior animado (borda neon vermelha) */
+#m90AnthemWidget.m90-anthem {
+  --m90-red: #ff1737;
+  --m90-red-bright: #ff6b81;
+  --m90-red-deep: #7a091b;
+  --m90-red-glow: rgba(255, 23, 55, 0.42);
+  --vol-pct: 14%;
+
+  position: relative;
+  display: inline-flex;
+  align-items: stretch;
+  vertical-align: middle;
+  height: 34px;
+  padding: 1.5px;
+  margin: 0;
+  border-radius: 999px;
+  overflow: visible;
+  flex-shrink: 0;
+  background: conic-gradient(
+    from var(--m90-aud-angle),
+    rgba(255, 23, 55, 0.22) 0deg,
+    var(--m90-red) 55deg,
+    var(--m90-red-bright) 92deg,
+    rgba(122, 9, 27, 0.28) 145deg,
+    rgba(255, 23, 55, 0.16) 215deg,
+    var(--m90-red) 285deg,
+    var(--m90-red-bright) 318deg,
+    rgba(255, 23, 55, 0.22) 360deg
+  );
+  box-shadow:
+    0 0 12px rgba(255, 23, 55, 0.24),
+    0 4px 14px rgba(0, 0, 0, 0.52);
+  animation: m90AudSpin 6.5s linear infinite;
+  transition: box-shadow 0.22s ease, transform 0.2s ease, opacity 0.2s ease;
+}
+
+#m90AnthemWidget.m90-anthem:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    0 0 18px rgba(255, 23, 55, 0.52),
+    0 0 32px rgba(255, 23, 55, 0.22),
+    0 6px 18px rgba(0, 0, 0, 0.62);
+}
+
+#m90AnthemWidget.m90-anthem.is-playing {
+  animation-duration: 3.6s;
+  box-shadow:
+    0 0 16px rgba(255, 23, 55, 0.48),
+    0 0 30px rgba(255, 23, 55, 0.24),
+    0 4px 16px rgba(0, 0, 0, 0.58);
+}
+
+#m90AnthemWidget.m90-anthem.is-muted {
+  animation-duration: 9.5s;
+  background: conic-gradient(
+    from var(--m90-aud-angle),
+    rgba(255, 23, 55, 0.12) 0deg,
+    rgba(220, 20, 52, 0.58) 65deg,
+    rgba(255, 91, 115, 0.42) 95deg,
+    rgba(80, 10, 22, 0.25) 160deg,
+    rgba(255, 23, 55, 0.12) 240deg,
+    rgba(200, 16, 46, 0.52) 300deg,
+    rgba(255, 23, 55, 0.12) 360deg
+  );
+  box-shadow:
+    0 0 8px rgba(255, 23, 55, 0.16),
+    0 3px 12px rgba(0, 0, 0, 0.48);
+}
+
+#m90AnthemWidget.m90-anthem.is-floating {
+  position: fixed;
+  top: 14px;
+  right: 16px;
+  z-index: 9400;
+}
+
+#m90AnthemWidget.m90-anthem.is-missing {
+  opacity: 0.55;
+}
+
+#m90AnthemWidget.m90-anthem.is-missing:hover {
+  opacity: 0.95;
+}
+
+@keyframes m90AudSpin {
+  to { --m90-aud-angle: 360deg; }
+}
+
+/* Cápsula interna em vidro escuro avermelhado */
+#m90AnthemWidget .m90-anthem-inner {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  height: 100%;
+  padding: 0 4px;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(255, 23, 55, 0.16), transparent 72%),
+    linear-gradient(180deg, rgba(22, 10, 16, 0.96) 0%, rgba(9, 7, 13, 0.98) 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 130, 148, 0.2),
+    inset 0 -5px 10px rgba(255, 23, 55, 0.14);
+  color: #f8fafc;
+}
+
+html[data-theme="light"] #m90AnthemWidget .m90-anthem-inner {
+  background:
+    radial-gradient(circle at 50% 50%, rgba(255, 23, 55, 0.1), transparent 72%),
+    linear-gradient(180deg, #fff7f8 0%, #f6eaed 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    inset 0 -3px 8px rgba(255, 23, 55, 0.1);
+  color: #1e0b10;
+}
+
+/* Camada recortada só para o sheen e barra laser de volume */
+#m90AnthemWidget .m90-anthem-fx {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+#m90AnthemWidget .m90-sheen {
+  position: absolute;
+  top: -40%;
+  bottom: -40%;
+  left: -55%;
+  width: 48%;
+  background: linear-gradient(
+    110deg,
+    transparent 0%,
+    rgba(255, 120, 140, 0.08) 38%,
+    rgba(255, 255, 255, 0.28) 50%,
+    rgba(255, 23, 55, 0.12) 62%,
+    transparent 100%
+  );
+  transform: skewX(-20deg);
+  opacity: 0;
+}
+
+#m90AnthemWidget.is-playing .m90-sheen,
+#m90AnthemWidget:hover .m90-sheen {
+  animation: m90AudSheen 4.8s cubic-bezier(0.25, 0.8, 0.3, 1) infinite;
+}
+
+@keyframes m90AudSheen {
+  0%   { left: -55%; opacity: 0; }
+  8%   { opacity: 1; }
+  34%  { left: 130%; opacity: 0; }
+  100% { left: 130%; opacity: 0; }
+}
+
+/* Mini barra laser vermelha no fundo da cápsula (nível do volume) */
+#m90AnthemWidget .m90-vol-bar {
+  position: absolute;
+  left: 11px;
+  right: 11px;
+  bottom: 1.5px;
+  height: 2px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+html[data-theme="light"] #m90AnthemWidget .m90-vol-bar {
+  background: rgba(15, 23, 42, 0.1);
+}
+
+#m90AnthemWidget .m90-vol-bar::after {
+  content: "";
+  display: block;
+  height: 100%;
+  width: var(--vol-pct, 14%);
+  border-radius: inherit;
+  background: linear-gradient(90deg, #b80d28 0%, #ff1737 65%, #ff8598 100%);
+  box-shadow: 0 0 8px rgba(255, 23, 55, 0.9);
+  transition: width 0.18s ease, opacity 0.2s ease;
+}
+
+#m90AnthemWidget.is-muted .m90-vol-bar::after {
+  opacity: 0.25;
+}
+
+.m90-anthem-li {
+  display: inline-flex;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Reset completo para não herdar estilos globais de header/nav */
+#m90AnthemWidget .m90-ctrl-btn {
+  all: unset;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 1;
+  width: 24px;
+  height: 24px;
+  min-width: 24px;
+  min-height: 24px;
+  padding: 0;
+  margin: 0;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: inherit;
+  cursor: pointer;
+  line-height: 1;
+  transition: background 0.18s ease, box-shadow 0.18s ease, transform 0.14s ease, color 0.18s ease, opacity 0.18s ease;
+}
+
+#m90AnthemWidget .m90-ctrl-btn:active {
+  transform: scale(0.86);
+}
+
+#m90AnthemWidget .m90-ctrl-btn:focus-visible {
+  outline: 2px solid #ff4762;
+  outline-offset: 1px;
+}
+
+/* Botões laterais (− e +) */
+#m90AnthemWidget .m90-vol-step {
+  width: 21px;
+  height: 22px;
+  min-width: 21px;
+  min-height: 22px;
+  color: rgba(255, 224, 230, 0.78);
+}
+
+#m90AnthemWidget .m90-vol-step:hover {
+  color: #ffffff;
+  background: rgba(255, 23, 55, 0.26);
+  box-shadow: 0 0 10px rgba(255, 23, 55, 0.48), inset 0 0 0 1px rgba(255, 91, 115, 0.45);
+}
+
+html[data-theme="light"] #m90AnthemWidget .m90-vol-step {
+  color: #6b1a29;
+}
+
+html[data-theme="light"] #m90AnthemWidget .m90-vol-step:hover {
+  color: #ffffff;
+  background: #e11d48;
+  box-shadow: 0 0 10px rgba(225, 29, 72, 0.42);
+}
+
+#m90AnthemWidget .m90-vol-step.is-limit {
+  opacity: 0.28;
+}
+
+/* Orbe central de Som / Mudo */
+#m90AnthemWidget .m90-mute-btn {
+  width: 25px;
+  height: 25px;
+  min-width: 25px;
+  min-height: 25px;
+  background: rgba(255, 23, 55, 0.14);
+  border: 1px solid rgba(255, 23, 55, 0.42);
+  color: #ff6b81;
+  box-shadow: inset 0 1px 0 rgba(255, 130, 148, 0.2);
+}
+
+#m90AnthemWidget .m90-mute-btn:hover {
+  background: rgba(255, 23, 55, 0.34);
+  border-color: rgba(255, 107, 129, 0.78);
+  color: #ffffff;
+  box-shadow: 0 0 12px rgba(255, 23, 55, 0.62);
+}
+
+#m90AnthemWidget.is-playing .m90-mute-btn {
+  background: radial-gradient(circle at 35% 28%, #ff546e 0%, #d91133 62%, #7e091d 100%);
+  border-color: rgba(255, 165, 180, 0.68);
+  color: #ffffff;
+  box-shadow:
+    0 0 12px rgba(255, 23, 55, 0.75),
+    0 0 22px rgba(255, 23, 55, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.42);
+}
+
+#m90AnthemWidget.is-playing .m90-mute-btn:hover {
+  transform: scale(1.06);
+  box-shadow:
+    0 0 16px rgba(255, 23, 55, 0.92),
+    0 0 28px rgba(255, 23, 55, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+html[data-theme="light"] #m90AnthemWidget .m90-mute-btn {
+  background: rgba(225, 29, 72, 0.1);
+  border-color: rgba(225, 29, 72, 0.36);
+  color: #be123c;
+}
+
+html[data-theme="light"] #m90AnthemWidget.is-playing .m90-mute-btn {
+  color: #ffffff;
+}
+
+/* Pulso sonar vermelho contínuo enquanto toca */
+#m90AnthemWidget .m90-pulse-ring {
+  position: absolute;
+  inset: -2px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 23, 55, 0.85);
+  pointer-events: none;
+  opacity: 0;
+}
+
+#m90AnthemWidget.is-playing .m90-pulse-ring {
+  animation: m90SonarPulse 2.1s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@keyframes m90SonarPulse {
+  0%   { transform: scale(0.92); opacity: 0.78; }
+  75%  { transform: scale(1.48); opacity: 0; }
+  100% { transform: scale(1.48); opacity: 0; }
+}
+
+/* Onda de choque rápida ao clicar no botão */
+#m90AnthemWidget .m90-mute-btn.is-burst::after {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: 50%;
+  border: 2px solid #ff6b81;
+  pointer-events: none;
+  animation: m90ClickBurst 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes m90ClickBurst {
+  0%   { transform: scale(0.9); opacity: 0.95; }
+  100% { transform: scale(1.9); opacity: 0; }
+}
+
+/* Ícones SVG */
+#m90AnthemWidget .m90-ico {
+  width: 13.5px;
+  height: 13.5px;
+  display: block;
+  pointer-events: none;
+  position: relative;
+  z-index: 1;
+}
+
+#m90AnthemWidget .m90-vol-step .m90-ico {
+  width: 10.5px;
+  height: 10.5px;
+}
+
+#m90AnthemWidget .m90-ico-on {
+  display: none;
+  filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.45));
+}
+
+#m90AnthemWidget .m90-ico-off {
+  display: block;
+  opacity: 0.9;
+}
+
+#m90AnthemWidget.is-playing .m90-ico-on {
+  display: block;
+}
+
+#m90AnthemWidget.is-playing .m90-ico-off {
+  display: none;
+}
+
+#m90AnthemWidget.is-playing .m90-wave-1 {
+  animation: m90WaveGlow 1.5s ease-in-out infinite;
+}
+
+#m90AnthemWidget.is-playing .m90-wave-2 {
+  animation: m90WaveGlow 1.5s ease-in-out 0.25s infinite;
+}
+
+@keyframes m90WaveGlow {
+  0%, 100% { opacity: 0.45; }
+  50%      { opacity: 1; }
+}
+
+/* Etiqueta % em portal no body — sempre por cima de linhas/headers */
+#m90VolPop.m90-vol-pop {
+  position: fixed;
+  left: 0;
+  top: 0;
+  transform: translateX(-50%) translateY(-4px) scale(0.95);
+  padding: 3px 9px;
+  border-radius: 8px;
+  background: linear-gradient(180deg, rgba(24, 10, 16, 0.97), rgba(10, 7, 13, 0.99));
+  border: 1px solid rgba(255, 23, 55, 0.72);
+  box-shadow: 0 0 16px rgba(255, 23, 55, 0.45), 0 8px 20px rgba(0, 0, 0, 0.6);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 0.72rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.03em;
+  line-height: 1.35;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  z-index: 2147483000;
+  transition: opacity 0.16s ease, transform 0.16s ease;
+}
+
+#m90VolPop.m90-vol-pop.is-visible {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0) scale(1);
+}
+
+html[data-theme="light"] #m90VolPop.m90-vol-pop {
+  background: #ffffff;
+  border-color: rgba(225, 29, 72, 0.62);
+  color: #be123c;
+  box-shadow: 0 6px 18px rgba(225, 29, 72, 0.22);
+}
+
+/* Aviso discreto em portal no body (só se faltar o champions.mp3) */
+#m90AnthemTip.m90-anthem-tip {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 245px;
+  padding: 0.55rem 0.72rem;
+  border-radius: 10px;
+  background: rgba(16, 9, 14, 0.97);
+  border: 1px solid rgba(255, 23, 55, 0.52);
+  color: #f1f5f9;
+  font-family: inherit;
+  font-size: 0.72rem;
+  line-height: 1.42;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.6), 0 0 18px rgba(255, 23, 55, 0.24);
+  opacity: 0;
+  transform: translateY(-4px);
+  pointer-events: none;
+  z-index: 2147483000;
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+#m90AnthemTip.m90-anthem-tip.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+#m90AnthemTip.m90-anthem-tip code {
+  padding: 1px 4px;
+  border-radius: 4px;
+  background: rgba(255, 23, 55, 0.2);
+  color: #ff99a8;
+  font-size: 0.68rem;
+}
+
+html[data-theme="light"] #m90AnthemTip.m90-anthem-tip {
+  background: #ffffff;
+  border-color: rgba(225, 29, 72, 0.35);
+  color: #1e293b;
+}
+
+@media (max-width: 640px) {
+  #m90AnthemWidget.m90-anthem {
+    height: 31px;
+  }
+
+  #m90AnthemWidget .m90-anthem-inner {
+    padding: 0 3px;
+    gap: 1px;
+  }
+
+  #m90AnthemWidget .m90-mute-btn {
+    width: 22px;
+    height: 22px;
+    min-width: 22px;
+    min-height: 22px;
+  }
+
+  #m90AnthemWidget .m90-vol-step {
+    width: 19px;
+    height: 20px;
+    min-width: 19px;
+    min-height: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #m90AnthemWidget.m90-anthem,
+  #m90AnthemWidget.is-playing .m90-sheen,
+  #m90AnthemWidget:hover .m90-sheen,
+  #m90AnthemWidget.is-playing .m90-pulse-ring,
+  #m90AnthemWidget.is-playing .m90-wave-1,
+  #m90AnthemWidget.is-playing .m90-wave-2,
+  #m90AnthemWidget .m90-mute-btn.is-burst::after,
+  #m90VolPop.m90-vol-pop,
+  #m90AnthemTip.m90-anthem-tip {
+    animation: none !important;
+    transition: none !important;
+  }
+}

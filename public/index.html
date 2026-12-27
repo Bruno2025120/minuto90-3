@@ -3,44 +3,119 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Minuto90+3 — Resultados e Classificações de Futebol</title>
+  <meta name="theme-color" content="#030408" />
+  <title>Minuto 90+3 — Resultados, Classificações, Plantéis e Notícias</title>
+  <link rel="icon" type="image/png" href="/img/favicon.png?v=8" />
+  <link rel="shortcut icon" href="/favicon.ico?v=8" />
+  <link rel="apple-touch-icon" href="/img/favicon.png?v=8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@600;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/club-experience.css?v=2" />
+  <link rel="stylesheet" href="/css/logo-fix.css?v=1" />
+  <link rel="stylesheet" href="/css/hero-saber.css?v=4" />
+  <link rel="stylesheet" href="/css/player-showcase.css?v=9" />
+  <link rel="stylesheet" href="/css/club-profile-card.css?v=6" />
+  <link rel="stylesheet" href="/css/site-polish.css?v=1" />
+  <link rel="stylesheet" href="/css/anthem-player.css?v=5" />
+  <link rel="stylesheet" href="/css/clean-empty.css?v=2" />
+  <link rel="stylesheet" href="/css/league-logos.css?v=2" />
+  <link rel="stylesheet" href="/css/coach-avatar-fix.css?v=1" />
+  <link rel="stylesheet" href="/css/match-center-home.css?v=1" />
+  <link rel="stylesheet" href="/css/entrada90.css?v=fix-intro-2" />
+  <link rel="stylesheet" href="/css/keepups90.css?v=3" />
 </head>
 <body>
   <header class="topbar">
-    <a href="/" class="brand">⚽ Minuto90<span>+3</span></a>
-    <nav class="nav-actions">
-      <a href="/admin.html" class="btn btn-primary">Painel Admin</a>
-    </nav>
+    <div class="topbar-inner">
+      <a href="/" class="brand" aria-label="Minuto 90+3 — Início">
+        <img src="/img/logo-minuto90.png?v=8" alt="Minuto 90+3" class="brand-logo" />
+      </a>
+      <nav class="nav-actions">
+        <span class="season-chip"><span class="live-dot"></span> Época 2026/27</span>
+        <button id="btnToggleFx" class="btn btn-sm btn-fx fx-active" type="button" title="Ativar ou desativar efeitos neon">⚡ FX: ON</button>
+        <a href="/admin.html" class="btn btn-primary">Painel Admin</a>
+      </nav>
+    </div>
   </header>
 
+  <!-- Ticker 90+3 Notícias em movimento -->
+  <div class="ticker-shell">
+    <div class="news-ticker" id="newsTicker" aria-label="Últimas 90+3 Notícias">
+      <button type="button" class="ticker-badge" id="tickerOpenNews" title="Abrir secção 90+3 Notícias">
+        <span class="pulse-dot"></span> 90+3 NOTÍCIAS
+      </button>
+      <div class="ticker-track">
+        <div class="ticker-content" id="tickerContent">
+          <span class="ticker-item">A carregar últimas notícias das 3 ligas...</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <main class="container">
+    <section class="hero-banner">
+      <div class="hero-scanline" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="hero-kicker">
+          <span class="hero-pill">Match Center · 90+3</span>
+          <span>Liga Portugal · La Liga · Premier League</span>
+        </div>
+        <h1>Acompanha cada jornada até ao último segundo.</h1>
+        <p>Resultados oficiais, estatísticas completas por jogo, classificações atualizadas, plantéis e as últimas <strong>90+3 Notícias</strong> dos clubes das três ligas.</p>
+        <div class="hero-actions">
+          <button type="button" id="heroBtnNews" class="btn btn-primary btn-sm">
+            <span class="badge-903-inline">90+3</span> Abrir Notícias
+          </button>
+          <button type="button" id="heroBtnMatches" class="btn btn-sm">Ver Jogos &amp; Resultados</button>
+        </div>
+      </div>
+      <div class="hero-brand-art" aria-hidden="true">
+        <div class="hero-logo-halo">
+          <img src="/img/logo-minuto90.png?v=8" alt="" class="hero-logo" />
+        </div>
+      </div>
+    </section>
+
     <section class="controls">
       <div id="leagueTabs" class="tabs">
         <button class="tab active" data-league="">Todas as Ligas</button>
       </div>
 
       <div class="filters">
-        <select id="statusFilter">
+        <select id="statusFilter" aria-label="Filtrar por estado">
           <option value="">Todos os Estados</option>
           <option value="live">Ao Vivo</option>
           <option value="finished">Terminados</option>
           <option value="scheduled">Agendados</option>
         </select>
-        <input type="text" id="searchInput" placeholder="Pesquisar equipa..." />
+        <input type="text" id="searchInput" placeholder="Pesquisar clube, jogador ou notícia..." aria-label="Pesquisar clube, jogador ou notícia" />
       </div>
     </section>
 
-    <div class="view-bar">
-      <button id="btnViewMatches" class="btn btn-primary btn-sm">Jogos e Resultados</button>
+    <div class="view-bar" role="tablist" aria-label="Secções">
+      <button id="btnViewClubs" class="btn btn-primary btn-sm">Clubes e Plantéis</button>
+      <button id="btnViewMatches" class="btn btn-sm">Jogos e Resultados</button>
       <button id="btnViewStandings" class="btn btn-sm">Classificações</button>
       <button id="btnViewScorers" class="btn btn-sm">Melhores Marcadores</button>
+      <button id="btnViewNews" class="btn btn-sm btn-news-tab"><span class="badge-903">90+3</span> Notícias</button>
     </div>
 
-    <section id="matchesSection"></section>
+    <section id="clubsSection"></section>
+    <section id="clubDetailSection" style="display:none;"></section>
+    <section id="matchesSection" style="display:none;"></section>
     <section id="standingsSection" style="display:none;"></section>
     <section id="scorersSection" style="display:none;"></section>
+    <section id="newsSection" class="news-section" style="display:none;"></section>
   </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <img src="/img/logo-minuto90.png?v=8" alt="Minuto 90+3" class="footer-logo" />
+      <p>Minuto 90+3 · Centro de Resultados, Estatísticas, Plantéis &amp; Notícias — Época 2026/2027</p>
+    </div>
+  </footer>
 
   <!-- Modal de Detalhe do Jogo -->
   <div id="matchModal" class="modal-backdrop">
@@ -54,5 +129,45 @@
   </div>
 
   <script src="/js/app.js"></script>
+  <script src="/js/fx.js?v=2" defer></script>
+  <script src="/js/club-experience.js?v=2" defer></script>
+  <script src="/js/hero-saber.js?v=4" defer></script>
+  <script src="/js/player-showcase.js?v=fix-intro-2" defer></script>
+  <script src="/js/club-profile-card.js?v=6" defer></script>
+  <script src="/js/anthem-player.js?v=fix-intro-2" defer></script>
+  <script src="/js/hide-empty-events.js?v=1" defer></script>
+  <script src="/js/clean-empty.js?v=2" defer></script>
+  <script src="/js/league-logos.js?v=2" defer></script>
+  <script src="/js/coach-avatar-fix.js?v=1" defer></script>
+  <script src="/js/match-center-home.js?v=1" defer></script>
+  <script src="/js/entrada90.js?v=fix-intro-2" defer></script>
+  <script src="/js/keepups90.js?v=3" defer></script>
 </body>
 </html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

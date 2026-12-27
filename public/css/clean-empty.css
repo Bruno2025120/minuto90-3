@@ -1,0 +1,7 @@
+/* =========================================================
+   Minuto 90+3 — Ocultar campos, eventos e estatísticas vazias (v2)
+   ========================================================= */
+
+[data-m90-empty-hidden="1"] {
+  display: none !important;
+}

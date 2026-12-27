@@ -1,0 +1,522 @@
+﻿REVISAO 27/12/2026 — APLICAR
+Classificacao: apenas jogos entre os seis clubes; marcadores: total da liga real, nao apenas confrontos diretos.
+Confirmado 2026-09-13 SLB 3-1 GIL
+Confirmado 2026-10-19 SCB 1-2 GIL
+Confirmado 2026-10-24 GIL 0-1 FCP
+Confirmado 2026-11-08 STA 1-2 GIL
+Confirmado 2026-12-12 GIL 0-4 SCP
+Golos liga real: MCI Erling Haaland 16
+Golos liga real: LIV Alexander Isak 7
+Golos liga real: MUN Bruno Fernandes 7
+Golos liga real: ARS Kai Havertz 6
+Golos liga real: TOT James Maddison 5
+Golos liga real: SLB Vangelis Pavlidis 18
+Golos liga real: SCP Luis Suárez 9
+Golos liga real: FCP Borja Sainz 8
+Golos liga real: FCP Gabri Veiga 7
+Golos liga real: FCP Victor Froholdt 5
+Golos liga real: FCP André Silva 4
+Golos liga real: FCP Samu 4
+Golos liga real: BAR Raphinha 24
+Golos liga real: RMA Kylian Mbappé 17
+Golos liga real: BAR Lamine Yamal 12
+Golos liga real: BAR Fermín López 10
+Backup: C:\Users\bruno\Desktop\Minuto90+3\minuto90-3-main\backup-revisao-1798368424036.json
+
+PENDENCIAS — BASE DE DADOS REAL
+
+FC Porto
+Joao Afonso: foto
+Ramos Claudio: nationality, height, marketValue, number, foto
+Diogo Costa: height
+Joao Costa: foto
+Goncalo Ribeiro: nationality, height, marketValue, number, foto
+Martim Fernandes: height, foto
+Luis Gomes: nationality, height, marketValue, number, foto
+Jakub Kiwior: height
+Francisco Moura: foto
+Yoan Pereira: nationality, height, marketValue, number, foto
+Chris Smalling: foto
+Souza: marketValue
+Zaidu: nationality, height, marketValue, number, foto
+Seko Fofana: height
+In-Beom Hwang: foto
+Kaue: nationality, height, marketValue, number, foto
+Pablo Rosario: height
+Tiago Silva: nationality, height, marketValue, number, foto
+Joao Teixeira: nationality, height, marketValue, number, foto
+Gabri Veiga: nationality, height, marketValue, number, foto
+Silva Andre: nationality, height, marketValue, number, foto
+Duarte Cunha: height, foto
+Eduardo Ferreira: nationality, height, marketValue, number, foto
+Veron Gabriel: nationality, height, marketValue, number, foto
+Pepê: height
+Oskar Pietuszewski: height
+Samu: nationality, height, marketValue, number, foto
+Gomes William: nationality, height, marketValue, number, foto
+Cláudio Ramos: foto
+Dominik Prpić: foto
+Zaidu Sanusi: foto
+Gabriel Veiga: foto
+Vasco Sousa: foto
+Gabriel Mec: marketValue, foto
+Cardoso Varela: height, marketValue, number, foto
+William Gomes: height
+Samuel Aghehowa: foto
+Treinador Francesco Farioli: height, marketValue, foto nao confirmada
+
+SL Benfica
+Diogo Ferreira: nationality, height, marketValue, number, foto
+Tomas Araujo: height
+Alexander Bah: height
+Daniel Banjaqui: height, marketValue, foto
+Souffian El Karouani: foto
+Joao Fonseca: nationality, height, marketValue, number, foto
+Indio Gabriel: nationality, height, marketValue, number, foto
+Jose Neto: height, foto
+Rui Silva: nationality, height, marketValue, number, foto
+Fredrik Aursnes: height
+Miguel Figueiredo: height, foto
+Tiago Freitas: nationality, height, marketValue, number, foto
+Silva Manu: nationality, height, marketValue, number, foto
+Goncalo Moreira: height, foto
+Georgiy Sudakov: height, foto
+Anisio: nationality, height, marketValue, number, foto
+Jakub Kaminski: height
+Dodi Lukebakio: height
+Silva Rafa: nationality, height, marketValue, number, foto
+Gabriel Índio: marketValue, foto
+Manu Silva: foto
+Anisse Saidi: height, number, foto
+Anísio Cabral: height, marketValue, foto
+Treinador Marco Silva: height, marketValue, foto nao confirmada
+
+Sporting CP
+Callai Diego: nationality, height, marketValue, number, foto
+Pereira Kaique: nationality, height, marketValue, number, foto
+Francisco Silva: nationality, height, marketValue, number, foto
+Maximiliano Araujo: nationality, height, marketValue, number, foto
+Ibrahima Ba: foto
+Salvador Blopa: height, foto
+Rodrigo Dias: foto
+Eduardo Quaresma: height
+Lucas Taibo Dominguez: nationality, height, marketValue, number, foto
+Moncef Zekri: foto
+Eduardo Felicissimo: height, foto
+Flavio Goncalves: height
+Samuel Justo: nationality, height, marketValue, number, foto
+Lima Pedro: nationality, height, marketValue, number, foto
+Joao Simoes: foto
+Mateo Tanlongo: nationality, height, marketValue, number, foto
+Rodrigo Zalazar Martinez: nationality, height, marketValue, number, foto
+Mauro Couto: nationality, height, marketValue, number, foto
+Chris Grombahi: nationality, height, marketValue, number, foto
+Guilherme Luis: nationality, height, marketValue, number, foto
+Rafael Nel: foto
+Gabriel Silva: nationality, height, marketValue, number, foto
+Diego Callai: foto
+Maxi Araújo: foto
+Nuno Santos: foto
+Sotiris Alexandropoulos: height, number, foto
+Pedro Lima: foto
+Delcio Aurelio: nationality, height, marketValue, number, foto
+Rodrigo Rodrigues: height, foto
+Treinador Paulo Fonseca: height, marketValue, foto nao confirmada
+
+Santa Clara
+Franca Lucas: nationality, height, marketValue, number, foto
+Neneca: foto
+Tome Sousa: foto
+Edgar Antunes: height, marketValue, number, foto
+Borges Daniel: nationality, height, marketValue, number, foto
+Rodrigo Dias: height, marketValue, foto
+Emanuel Fernandes: nationality, height, marketValue, number, foto
+Romao Guilherme: nationality, height, marketValue, number, foto
+Soares Lucas: nationality, height, marketValue, number, foto
+Jose Pacheco Pedro: nationality, height, marketValue, number, foto
+Tiago Ribeiro: foto
+Henrique Silva: height, foto
+Ythallo: foto
+Pedro Ferreira: foto
+Seydou Fofana: height, marketValue, foto
+Antonio Infante: nationality, height, marketValue, number, foto
+Frederico Medeiros: nationality, height, marketValue, number, foto
+Luis Rocha Tavares Jose: nationality, height, marketValue, number, foto
+Vasconcelos: foto
+Vitinho: foto
+Brenner: foto
+Afonso Duarte: height, foto
+Tiago Duarte: height, marketValue, foto
+Fernando: nationality, height, marketValue, number, foto
+Jaco Leo: nationality, height, marketValue, number, foto
+Sorriso: height, marketValue, foto
+Lopes Vinicius: nationality, height, marketValue, number, foto
+Torrao Welinton: nationality, height, marketValue, number, foto
+Lucas França: foto
+Lucas Soares: height, foto
+Henzo dos Santos: height, marketValue, number, foto
+Pedro Pacheco: foto
+Emanuel Moreira: foto
+Kamika: height, marketValue, foto
+Guilherme Romão: height, foto
+MT: foto
+Daniel Borges: foto
+Pedro Jesus: height, marketValue, number, foto
+Djé Tavares: foto
+Frederico Silva: marketValue, foto
+Vinícius: height, foto
+Welinton: foto
+Vital Maia: height, marketValue, foto
+Luis Fernando: marketValue, foto
+Léo Jacó: height, marketValue, foto
+Treinador Petit: height, marketValue, foto nao confirmada
+
+SC Braga
+Bernardo: nationality, height, marketValue, number, foto
+Joao Carvalho: foto
+Tiago Sa: height, foto
+Bright Arrey-Mbi: foto
+Adrian Bajrami: foto
+Adrian Barisic: foto
+Victor Gomez: foto
+Gustaf Lagerbielke: foto
+Diogo Lobo: nationality, height, marketValue, number, foto
+Barcia Sergio: nationality, height, marketValue, number, foto
+Afonso Sousa: height, marketValue, foto
+Travassos: nationality, height, marketValue, number, foto
+Mario Dorgeles: foto
+Silva Gabriel: nationality, height, marketValue, number, foto
+Gorby: nationality, height, marketValue, number, foto
+Denis Huseinbasic: foto
+Tommy Marques: nationality, height, marketValue, number, foto
+Gabri Martinez: foto
+Joao Moutinho: height
+Diego Rodrigues: marketValue, foto
+Ege Tiknaz Demir: nationality, height, marketValue, number, foto
+Joao Trovisco: nationality, height, marketValue, number, foto
+Carvalho Vitor: nationality, height, marketValue, number, foto
+Joao Aragao: height, marketValue, foto
+Flinto Costa: nationality, height, marketValue, foto
+Jovan Milosevic: foto
+Fran Navarro: foto
+Bernardo Fontes: marketValue, foto
+Sikou Niakaté: foto
+Carvalho: foto
+Sergio Barcia: foto
+Diogo Travassos: height, foto
+Demir Tıknaz: height, foto
+Tomás Marqués: foto
+Jean-Baptiste Gorby: foto
+Gabriel Silva: height, foto
+Treinador Franclim Carvalho: height, marketValue, foto nao confirmada
+
+FC Barcelona
+Eder Aller: nationality, height, marketValue, number, foto
+Iker Rodriguez: nationality, height, marketValue, number, foto
+Alejandro Balde: height
+Alex Campos: nationality, height, marketValue, number, foto
+Jordi Pesquer: nationality, height, marketValue, number, foto
+Guillem Victor: nationality, height, marketValue, number, foto
+Brian Farinas: height, marketValue
+Fermin: nationality, height, marketValue, number, foto
+Gavi: foto
+Orian Goren: nationality, height, marketValue, number, foto
+Pedri: foto
+Ebrima Tunkara: nationality, height, marketValue, number, foto
+Hamza Abdelkarim: nationality, height, marketValue, number, foto
+Jesse Bisiwu: nationality, height, marketValue, number, foto
+Jesus Gabriel: nationality, height, marketValue, number, foto
+Oscar Gistau: nationality, height, marketValue, number, foto
+Yamal Lamine: nationality, height, marketValue, number, foto
+Treinador Hans-Dieter Flick: height, marketValue, foto nao confirmada
+
+Real Madrid
+Thibaut Courtois: height
+Sergio Mestre: nationality, height, marketValue, number, foto
+Javi Navarro: nationality, height, marketValue, number, foto
+Illia Voloshyn: nationality, height, marketValue, number, foto
+Raul Asencio: height
+Militao Eder: nationality, height, marketValue, number, foto
+Lamini Fati: nationality, height, marketValue, number, foto
+Jesus Fortea: nationality, height, marketValue, number, foto
+Dean Huijsen: height
+Joan Martinez: nationality, height, marketValue, number, foto
+Oscar Naasei: nationality, height, marketValue, number, foto
+Mario Rivas: nationality, height, marketValue, number, foto
+Jorge Cestero: nationality, height, marketValue, number, foto
+Sergio Martinez: nationality, height, marketValue, number, foto
+Thiago Pitarch: nationality, height, marketValue, number, foto
+Angel Carvajal: nationality, height, marketValue, number, foto
+Alexis Ciria: nationality, height, marketValue, number, foto
+Vinicius Junior: foto
+Daniel Yanez: nationality, height, marketValue, number, foto
+Treinador José Mourinho: height, marketValue, foto nao confirmada
+
+Atlético de Madrid
+Salvi Esquivel: foto
+Jorge Dominguez: nationality, height, marketValue, number, foto
+Javier Gil: nationality, height, marketValue, number, foto
+Alejandro Grimaldo: foto
+Romeo Hueso: nationality, height, marketValue, number, foto
+Dani Martinez: marketValue, foto
+Gabriel Romero Cristian: nationality, height, marketValue, number, foto
+Jorge Castillo: nationality, height, marketValue, number, foto
+Kang-In Lee: nationality, height, marketValue, number, foto
+Rodrigo Mendoza: height, foto
+Obed Vargas: height, foto
+Miguel Cubo: nationality, height, marketValue, number, foto
+Marc Domenech: nationality, height, marketValue, number, foto
+Sergio Esteban: nationality, height, marketValue, number, foto
+Arnau Ortiz: foto
+Alexander Sorloth: foto
+Treinador Diego Simeone: height, marketValue
+
+Real Betis
+Manuel Gonzalez: nationality, height, marketValue, number, foto
+Alejandro Postigo: nationality, height, marketValue, number, foto
+Alvaro Valles: height
+Yan Zhuravskyi: nationality, height, marketValue, number, foto
+Alvaro de Pablo: nationality, height, marketValue, number, foto
+Marc Bartra: height
+Firpo Junior: nationality, height, marketValue, number, foto
+Fran Garcia: height
+Angel Ortiz: height
+Facundo Bernal: height
+Ivan Corralejo Mantero: nationality, height, marketValue, number, foto
+Giovani Lo Celso: height
+Iker Losada: height
+Rica: nationality, height, marketValue, number, foto
+Borja Alonso: nationality, height, marketValue, number, foto
+Abde Ezzalzouli: nationality, height, marketValue, number, foto
+Cucho Hernandez: nationality, height, marketValue, number, foto
+Rodrigo Marina: nationality, height, marketValue, number, foto
+Jose Morante: nationality, height, marketValue, number, foto
+Troy Parrott: height
+Aitor Ruibal: height
+Júnior Firpo: height
+Abdessamad Ezzalzouli: height, foto
+Juan Hernández: foto
+Treinador Manuel Pellegrini: height, marketValue
+
+Sevilla
+Fran: nationality, height, marketValue, number, foto
+Lorenzo Luchino: nationality, height, marketValue, number, foto
+Rafael Romero: nationality, height, marketValue, number, foto
+Fabio Cardoso: height, foto
+Jose Carmona: nationality, height, marketValue, number, foto
+Manuel Castillo: nationality, height, marketValue, number, foto
+Castrin: nationality, height, marketValue, number, foto
+Julio Diaz: marketValue, foto
+Antonio Iglesias Sanchez Juan: nationality, height, marketValue, number, foto
+Tamiou Kpebane: nationality, height, marketValue, number, foto
+Marcao: height
+Iker Munoz: nationality, height, marketValue, number, foto
+Adrian Perez: nationality, height, marketValue, number, foto
+Kike Salas: height
+Arouna Sangante: height
+Lucien Agoume: height
+Edu Altozano: nationality, height, marketValue, number, foto
+Manuel Bueno Sebastian: nationality, height, marketValue, number, foto
+Jesus Cruz: nationality, height, marketValue, number, foto
+Youssouf Fofana: height
+Nico Guillen: nationality, height, marketValue, number, foto
+Chidera Ejuke: height
+Peque Fernandez: height, foto
+Alfon Gonzalez: foto
+Marc Scuri: nationality, height, marketValue, number, foto
+Miguel Sierra: nationality, height, marketValue, number, foto
+Ibra Sow: nationality, height, marketValue, number, foto
+Lucas Stassin: height
+Robbie Ure: height, foto
+Fran González: foto
+Juan Iglesias: height
+José Ángel Carmona: height, foto
+Andrés López: height, marketValue, foto
+Manu Bueno: height, marketValue
+Treinador Luis García: height, marketValue, foto nao confirmada
+
+Athletic Club
+Álex Padilla: marketValue
+Jesús Areso: foto
+Aitor Paredes: foto
+Yeray Álvarez: foto
+Beñat Prados: foto
+Iñigo Ruiz de Galarreta: foto
+Mikel Jauregizar: foto
+Alejandro Rego: foto
+Beñat Gerenabarrena: foto
+Álvaro Djaló: foto
+Nico Serrano: foto
+Treinador Edin Terzić: height, marketValue, foto nao confirmada
+
+Arsenal
+Gabriel: foto
+Treinador Mikel Arteta: marketValue
+
+Manchester City
+Kaden Braithwaite: nationality, height, marketValue, number, foto
+Reis Vitor: nationality
+Elias Allan: nationality, height, marketValue, number, foto
+Dexter Oliver: nationality, height, marketValue, number, foto
+Floyd Samba: nationality, height, marketValue, number, foto
+Josh Wilson-Esbrand: foto
+Treinador Enzo Maresca: marketValue
+
+Liverpool
+Alisson: nationality
+Frederick Woodman: nationality, number, foto
+Luke Chambers: foto
+Joe Gomez: nationality, foto
+Wellity Lucky: nationality, height, marketValue, number, foto
+Talla Ndiaye: nationality, height, marketValue, number, foto
+Konstantinos Tsimikas: foto
+Michael Laffey: nationality, height, marketValue, number, foto
+Jayden Danns: nationality, height, marketValue, number, foto
+Josh Sonni-Lambie: nationality, height, marketValue, number, foto
+Treinador Andoni Iraola: marketValue
+
+Chelsea
+Gabriel Slonina: foto
+Mahdi Nicoll-Jazuli: nationality, height, marketValue, number, foto
+Reggie Watson: nationality, height, marketValue, number, foto
+Mathis Eboue: nationality, height, marketValue, number, foto
+Emmanuel Emegha: nationality, foto
+Estêvão: foto
+Pedro Joao: nationality
+Treinador Xabi Alonso: marketValue
+
+Tottenham Hotspur
+Brandon Austin: foto
+Martin Dubravka: foto
+Antonin Kinsky: foto
+Tosin Adarabioyo: foto
+Ben Davies: foto
+Archie Gray: foto
+Malachi Hardy: nationality, height, marketValue, number, foto
+Pedro Porro: foto
+Andrew Robertson: foto
+Marcos Senesi: foto
+Destiny Udogie: foto
+Paul van Hecke Jan: nationality, foto
+Micky van de Ven: foto
+Rodrigo Bentancur: foto
+Lucas Bergvall: foto
+Mateus Fernandes: foto
+Conor Gallagher: foto
+Tye Hall: nationality, height, marketValue, number, foto
+Tyrese Hall: nationality, height, marketValue, number, foto
+Mohammed Kudus: foto
+Rio Kyerematen: nationality, height, marketValue, number, foto
+James Maddison: foto
+Callum Olusesi: nationality, height, marketValue, number, foto
+Sandro Tonali: foto
+Dejan Kulusevski: foto
+Omar Marmoush: foto
+Mykhailo Mudryk: nationality, height, marketValue, number, foto
+Richarlison: nationality, height, marketValue, number, foto
+Dominic Solanke: foto
+Sávio: foto
+Mathys Tel: foto
+Luca Williams-Barnett: foto
+Xavi Simons: foto
+Mykhaylo Mudryk: foto
+Wilson Odobert: foto
+Treinador Roberto De Zerbi: marketValue
+
+Manchester United
+Dermot Mee: foto
+Harry Amass: foto
+Daniel Armer: nationality, height, marketValue, number, foto
+Jaydan Kamason: nationality, height, marketValue, number, foto
+Santos Andrey: nationality
+Tyler Fletcher: foto
+Joseph Gabriel: nationality, height, marketValue, number, foto
+Tynan Thompson: nationality, height, marketValue, number, foto
+Treinador Mauricio Pochettino: marketValue
+
+Gil Vicente
+André Picornell: height, foto
+Lucão: foto
+Tiago Ferreira: height, marketValue, foto
+Samuel Portugal: foto
+José Silva: height, foto
+Ricardo Esgaio: foto
+Antonio Espigares: height, foto
+Marvin Gilbert: height, foto
+Jonathan Buatu: height, foto
+Arthur Tchaptchet: height, marketValue, foto
+Weverson: foto
+David Moreira: foto
+Zé Carlos: foto
+Mohamed Bamba: foto
+Andreas Lausen: foto
+Gonçalo Maia: height, foto
+Diogo Prioste: foto
+Santi García: foto
+Sergio Bermejo: foto
+Murilo: height, foto
+Tidjany Touré: foto
+Joelson Fernandes: height, foto
+Gil Martins: marketValue, foto
+Agustín Moreira: foto
+Martín Fernández: foto
+Walace França: foto
+Guilherme Gomes: marketValue, foto
+Héctor Hernández: foto
+Mohamed Kaba: height, marketValue, foto
+Treinador Luís Pinto: height, marketValue, foto nao confirmada
+
+JOGOS ANTERIORES AO DIA DE REFERENCIA
+2026-11-29 FC Porto - Sporting CP: marcadores incompletos 0/2
+2026-10-26 Santa Clara - SL Benfica: marcadores incompletos 0/3
+2026-09-20 FC Porto - SL Benfica: marcadores incompletos 0/4
+2026-12-05 Santa Clara - FC Porto: marcadores incompletos 0/4
+2026-10-09 SC Braga - Sporting CP: marcadores incompletos 0/4
+2026-12-14 SL Benfica - SC Braga: marcadores incompletos 0/5
+2026-08-22 Athletic Club - Sevilla: marcadores incompletos 0/4
+2026-08-27 FC Barcelona - Athletic Club: marcadores incompletos 0/2
+2026-08-29 Sevilla - Atlético de Madrid: marcadores incompletos 0/4
+2026-09-04 Real Betis - Real Madrid: marcadores incompletos 0/1
+2026-09-05 Athletic Club - Atlético de Madrid: marcadores incompletos 0/3
+2026-09-19 Sevilla - FC Barcelona: marcadores incompletos 0/4
+2026-09-20 Atlético de Madrid - Real Madrid: marcadores incompletos 0/3
+2026-10-17 Real Betis - FC Barcelona: marcadores incompletos 0/7
+2026-10-18 Real Madrid - Sevilla: marcadores incompletos 0/5
+2026-10-25 FC Barcelona - Real Madrid: marcadores incompletos 0/3
+2026-11-08 Atlético de Madrid - FC Barcelona: marcadores incompletos 0/3
+2026-11-21 Sevilla - Real Betis: marcadores incompletos 0/2
+2026-12-06 Athletic Club - Real Madrid: marcadores incompletos 0/2
+2026-12-06 Atlético de Madrid - Real Betis: marcadores incompletos 0/11
+2026-12-21 Athletic Club - Real Betis: marcadores incompletos 0/3
+2026-12-02 FC Barcelona - Atlético de Madrid: marcadores incompletos 0/3
+2026-11-29 Arsenal - Manchester City: marcadores incompletos 0/4
+2026-11-01 Liverpool - Arsenal: marcadores incompletos 0/1
+2026-09-06 Arsenal - Chelsea: marcadores incompletos 0/3
+2026-12-20 Arsenal - Manchester United: marcadores incompletos 0/5
+2026-12-06 Tottenham Hotspur - Arsenal: marcadores incompletos 0/2
+2026-10-11 Liverpool - Manchester City: marcadores incompletos 0/3
+2026-12-12 Manchester City - Chelsea: marcadores incompletos 0/6
+2026-09-13 Manchester United - Manchester City: marcadores incompletos 0/1
+2026-12-05 Chelsea - Liverpool: marcadores incompletos 0/3
+2026-11-22 Liverpool - Manchester United: marcadores incompletos 0/4
+2026-12-19 Liverpool - Tottenham Hotspur: marcadores incompletos 0/3
+2026-10-31 Chelsea - Manchester United: marcadores incompletos 0/2
+2026-10-24 Chelsea - Tottenham Hotspur: marcadores incompletos 0/2
+2026-10-10 Manchester United - Tottenham Hotspur: marcadores incompletos 0/2
+2026-09-13 SL Benfica - Gil Vicente: estatisticas incompletas
+2026-10-19 SC Braga - Gil Vicente: estatisticas incompletas
+2026-10-24 Gil Vicente - FC Porto: estatisticas incompletas
+2026-11-08 Santa Clara - Gil Vicente: estatisticas incompletas
+2026-12-12 Gil Vicente - Sporting CP: estatisticas incompletas
+
+Cobertura parcial: restantes totais de golos, dados individuais e calendario nao foram verificados na Internet; jogos futuros excluidos da lista de resultados em falta.
+Fontes: https://theyshoot.com/stats/premier-league/players/top-scorers/
+https://ca.sports.yahoo.com/news/premier-league-live-golden-boot-151746900.html
+https://balonario.com/en/top-scorers/liga-portugal/
+https://apitofinal.pt/liga-portugal/marcadores/
+https://almanacstats.com/football/spain/laliga
+https://www.rtp.pt/noticias/desporto/benfica-gil-vicente_e1765152
+https://www.rtp.pt/noticias/desporto/i-liga-sc-braga-gil-vicente_e1772720
+https://fcporto.vsports.pt/vod/132141/m/30429/fcp/58ae1189401a5bd12c53d18b4d6adaf6
+https://ligaportugal.vsports.pt/vod/133350/m/0/vsports/8987706e8af83f9dad86d03550bfcc06
+https://ligaportugal.vsports.pt/vod/135001/m/0/vsports/5738e797bd59ed3f5af04b7d4340b631

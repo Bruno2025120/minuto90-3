@@ -1,0 +1,2462 @@
+[
+  {
+    "team": "CHE",
+    "name": "Emiliano Martínez",
+    "nationality": "AR"
+  },
+  {
+    "team": "CHE",
+    "name": "Marco Palestra",
+    "nationality": "IT"
+  },
+  {
+    "team": "CHE",
+    "name": "Wesley Fofana",
+    "nationality": "FR"
+  },
+  {
+    "team": "CHE",
+    "name": "Valentín Barco",
+    "nationality": "AR"
+  },
+  {
+    "team": "CHE",
+    "name": "Maxence Lacroix",
+    "nationality": "FR"
+  },
+  {
+    "team": "CHE",
+    "name": "Levi Colwill",
+    "nationality": "ENG"
+  },
+  {
+    "team": "CHE",
+    "name": "Pedro Neto",
+    "nationality": "PT"
+  },
+  {
+    "team": "CHE",
+    "name": "João Pedro",
+    "nationality": "BR"
+  },
+  {
+    "team": "CHE",
+    "name": "Cole Palmer",
+    "nationality": "ENG"
+  },
+  {
+    "team": "CHE",
+    "name": "Jamie Gittens",
+    "nationality": "ENG"
+  },
+  {
+    "team": "CHE",
+    "name": "Jordan Henderson",
+    "nationality": "ENG"
+  },
+  {
+    "team": "CHE",
+    "name": "Morgan Rogers",
+    "nationality": "ENG"
+  },
+  {
+    "team": "CHE",
+    "name": "Danny Welbeck",
+    "nationality": "ENG"
+  },
+  {
+    "team": "CHE",
+    "name": "Jorrel Hato",
+    "nationality": "NL"
+  },
+  {
+    "team": "CHE",
+    "name": "Emanuel Emegha",
+    "nationality": "NL"
+  },
+  {
+    "team": "CHE",
+    "name": "Geovany Quenda",
+    "nationality": "PT"
+  },
+  {
+    "team": "CHE",
+    "name": "Reece James",
+    "nationality": "ENG"
+  },
+  {
+    "team": "CHE",
+    "name": "Moisés Caicedo",
+    "nationality": "EC"
+  },
+  {
+    "team": "CHE",
+    "name": "Malo Gusto",
+    "nationality": "FR"
+  },
+  {
+    "team": "CHE",
+    "name": "Teddy Sharman-Lowe",
+    "nationality": "ENG"
+  },
+  {
+    "team": "CHE",
+    "name": "Pep Chavarría",
+    "nationality": "ES"
+  },
+  {
+    "team": "CHE",
+    "name": "Aaron Anselmino",
+    "nationality": "AR"
+  },
+  {
+    "team": "CHE",
+    "name": "Josh Acheampong",
+    "nationality": "ENG"
+  },
+  {
+    "team": "CHE",
+    "name": "Mike Penders",
+    "nationality": "BE"
+  },
+  {
+    "team": "CHE",
+    "name": "Estêvão",
+    "nationality": "BR"
+  },
+  {
+    "team": "CHE",
+    "name": "Gabriel Słonina",
+    "nationality": "US"
+  },
+  {
+    "team": "CHE",
+    "name": "Roméo Lavia",
+    "nationality": "BE"
+  },
+  {
+    "team": "LIV",
+    "name": "Alisson Becker",
+    "nationality": "BR"
+  },
+  {
+    "team": "LIV",
+    "name": "Joseph Gomez",
+    "nationality": "ENG"
+  },
+  {
+    "team": "LIV",
+    "name": "Wataru Endo",
+    "nationality": "JP"
+  },
+  {
+    "team": "LIV",
+    "name": "Virgil van Dijk",
+    "nationality": "NL"
+  },
+  {
+    "team": "LIV",
+    "name": "Jérémy Jacquet",
+    "nationality": "FR"
+  },
+  {
+    "team": "LIV",
+    "name": "Miloš Kerkez",
+    "nationality": "HU"
+  },
+  {
+    "team": "LIV",
+    "name": "Florian Wirtz",
+    "nationality": "DE"
+  },
+  {
+    "team": "LIV",
+    "name": "Dominik Szoboszlai",
+    "nationality": "HU"
+  },
+  {
+    "team": "LIV",
+    "name": "Alexander Isak",
+    "nationality": "SE"
+  },
+  {
+    "team": "LIV",
+    "name": "Alexis Mac Allister",
+    "nationality": "AR"
+  },
+  {
+    "team": "LIV",
+    "name": "Conor Bradley",
+    "nationality": "NIR"
+  },
+  {
+    "team": "LIV",
+    "name": "Federico Chiesa",
+    "nationality": "IT"
+  },
+  {
+    "team": "LIV",
+    "name": "Giovanni Leoni",
+    "nationality": "IT"
+  },
+  {
+    "team": "LIV",
+    "name": "Cody Gakpo",
+    "nationality": "NL"
+  },
+  {
+    "team": "LIV",
+    "name": "Konstantinos Tsimikas",
+    "nationality": "GR"
+  },
+  {
+    "team": "LIV",
+    "name": "Hugo Ekitiké",
+    "nationality": "FR"
+  },
+  {
+    "team": "LIV",
+    "name": "Víctor Muñoz",
+    "nationality": "ES"
+  },
+  {
+    "team": "LIV",
+    "name": "Giorgi Mamardashvili",
+    "nationality": "GE"
+  },
+  {
+    "team": "LIV",
+    "name": "Freddie Woodman",
+    "nationality": "ENG"
+  },
+  {
+    "team": "LIV",
+    "name": "Bradley Barcola",
+    "nationality": "FR"
+  },
+  {
+    "team": "LIV",
+    "name": "Jeremie Frimpong",
+    "nationality": "NL"
+  },
+  {
+    "team": "LIV",
+    "name": "Ronald Araújo",
+    "nationality": "UY"
+  },
+  {
+    "team": "LIV",
+    "name": "Ryan Gravenberch",
+    "nationality": "NL"
+  },
+  {
+    "team": "LIV",
+    "name": "Trey Nyoni",
+    "nationality": "ENG"
+  },
+  {
+    "team": "LIV",
+    "name": "Luke Chambers",
+    "nationality": "ENG"
+  },
+  {
+    "team": "LIV",
+    "name": "James McConnell",
+    "nationality": "ENG"
+  },
+  {
+    "team": "LIV",
+    "name": "Vítezslav Jaroš",
+    "nationality": "CZ"
+  },
+  {
+    "team": "LIV",
+    "name": "Lewis Koumas",
+    "nationality": "WAL"
+  },
+  {
+    "team": "LIV",
+    "name": "Rio Ngumoha",
+    "nationality": "ENG"
+  },
+  {
+    "team": "LIV",
+    "name": "Harvey Davies",
+    "nationality": "ENG"
+  },
+  {
+    "team": "MCI",
+    "name": "Gianluigi Donnarumma",
+    "nationality": "IT"
+  },
+  {
+    "team": "MCI",
+    "name": "Rúben Dias",
+    "nationality": "PT"
+  },
+  {
+    "team": "MCI",
+    "name": "Elliot Anderson",
+    "nationality": "ENG"
+  },
+  {
+    "team": "MCI",
+    "name": "Marc Guéhi",
+    "nationality": "ENG"
+  },
+  {
+    "team": "MCI",
+    "name": "Iliman Ndiaye",
+    "nationality": "SN"
+  },
+  {
+    "team": "MCI",
+    "name": "Mateo Kovačić",
+    "nationality": "HR"
+  },
+  {
+    "team": "MCI",
+    "name": "Erling Haaland",
+    "nationality": "NO"
+  },
+  {
+    "team": "MCI",
+    "name": "Rayan Cherki",
+    "nationality": "FR"
+  },
+  {
+    "team": "MCI",
+    "name": "Jérémy Doku",
+    "nationality": "BE"
+  },
+  {
+    "team": "MCI",
+    "name": "Marcus Bettinelli",
+    "nationality": "ENG"
+  },
+  {
+    "team": "MCI",
+    "name": "Enzo Fernández",
+    "nationality": "AR"
+  },
+  {
+    "team": "MCI",
+    "name": "Rayan Aït-Nouri",
+    "nationality": "DZ"
+  },
+  {
+    "team": "MCI",
+    "name": "Vitor Reis",
+    "nationality": "BR"
+  },
+  {
+    "team": "MCI",
+    "name": "Joško Gvardiol",
+    "nationality": "HR"
+  },
+  {
+    "team": "MCI",
+    "name": "Matheus Nunes",
+    "nationality": "PT"
+  },
+  {
+    "team": "MCI",
+    "name": "Gerónimo Rulli",
+    "nationality": "AR"
+  },
+  {
+    "team": "MCI",
+    "name": "Ayyoub Bouaddi",
+    "nationality": "MA"
+  },
+  {
+    "team": "MCI",
+    "name": "Nico O'Reilly",
+    "nationality": "ENG"
+  },
+  {
+    "team": "MCI",
+    "name": "Allan",
+    "nationality": "BR"
+  },
+  {
+    "team": "MCI",
+    "name": "Antoine Semenyo",
+    "nationality": "GH"
+  },
+  {
+    "team": "MCI",
+    "name": "Abdukodir Khusanov",
+    "nationality": "UZ"
+  },
+  {
+    "team": "MCI",
+    "name": "Phil Foden",
+    "nationality": "ENG"
+  },
+  {
+    "team": "MCI",
+    "name": "Ryan McAidoo",
+    "nationality": "ENG"
+  },
+  {
+    "team": "MCI",
+    "name": "Rico Lewis",
+    "nationality": "ENG"
+  },
+  {
+    "team": "MCI",
+    "name": "Josh Wilson-Esbrand",
+    "nationality": "ENG"
+  },
+  {
+    "team": "MUN",
+    "name": "Senne Lammens",
+    "nationality": "BE"
+  },
+  {
+    "team": "MUN",
+    "name": "Diogo Dalot",
+    "nationality": "PT"
+  },
+  {
+    "team": "MUN",
+    "name": "Noussair Mazraoui",
+    "nationality": "MA"
+  },
+  {
+    "team": "MUN",
+    "name": "Matthijs de Ligt",
+    "nationality": "NL"
+  },
+  {
+    "team": "MUN",
+    "name": "Harry Maguire",
+    "nationality": "ENG"
+  },
+  {
+    "team": "MUN",
+    "name": "Lisandro Martínez",
+    "nationality": "AR"
+  },
+  {
+    "team": "MUN",
+    "name": "Mason Mount",
+    "nationality": "ENG"
+  },
+  {
+    "team": "MUN",
+    "name": "Bruno Fernandes",
+    "nationality": "PT"
+  },
+  {
+    "team": "MUN",
+    "name": "Marcus Rashford",
+    "nationality": "ENG"
+  },
+  {
+    "team": "MUN",
+    "name": "Matheus Cunha",
+    "nationality": "BR"
+  },
+  {
+    "team": "MUN",
+    "name": "Joshua Zirkzee",
+    "nationality": "NL"
+  },
+  {
+    "team": "MUN",
+    "name": "Karl Darlow",
+    "nationality": "WAL"
+  },
+  {
+    "team": "MUN",
+    "name": "Patrick Dorgu",
+    "nationality": "DK"
+  },
+  {
+    "team": "MUN",
+    "name": "Leny Yoro",
+    "nationality": "FR"
+  },
+  {
+    "team": "MUN",
+    "name": "Amad Diallo",
+    "nationality": "CI"
+  },
+  {
+    "team": "MUN",
+    "name": "Andrey Santos",
+    "nationality": "BR"
+  },
+  {
+    "team": "MUN",
+    "name": "Youri Tielemans",
+    "nationality": "BE"
+  },
+  {
+    "team": "MUN",
+    "name": "Bryan Mbeumo",
+    "nationality": "CM"
+  },
+  {
+    "team": "MUN",
+    "name": "Carlos Baleba",
+    "nationality": "CM"
+  },
+  {
+    "team": "MUN",
+    "name": "Tom Heaton",
+    "nationality": "ENG"
+  },
+  {
+    "team": "MUN",
+    "name": "Luke Shaw",
+    "nationality": "ENG"
+  },
+  {
+    "team": "MUN",
+    "name": "Manuel Ugarte",
+    "nationality": "UY"
+  },
+  {
+    "team": "MUN",
+    "name": "Ayden Heaven",
+    "nationality": "ENG"
+  },
+  {
+    "team": "MUN",
+    "name": "Benjamin Šeško",
+    "nationality": "SI"
+  },
+  {
+    "team": "MUN",
+    "name": "Shea Lacey",
+    "nationality": "ENG"
+  },
+  {
+    "team": "MUN",
+    "name": "Kobbie Mainoo",
+    "nationality": "ENG"
+  },
+  {
+    "team": "MUN",
+    "name": "Jack Fletcher",
+    "nationality": "ENG"
+  },
+  {
+    "team": "MUN",
+    "name": "Tyler Fletcher",
+    "nationality": "SCO"
+  },
+  {
+    "team": "MUN",
+    "name": "Harry Amass",
+    "nationality": "ENG"
+  },
+  {
+    "team": "MUN",
+    "name": "Dermot Mee",
+    "nationality": "NIR"
+  },
+  {
+    "team": "TOT",
+    "name": "Andrew Robertson",
+    "nationality": "SCO"
+  },
+  {
+    "team": "TOT",
+    "name": "Tosin Adarabioyo",
+    "nationality": "ENG"
+  },
+  {
+    "team": "TOT",
+    "name": "Marcos Senesi",
+    "nationality": "AR"
+  },
+  {
+    "team": "TOT",
+    "name": "Jan Paul van Hecke",
+    "nationality": "NL"
+  },
+  {
+    "team": "TOT",
+    "name": "Xavi Simons",
+    "nationality": "NL"
+  },
+  {
+    "team": "TOT",
+    "name": "Conor Gallagher",
+    "nationality": "ENG"
+  },
+  {
+    "team": "TOT",
+    "name": "James Maddison",
+    "nationality": "ENG"
+  },
+  {
+    "team": "TOT",
+    "name": "Mathys Tel",
+    "nationality": "FR"
+  },
+  {
+    "team": "TOT",
+    "name": "Destiny Udogie",
+    "nationality": "IT"
+  },
+  {
+    "team": "TOT",
+    "name": "Archie Gray",
+    "nationality": "ENG"
+  },
+  {
+    "team": "TOT",
+    "name": "Lucas Bergvall",
+    "nationality": "SE"
+  },
+  {
+    "team": "TOT",
+    "name": "Sandro Tonali",
+    "nationality": "IT"
+  },
+  {
+    "team": "TOT",
+    "name": "Sávio",
+    "nationality": "BR"
+  },
+  {
+    "team": "TOT",
+    "name": "Mateus Fernandes",
+    "nationality": "PT"
+  },
+  {
+    "team": "TOT",
+    "name": "Dominic Solanke",
+    "nationality": "ENG"
+  },
+  {
+    "team": "TOT",
+    "name": "Mohammed Kudus",
+    "nationality": "GH"
+  },
+  {
+    "team": "TOT",
+    "name": "Dejan Kulusevski",
+    "nationality": "SE"
+  },
+  {
+    "team": "TOT",
+    "name": "Omar Marmoush",
+    "nationality": "EG"
+  },
+  {
+    "team": "TOT",
+    "name": "Pedro Porro",
+    "nationality": "ES"
+  },
+  {
+    "team": "TOT",
+    "name": "Mykhaylo Mudryk",
+    "nationality": "UA"
+  },
+  {
+    "team": "TOT",
+    "name": "Wilson Odobert",
+    "nationality": "FR"
+  },
+  {
+    "team": "TOT",
+    "name": "Rodrigo Bentancur",
+    "nationality": "UY"
+  },
+  {
+    "team": "TOT",
+    "name": "Antonín Kinský",
+    "nationality": "CZ"
+  },
+  {
+    "team": "TOT",
+    "name": "Ben Davies",
+    "nationality": "WAL"
+  },
+  {
+    "team": "TOT",
+    "name": "Micky van de Ven",
+    "nationality": "NL"
+  },
+  {
+    "team": "TOT",
+    "name": "Martin Dúbravka",
+    "nationality": "SK"
+  },
+  {
+    "team": "TOT",
+    "name": "Brandon Austin",
+    "nationality": "ENG"
+  },
+  {
+    "team": "TOT",
+    "name": "Lucá Williams-Barnett",
+    "nationality": "ENG"
+  },
+  {
+    "team": "BAR",
+    "name": "Joan García",
+    "nationality": "ES"
+  },
+  {
+    "team": "BAR",
+    "name": "Wojciech Szczęsny",
+    "nationality": "PL"
+  },
+  {
+    "team": "BAR",
+    "name": "Dominik Livaković",
+    "nationality": "HR"
+  },
+  {
+    "team": "BAR",
+    "name": "Brian Fariñas",
+    "nationality": "ES"
+  },
+  {
+    "team": "BAR",
+    "name": "Jules Koundé",
+    "nationality": "FR"
+  },
+  {
+    "team": "BAR",
+    "name": "Pau Cubarsí",
+    "nationality": "ES"
+  },
+  {
+    "team": "BAR",
+    "name": "Andreas Christensen",
+    "nationality": "DK"
+  },
+  {
+    "team": "BAR",
+    "name": "Gerard Martín",
+    "nationality": "ES"
+  },
+  {
+    "team": "BAR",
+    "name": "Eric García",
+    "nationality": "ES"
+  },
+  {
+    "team": "BAR",
+    "name": "João Cancelo",
+    "nationality": "PT"
+  },
+  {
+    "team": "BAR",
+    "name": "Alejandro Balde",
+    "nationality": "ES"
+  },
+  {
+    "team": "BAR",
+    "name": "Xavi Espart",
+    "nationality": "ES"
+  },
+  {
+    "team": "BAR",
+    "name": "Gavi",
+    "nationality": "ES"
+  },
+  {
+    "team": "BAR",
+    "name": "Pedri",
+    "nationality": "ES"
+  },
+  {
+    "team": "BAR",
+    "name": "Rodri",
+    "nationality": "ES"
+  },
+  {
+    "team": "BAR",
+    "name": "Frenkie de Jong",
+    "nationality": "NL"
+  },
+  {
+    "team": "BAR",
+    "name": "Marc Bernal",
+    "nationality": "ES"
+  },
+  {
+    "team": "BAR",
+    "name": "Fermín López",
+    "nationality": "ES"
+  },
+  {
+    "team": "BAR",
+    "name": "Dani Olmo",
+    "nationality": "ES"
+  },
+  {
+    "team": "BAR",
+    "name": "Lamine Yamal",
+    "nationality": "ES"
+  },
+  {
+    "team": "BAR",
+    "name": "Karim Adeyemi",
+    "nationality": "DE"
+  },
+  {
+    "team": "BAR",
+    "name": "Roony Bardghji",
+    "nationality": "SE"
+  },
+  {
+    "team": "BAR",
+    "name": "Anthony Gordon",
+    "nationality": "ENG"
+  },
+  {
+    "team": "BAR",
+    "name": "Gabriel Jesus",
+    "nationality": "BR"
+  },
+  {
+    "team": "BAR",
+    "name": "Raphinha",
+    "nationality": "BR"
+  },
+  {
+    "team": "RMA",
+    "name": "Thibaut Courtois",
+    "nationality": "BE"
+  },
+  {
+    "team": "RMA",
+    "name": "Andriy Lunin",
+    "nationality": "UA"
+  },
+  {
+    "team": "RMA",
+    "name": "Trent Alexander-Arnold",
+    "nationality": "ENG"
+  },
+  {
+    "team": "RMA",
+    "name": "Denzel Dumfries",
+    "nationality": "NL"
+  },
+  {
+    "team": "RMA",
+    "name": "Federico Valverde",
+    "nationality": "UY"
+  },
+  {
+    "team": "RMA",
+    "name": "Raúl Asencio",
+    "nationality": "ES"
+  },
+  {
+    "team": "RMA",
+    "name": "Éder Militão",
+    "nationality": "BR"
+  },
+  {
+    "team": "RMA",
+    "name": "Dean Huijsen",
+    "nationality": "ES"
+  },
+  {
+    "team": "RMA",
+    "name": "Ibrahima Konaté",
+    "nationality": "FR"
+  },
+  {
+    "team": "RMA",
+    "name": "Antonio Rüdiger",
+    "nationality": "DE"
+  },
+  {
+    "team": "RMA",
+    "name": "Marc Cucurella",
+    "nationality": "ES"
+  },
+  {
+    "team": "RMA",
+    "name": "Álvaro Carreras",
+    "nationality": "ES"
+  },
+  {
+    "team": "RMA",
+    "name": "Ferland Mendy",
+    "nationality": "FR"
+  },
+  {
+    "team": "RMA",
+    "name": "Eduardo Camavinga",
+    "nationality": "FR"
+  },
+  {
+    "team": "RMA",
+    "name": "Aurélien Tchouaméni",
+    "nationality": "FR"
+  },
+  {
+    "team": "RMA",
+    "name": "Bernardo Silva",
+    "nationality": "PT"
+  },
+  {
+    "team": "RMA",
+    "name": "Rodrygo",
+    "nationality": "BR"
+  },
+  {
+    "team": "RMA",
+    "name": "Jude Bellingham",
+    "nationality": "ENG"
+  },
+  {
+    "team": "RMA",
+    "name": "Arda Güler",
+    "nationality": "TR"
+  },
+  {
+    "team": "RMA",
+    "name": "Endrick",
+    "nationality": "BR"
+  },
+  {
+    "team": "RMA",
+    "name": "Brahim Díaz",
+    "nationality": "MA"
+  },
+  {
+    "team": "RMA",
+    "name": "Vinícius Júnior",
+    "nationality": "BR"
+  },
+  {
+    "team": "RMA",
+    "name": "Yan Diomande",
+    "nationality": "CI"
+  },
+  {
+    "team": "RMA",
+    "name": "Kylian Mbappé",
+    "nationality": "FR"
+  },
+  {
+    "team": "RMA",
+    "name": "Carlos Espí",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATM",
+    "name": "Juan Musso",
+    "nationality": "AR"
+  },
+  {
+    "team": "ATM",
+    "name": "Jan Oblak",
+    "nationality": "SI"
+  },
+  {
+    "team": "ATM",
+    "name": "Salvi Esquivel",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATM",
+    "name": "Marcos Llorente",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATM",
+    "name": "Dávid Hancko",
+    "nationality": "SK"
+  },
+  {
+    "team": "ATM",
+    "name": "Marc Pubill",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATM",
+    "name": "Cristian Romero",
+    "nationality": "AR"
+  },
+  {
+    "team": "ATM",
+    "name": "Robin Le Normand",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATM",
+    "name": "Dani Martínez",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATM",
+    "name": "Alejandro Grimaldo",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATM",
+    "name": "Morten Hjulmand",
+    "nationality": "DK"
+  },
+  {
+    "team": "ATM",
+    "name": "Obed Vargas",
+    "nationality": "MX"
+  },
+  {
+    "team": "ATM",
+    "name": "Rodrigo Mendoza",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATM",
+    "name": "Johnny Cardoso",
+    "nationality": "US"
+  },
+  {
+    "team": "ATM",
+    "name": "Koke",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATM",
+    "name": "Pablo Barrios",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATM",
+    "name": "Giuliano Simeone",
+    "nationality": "AR"
+  },
+  {
+    "team": "ATM",
+    "name": "Álex Baena",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATM",
+    "name": "Ademola Lookman",
+    "nationality": "NG"
+  },
+  {
+    "team": "ATM",
+    "name": "Arnau Ortiz",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATM",
+    "name": "Lee Kang-In",
+    "nationality": "KR"
+  },
+  {
+    "team": "ATM",
+    "name": "Alexander Sørloth",
+    "nationality": "NO"
+  },
+  {
+    "team": "ATM",
+    "name": "Jonathan David",
+    "nationality": "CA"
+  },
+  {
+    "team": "ATM",
+    "name": "Julián Álvarez",
+    "nationality": "AR"
+  },
+  {
+    "team": "BET",
+    "name": "Álvaro Vallés",
+    "nationality": "ES"
+  },
+  {
+    "team": "BET",
+    "name": "Diego Conde",
+    "nationality": "ES"
+  },
+  {
+    "team": "BET",
+    "name": "Héctor Bellerín",
+    "nationality": "ES"
+  },
+  {
+    "team": "BET",
+    "name": "Ángel Ortiz",
+    "nationality": "ES"
+  },
+  {
+    "team": "BET",
+    "name": "Aitor Ruibal",
+    "nationality": "ES"
+  },
+  {
+    "team": "BET",
+    "name": "Diego Llorente",
+    "nationality": "ES"
+  },
+  {
+    "team": "BET",
+    "name": "Natan",
+    "nationality": "BR"
+  },
+  {
+    "team": "BET",
+    "name": "Marc Bartra",
+    "nationality": "ES"
+  },
+  {
+    "team": "BET",
+    "name": "Valentín Gómez",
+    "nationality": "AR"
+  },
+  {
+    "team": "BET",
+    "name": "Fran García",
+    "nationality": "ES"
+  },
+  {
+    "team": "BET",
+    "name": "Júnior Firpo",
+    "nationality": "DO"
+  },
+  {
+    "team": "BET",
+    "name": "Facundo Bernal",
+    "nationality": "UY"
+  },
+  {
+    "team": "BET",
+    "name": "Nelson Deossa",
+    "nationality": "CO"
+  },
+  {
+    "team": "BET",
+    "name": "Marc Roca",
+    "nationality": "ES"
+  },
+  {
+    "team": "BET",
+    "name": "Dani Ceballos",
+    "nationality": "ES"
+  },
+  {
+    "team": "BET",
+    "name": "Álvaro Fidalgo",
+    "nationality": "MX"
+  },
+  {
+    "team": "BET",
+    "name": "Giovani Lo Celso",
+    "nationality": "AR"
+  },
+  {
+    "team": "BET",
+    "name": "Pablo Fornals",
+    "nationality": "ES"
+  },
+  {
+    "team": "BET",
+    "name": "Isco",
+    "nationality": "ES"
+  },
+  {
+    "team": "BET",
+    "name": "Antony",
+    "nationality": "BR"
+  },
+  {
+    "team": "BET",
+    "name": "Abdessamad Ezzalzouli",
+    "nationality": "MA"
+  },
+  {
+    "team": "BET",
+    "name": "Iker Losada",
+    "nationality": "ES"
+  },
+  {
+    "team": "BET",
+    "name": "Rodrigo Riquelme",
+    "nationality": "ES"
+  },
+  {
+    "team": "BET",
+    "name": "Juan Hernández",
+    "nationality": "ES"
+  },
+  {
+    "team": "BET",
+    "name": "Troy Parrott",
+    "nationality": "IE"
+  },
+  {
+    "team": "SEV",
+    "name": "Odysseas Vlachodimos",
+    "nationality": "GR"
+  },
+  {
+    "team": "SEV",
+    "name": "Fran González",
+    "nationality": "ES"
+  },
+  {
+    "team": "SEV",
+    "name": "Juan Iglesias",
+    "nationality": "ES"
+  },
+  {
+    "team": "SEV",
+    "name": "José Ángel Carmona",
+    "nationality": "ES"
+  },
+  {
+    "team": "SEV",
+    "name": "Kike Salas",
+    "nationality": "ES"
+  },
+  {
+    "team": "SEV",
+    "name": "Andrés López",
+    "nationality": "ES"
+  },
+  {
+    "team": "SEV",
+    "name": "Arouna Sangante",
+    "nationality": "SN"
+  },
+  {
+    "team": "SEV",
+    "name": "Fábio Cardoso",
+    "nationality": "PT"
+  },
+  {
+    "team": "SEV",
+    "name": "Marcão",
+    "nationality": "BR"
+  },
+  {
+    "team": "SEV",
+    "name": "Julio Díaz",
+    "nationality": "ES"
+  },
+  {
+    "team": "SEV",
+    "name": "Gabriel Suazo",
+    "nationality": "CL"
+  },
+  {
+    "team": "SEV",
+    "name": "Giorgi Kochorashvili",
+    "nationality": "GE"
+  },
+  {
+    "team": "SEV",
+    "name": "Lucien Agoumé",
+    "nationality": "FR"
+  },
+  {
+    "team": "SEV",
+    "name": "Manu Bueno",
+    "nationality": "ES"
+  },
+  {
+    "team": "SEV",
+    "name": "Jon Guridi",
+    "nationality": "ES"
+  },
+  {
+    "team": "SEV",
+    "name": "Youssouf Fofana",
+    "nationality": "FR"
+  },
+  {
+    "team": "SEV",
+    "name": "Alfon González",
+    "nationality": "ES"
+  },
+  {
+    "team": "SEV",
+    "name": "Chidera Ejuke",
+    "nationality": "NG"
+  },
+  {
+    "team": "SEV",
+    "name": "Peque Fernández",
+    "nationality": "ES"
+  },
+  {
+    "team": "SEV",
+    "name": "Rubén Vargas",
+    "nationality": "CH"
+  },
+  {
+    "team": "SEV",
+    "name": "Félix Correia",
+    "nationality": "PT"
+  },
+  {
+    "team": "SEV",
+    "name": "Robbie Ure",
+    "nationality": "SCO"
+  },
+  {
+    "team": "SEV",
+    "name": "Isaac Romero",
+    "nationality": "ES"
+  },
+  {
+    "team": "SEV",
+    "name": "Lucas Stassin",
+    "nationality": "BE"
+  },
+  {
+    "team": "ATH",
+    "name": "Unai Simón",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATH",
+    "name": "Álex Padilla",
+    "nationality": "MX"
+  },
+  {
+    "team": "ATH",
+    "name": "Jesús Areso",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATH",
+    "name": "Hugo Rincón",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATH",
+    "name": "Daniel Vivian",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATH",
+    "name": "Aitor Paredes",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATH",
+    "name": "Yeray Álvarez",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATH",
+    "name": "Aymeric Laporte",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATH",
+    "name": "Yuri Berchiche",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATH",
+    "name": "Beñat Prados",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATH",
+    "name": "Iñigo Ruiz de Galarreta",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATH",
+    "name": "Mikel Jauregizar",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATH",
+    "name": "Alejandro Rego",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATH",
+    "name": "Beñat Gerenabarrena",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATH",
+    "name": "Álvaro Djaló",
+    "nationality": "GW"
+  },
+  {
+    "team": "ATH",
+    "name": "Oihan Sancet",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATH",
+    "name": "Peio Canales",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATH",
+    "name": "Alex Berenguer",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATH",
+    "name": "Nico Serrano",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATH",
+    "name": "Robert Navarro",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATH",
+    "name": "Nico Williams",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATH",
+    "name": "Iñaki Williams",
+    "nationality": "GH"
+  },
+  {
+    "team": "ATH",
+    "name": "Gorka Guruzeta",
+    "nationality": "ES"
+  },
+  {
+    "team": "ATH",
+    "name": "Maroan Sannadi",
+    "nationality": "MA"
+  },
+  {
+    "team": "FCP",
+    "name": "Cláudio Ramos",
+    "nationality": "PT"
+  },
+  {
+    "team": "FCP",
+    "name": "João Costa",
+    "nationality": "PT"
+  },
+  {
+    "team": "FCP",
+    "name": "João Afonso",
+    "nationality": "PT"
+  },
+  {
+    "team": "FCP",
+    "name": "Diogo Costa",
+    "nationality": "PT"
+  },
+  {
+    "team": "FCP",
+    "name": "Alberto Costa",
+    "nationality": "PT"
+  },
+  {
+    "team": "FCP",
+    "name": "Martim Fernandes",
+    "nationality": "PT"
+  },
+  {
+    "team": "FCP",
+    "name": "Jakub Kiwior",
+    "nationality": "PL"
+  },
+  {
+    "team": "FCP",
+    "name": "Jan Bednarek",
+    "nationality": "PL"
+  },
+  {
+    "team": "FCP",
+    "name": "Chris Smalling",
+    "nationality": "ENG"
+  },
+  {
+    "team": "FCP",
+    "name": "Nehuén Pérez",
+    "nationality": "AR"
+  },
+  {
+    "team": "FCP",
+    "name": "Dominik Prpić",
+    "nationality": "HR"
+  },
+  {
+    "team": "FCP",
+    "name": "Zaidu Sanusi",
+    "nationality": "NG"
+  },
+  {
+    "team": "FCP",
+    "name": "Francisco Moura",
+    "nationality": "PT"
+  },
+  {
+    "team": "FCP",
+    "name": "Souza",
+    "nationality": "BR"
+  },
+  {
+    "team": "FCP",
+    "name": "In-Beom Hwang",
+    "nationality": "KR"
+  },
+  {
+    "team": "FCP",
+    "name": "Victor Froholdt",
+    "nationality": "DK"
+  },
+  {
+    "team": "FCP",
+    "name": "Gabriel Veiga",
+    "nationality": "ES"
+  },
+  {
+    "team": "FCP",
+    "name": "Pablo Rosario",
+    "nationality": "DO"
+  },
+  {
+    "team": "FCP",
+    "name": "Alan Varela",
+    "nationality": "AR"
+  },
+  {
+    "team": "FCP",
+    "name": "Seko Fofana",
+    "nationality": "CI"
+  },
+  {
+    "team": "FCP",
+    "name": "Vasco Sousa",
+    "nationality": "PT"
+  },
+  {
+    "team": "FCP",
+    "name": "Gabriel Mec",
+    "nationality": "BR"
+  },
+  {
+    "team": "FCP",
+    "name": "Cardoso Varela",
+    "nationality": "PT"
+  },
+  {
+    "team": "FCP",
+    "name": "William Gomes",
+    "nationality": "BR"
+  },
+  {
+    "team": "FCP",
+    "name": "Pepê",
+    "nationality": "BR"
+  },
+  {
+    "team": "FCP",
+    "name": "Borja Sainz",
+    "nationality": "ES"
+  },
+  {
+    "team": "FCP",
+    "name": "Duarte Cunha",
+    "nationality": "PT"
+  },
+  {
+    "team": "FCP",
+    "name": "Oskar Pietuszewski",
+    "nationality": "PL"
+  },
+  {
+    "team": "FCP",
+    "name": "Samuel Aghehowa",
+    "nationality": "ES"
+  },
+  {
+    "team": "FCP",
+    "name": "André Silva",
+    "nationality": "PT"
+  },
+  {
+    "team": "FCP",
+    "name": "Santiago Giménez",
+    "nationality": "MX"
+  },
+  {
+    "team": "SLB",
+    "name": "Anatoliy Trubin",
+    "nationality": "UA"
+  },
+  {
+    "team": "SLB",
+    "name": "Samuel Soares",
+    "nationality": "PT"
+  },
+  {
+    "team": "SLB",
+    "name": "Alexander Bah",
+    "nationality": "DK"
+  },
+  {
+    "team": "SLB",
+    "name": "Daniel Banjaqui",
+    "nationality": "PT"
+  },
+  {
+    "team": "SLB",
+    "name": "Clément Lenglet",
+    "nationality": "FR"
+  },
+  {
+    "team": "SLB",
+    "name": "Alessandro Circati",
+    "nationality": "AU"
+  },
+  {
+    "team": "SLB",
+    "name": "Gabriel Índio",
+    "nationality": "BR"
+  },
+  {
+    "team": "SLB",
+    "name": "Tomás Araújo",
+    "nationality": "PT"
+  },
+  {
+    "team": "SLB",
+    "name": "Samuel Dahl",
+    "nationality": "SE"
+  },
+  {
+    "team": "SLB",
+    "name": "Souffian El Karouani",
+    "nationality": "MA"
+  },
+  {
+    "team": "SLB",
+    "name": "Enzo Barrenechea",
+    "nationality": "AR"
+  },
+  {
+    "team": "SLB",
+    "name": "Fredrik Aursnes",
+    "nationality": "NO"
+  },
+  {
+    "team": "SLB",
+    "name": "Manu Silva",
+    "nationality": "PT"
+  },
+  {
+    "team": "SLB",
+    "name": "Leandro Barreiro",
+    "nationality": "LU"
+  },
+  {
+    "team": "SLB",
+    "name": "João Palhinha",
+    "nationality": "PT"
+  },
+  {
+    "team": "SLB",
+    "name": "Miguel Figueiredo",
+    "nationality": "PT"
+  },
+  {
+    "team": "SLB",
+    "name": "José Neto",
+    "nationality": "PT"
+  },
+  {
+    "team": "SLB",
+    "name": "Georgiy Sudakov",
+    "nationality": "UA"
+  },
+  {
+    "team": "SLB",
+    "name": "Jakub Kamiński",
+    "nationality": "PL"
+  },
+  {
+    "team": "SLB",
+    "name": "Claudio Echeverri",
+    "nationality": "AR"
+  },
+  {
+    "team": "SLB",
+    "name": "Dodi Lukébakio",
+    "nationality": "BE"
+  },
+  {
+    "team": "SLB",
+    "name": "Gianluca Prestianni",
+    "nationality": "AR"
+  },
+  {
+    "team": "SLB",
+    "name": "Rafa Silva",
+    "nationality": "PT"
+  },
+  {
+    "team": "SLB",
+    "name": "Gonçalo Moreira",
+    "nationality": "PT"
+  },
+  {
+    "team": "SLB",
+    "name": "Andreas Schjelderup",
+    "nationality": "NO"
+  },
+  {
+    "team": "SLB",
+    "name": "Anisse Saidi",
+    "nationality": "TN"
+  },
+  {
+    "team": "SLB",
+    "name": "Vangelis Pavlidis",
+    "nationality": "GR"
+  },
+  {
+    "team": "SLB",
+    "name": "Jhon Durán",
+    "nationality": "CO"
+  },
+  {
+    "team": "SLB",
+    "name": "Anísio Cabral",
+    "nationality": "PT"
+  },
+  {
+    "team": "SCP",
+    "name": "Rui Silva",
+    "nationality": "PT"
+  },
+  {
+    "team": "SCP",
+    "name": "Kaique Pereira",
+    "nationality": "BR"
+  },
+  {
+    "team": "SCP",
+    "name": "Diego Callai",
+    "nationality": "BR"
+  },
+  {
+    "team": "SCP",
+    "name": "Georgios Vagiannidis",
+    "nationality": "GR"
+  },
+  {
+    "team": "SCP",
+    "name": "Iván Fresneda",
+    "nationality": "ES"
+  },
+  {
+    "team": "SCP",
+    "name": "Rodrigo Dias",
+    "nationality": "PT"
+  },
+  {
+    "team": "SCP",
+    "name": "Salvador Blopa",
+    "nationality": "PT"
+  },
+  {
+    "team": "SCP",
+    "name": "Zeno Debast",
+    "nationality": "BE"
+  },
+  {
+    "team": "SCP",
+    "name": "Gonçalo Inácio",
+    "nationality": "PT"
+  },
+  {
+    "team": "SCP",
+    "name": "Ibrahima Ba",
+    "nationality": "SN"
+  },
+  {
+    "team": "SCP",
+    "name": "Eduardo Quaresma",
+    "nationality": "PT"
+  },
+  {
+    "team": "SCP",
+    "name": "Eduardo Felicíssimo",
+    "nationality": "PT"
+  },
+  {
+    "team": "SCP",
+    "name": "Moncef Zekri",
+    "nationality": "MA"
+  },
+  {
+    "team": "SCP",
+    "name": "Maxi Araújo",
+    "nationality": "UY"
+  },
+  {
+    "team": "SCP",
+    "name": "Nuno Santos",
+    "nationality": "PT"
+  },
+  {
+    "team": "SCP",
+    "name": "Sotiris Alexandropoulos",
+    "nationality": "GR"
+  },
+  {
+    "team": "SCP",
+    "name": "Silas Andersen",
+    "nationality": "DK"
+  },
+  {
+    "team": "SCP",
+    "name": "Sergi Altimira",
+    "nationality": "ES"
+  },
+  {
+    "team": "SCP",
+    "name": "João Simões",
+    "nationality": "PT"
+  },
+  {
+    "team": "SCP",
+    "name": "Pedro Lima",
+    "nationality": "BR"
+  },
+  {
+    "team": "SCP",
+    "name": "Issa Doumbia",
+    "nationality": "IT"
+  },
+  {
+    "team": "SCP",
+    "name": "Nestory Irankunda",
+    "nationality": "AU"
+  },
+  {
+    "team": "SCP",
+    "name": "Geny Catamo",
+    "nationality": "MZ"
+  },
+  {
+    "team": "SCP",
+    "name": "Rodrigo Zalazar",
+    "nationality": "UY"
+  },
+  {
+    "team": "SCP",
+    "name": "Jesse Derry",
+    "nationality": "ENG"
+  },
+  {
+    "team": "SCP",
+    "name": "Luís Guilherme",
+    "nationality": "BR"
+  },
+  {
+    "team": "SCP",
+    "name": "Flávio Gonçalves",
+    "nationality": "PT"
+  },
+  {
+    "team": "SCP",
+    "name": "Rodrigo Rodrigues",
+    "nationality": "BR"
+  },
+  {
+    "team": "SCP",
+    "name": "Fotis Ioannidis",
+    "nationality": "GR"
+  },
+  {
+    "team": "SCP",
+    "name": "Rafael Nel",
+    "nationality": "PT"
+  },
+  {
+    "team": "SCP",
+    "name": "Luis Suárez",
+    "nationality": "CO"
+  },
+  {
+    "team": "STA",
+    "name": "Lucas França",
+    "nationality": "BR"
+  },
+  {
+    "team": "STA",
+    "name": "Neneca",
+    "nationality": "BR"
+  },
+  {
+    "team": "STA",
+    "name": "Tomé Sousa",
+    "nationality": "PT"
+  },
+  {
+    "team": "STA",
+    "name": "Lucas Soares",
+    "nationality": "BR"
+  },
+  {
+    "team": "STA",
+    "name": "Tiago Duarte",
+    "nationality": "PT"
+  },
+  {
+    "team": "STA",
+    "name": "Edgar Antunes",
+    "nationality": "PT"
+  },
+  {
+    "team": "STA",
+    "name": "Henzo dos Santos",
+    "nationality": "BR"
+  },
+  {
+    "team": "STA",
+    "name": "Henrique Silva",
+    "nationality": "BR"
+  },
+  {
+    "team": "STA",
+    "name": "Pedro Pacheco",
+    "nationality": "PT"
+  },
+  {
+    "team": "STA",
+    "name": "Ythallo",
+    "nationality": "BR"
+  },
+  {
+    "team": "STA",
+    "name": "Emanuel Moreira",
+    "nationality": "PT"
+  },
+  {
+    "team": "STA",
+    "name": "Kamika",
+    "nationality": "PT"
+  },
+  {
+    "team": "STA",
+    "name": "Rodrigo Dias",
+    "nationality": "PT"
+  },
+  {
+    "team": "STA",
+    "name": "Guilherme Romão",
+    "nationality": "BR"
+  },
+  {
+    "team": "STA",
+    "name": "MT",
+    "nationality": "BR"
+  },
+  {
+    "team": "STA",
+    "name": "Daniel Borges",
+    "nationality": "BR"
+  },
+  {
+    "team": "STA",
+    "name": "Pedro Jesus",
+    "nationality": "PT"
+  },
+  {
+    "team": "STA",
+    "name": "Pedro Ferreira",
+    "nationality": "PT"
+  },
+  {
+    "team": "STA",
+    "name": "Djé Tavares",
+    "nationality": "CV"
+  },
+  {
+    "team": "STA",
+    "name": "Tiago Ribeiro",
+    "nationality": "PT"
+  },
+  {
+    "team": "STA",
+    "name": "Frederico Silva",
+    "nationality": "PT"
+  },
+  {
+    "team": "STA",
+    "name": "Seydou Fofana",
+    "nationality": "BF"
+  },
+  {
+    "team": "STA",
+    "name": "Vasconcelos",
+    "nationality": "PT"
+  },
+  {
+    "team": "STA",
+    "name": "Vinícius",
+    "nationality": "BR"
+  },
+  {
+    "team": "STA",
+    "name": "Sorriso",
+    "nationality": "BR"
+  },
+  {
+    "team": "STA",
+    "name": "Brenner",
+    "nationality": "BR"
+  },
+  {
+    "team": "STA",
+    "name": "Welinton",
+    "nationality": "BR"
+  },
+  {
+    "team": "STA",
+    "name": "Afonso Duarte",
+    "nationality": "PT"
+  },
+  {
+    "team": "STA",
+    "name": "Vitinho",
+    "nationality": "BR"
+  },
+  {
+    "team": "STA",
+    "name": "Vital Maia",
+    "nationality": "PT"
+  },
+  {
+    "team": "STA",
+    "name": "Luis Fernando",
+    "nationality": "BR"
+  },
+  {
+    "team": "STA",
+    "name": "Gonçalo Paciência",
+    "nationality": "PT"
+  },
+  {
+    "team": "STA",
+    "name": "Léo Jacó",
+    "nationality": "BR"
+  },
+  {
+    "team": "SCB",
+    "name": "Tiago Sá",
+    "nationality": "PT"
+  },
+  {
+    "team": "SCB",
+    "name": "Bernardo Fontes",
+    "nationality": "BR"
+  },
+  {
+    "team": "SCB",
+    "name": "João Carvalho",
+    "nationality": "PT"
+  },
+  {
+    "team": "SCB",
+    "name": "Sikou Niakaté",
+    "nationality": "ML"
+  },
+  {
+    "team": "SCB",
+    "name": "Carvalho",
+    "nationality": "BR"
+  },
+  {
+    "team": "SCB",
+    "name": "Gustaf Lagerbielke",
+    "nationality": "SE"
+  },
+  {
+    "team": "SCB",
+    "name": "Sergio Barcia",
+    "nationality": "ES"
+  },
+  {
+    "team": "SCB",
+    "name": "Bright Arrey-Mbi",
+    "nationality": "DE"
+  },
+  {
+    "team": "SCB",
+    "name": "Adrian Barišić",
+    "nationality": "BA"
+  },
+  {
+    "team": "SCB",
+    "name": "Adrian Bajrami",
+    "nationality": "CH"
+  },
+  {
+    "team": "SCB",
+    "name": "Afonso Sousa",
+    "nationality": "PT"
+  },
+  {
+    "team": "SCB",
+    "name": "Diogo Travassos",
+    "nationality": "PT"
+  },
+  {
+    "team": "SCB",
+    "name": "Demir Tıknaz",
+    "nationality": "TR"
+  },
+  {
+    "team": "SCB",
+    "name": "João Moutinho",
+    "nationality": "PT"
+  },
+  {
+    "team": "SCB",
+    "name": "Tomás Marqués",
+    "nationality": "ES"
+  },
+  {
+    "team": "SCB",
+    "name": "Denis Huseinbašić",
+    "nationality": "BA"
+  },
+  {
+    "team": "SCB",
+    "name": "Jean-Baptiste Gorby",
+    "nationality": "FR"
+  },
+  {
+    "team": "SCB",
+    "name": "Víctor Gómez",
+    "nationality": "ES"
+  },
+  {
+    "team": "SCB",
+    "name": "Diego Rodrigues",
+    "nationality": "PT"
+  },
+  {
+    "team": "SCB",
+    "name": "Gabri Martínez",
+    "nationality": "ES"
+  },
+  {
+    "team": "SCB",
+    "name": "João Aragão",
+    "nationality": "PT"
+  },
+  {
+    "team": "SCB",
+    "name": "Mario Dorgeles",
+    "nationality": "CI"
+  },
+  {
+    "team": "SCB",
+    "name": "Gabriel Silva",
+    "nationality": "BR"
+  },
+  {
+    "team": "SCB",
+    "name": "Ricardo Horta",
+    "nationality": "PT"
+  },
+  {
+    "team": "SCB",
+    "name": "Fran Navarro",
+    "nationality": "ES"
+  },
+  {
+    "team": "SCB",
+    "name": "Pau Víctor",
+    "nationality": "ES"
+  },
+  {
+    "team": "SCB",
+    "name": "Jovan Milošević",
+    "nationality": "RS"
+  },
+  {
+    "team": "SCB",
+    "name": "Jonas Wind",
+    "nationality": "DK"
+  },
+  {
+    "team": "GIL",
+    "name": "André Picornell",
+    "nationality": "SE"
+  },
+  {
+    "team": "GIL",
+    "name": "Lucão",
+    "nationality": "BR"
+  },
+  {
+    "team": "GIL",
+    "name": "Tiago Ferreira",
+    "nationality": "PT"
+  },
+  {
+    "team": "GIL",
+    "name": "Samuel Portugal",
+    "nationality": "BR"
+  },
+  {
+    "team": "GIL",
+    "name": "José Silva",
+    "nationality": "PT"
+  },
+  {
+    "team": "GIL",
+    "name": "Ricardo Esgaio",
+    "nationality": "PT"
+  },
+  {
+    "team": "GIL",
+    "name": "Antonio Espigares",
+    "nationality": "ES"
+  },
+  {
+    "team": "GIL",
+    "name": "Marvin Gilbert",
+    "nationality": "FR"
+  },
+  {
+    "team": "GIL",
+    "name": "Jonathan Buatu",
+    "nationality": "AO"
+  },
+  {
+    "team": "GIL",
+    "name": "Arthur Tchaptchet",
+    "nationality": "FR"
+  },
+  {
+    "team": "GIL",
+    "name": "Weverson",
+    "nationality": "BR"
+  },
+  {
+    "team": "GIL",
+    "name": "David Moreira",
+    "nationality": "CV"
+  },
+  {
+    "team": "GIL",
+    "name": "Zé Carlos",
+    "nationality": "PT"
+  },
+  {
+    "team": "GIL",
+    "name": "Mohamed Bamba",
+    "nationality": "CI"
+  },
+  {
+    "team": "GIL",
+    "name": "Andreas Lausen",
+    "nationality": "DK"
+  },
+  {
+    "team": "GIL",
+    "name": "Gonçalo Maia",
+    "nationality": "PT"
+  },
+  {
+    "team": "GIL",
+    "name": "Diogo Prioste",
+    "nationality": "PT"
+  },
+  {
+    "team": "GIL",
+    "name": "Santi García",
+    "nationality": "ES"
+  },
+  {
+    "team": "GIL",
+    "name": "Sergio Bermejo",
+    "nationality": "ES"
+  },
+  {
+    "team": "GIL",
+    "name": "Murilo",
+    "nationality": "BR"
+  },
+  {
+    "team": "GIL",
+    "name": "Tidjany Touré",
+    "nationality": "FR"
+  },
+  {
+    "team": "GIL",
+    "name": "Joelson Fernandes",
+    "nationality": "PT"
+  },
+  {
+    "team": "GIL",
+    "name": "Gil Martins",
+    "nationality": "PT"
+  },
+  {
+    "team": "GIL",
+    "name": "Agustín Moreira",
+    "nationality": "UY"
+  },
+  {
+    "team": "GIL",
+    "name": "Martín Fernández",
+    "nationality": "UY"
+  },
+  {
+    "team": "GIL",
+    "name": "Walace França",
+    "nationality": "BR"
+  },
+  {
+    "team": "GIL",
+    "name": "Guilherme Gomes",
+    "nationality": "BR"
+  },
+  {
+    "team": "GIL",
+    "name": "Héctor Hernández",
+    "nationality": "ES"
+  },
+  {
+    "team": "GIL",
+    "name": "Mohamed Kaba",
+    "nationality": "ML"
+  },
+  {
+    "team": "ARS",
+    "name": "David Raya",
+    "nationality": "ES"
+  },
+  {
+    "team": "ARS",
+    "name": "Kepa Arrizabalaga",
+    "nationality": "ES"
+  },
+  {
+    "team": "ARS",
+    "name": "Illan Meslier",
+    "nationality": "FR"
+  },
+  {
+    "team": "ARS",
+    "name": "William Saliba",
+    "nationality": "FR"
+  },
+  {
+    "team": "ARS",
+    "name": "Cristhian Mosquera",
+    "nationality": "ES"
+  },
+  {
+    "team": "ARS",
+    "name": "Ben White",
+    "nationality": "ENG"
+  },
+  {
+    "team": "ARS",
+    "name": "Piero Hincapié",
+    "nationality": "EC"
+  },
+  {
+    "team": "ARS",
+    "name": "Gabriel",
+    "nationality": "BR"
+  },
+  {
+    "team": "ARS",
+    "name": "Jurriën Timber",
+    "nationality": "NL"
+  },
+  {
+    "team": "ARS",
+    "name": "Ezri Konsa",
+    "nationality": "ENG"
+  },
+  {
+    "team": "ARS",
+    "name": "Riccardo Calafiori",
+    "nationality": "IT"
+  },
+  {
+    "team": "ARS",
+    "name": "Martin Ødegaard",
+    "nationality": "NO"
+  },
+  {
+    "team": "ARS",
+    "name": "Eberechi Eze",
+    "nationality": "ENG"
+  },
+  {
+    "team": "ARS",
+    "name": "Mikel Merino",
+    "nationality": "ES"
+  },
+  {
+    "team": "ARS",
+    "name": "Martín Zubimendi",
+    "nationality": "ES"
+  },
+  {
+    "team": "ARS",
+    "name": "Bruno Guimarães",
+    "nationality": "BR"
+  },
+  {
+    "team": "ARS",
+    "name": "Declan Rice",
+    "nationality": "ENG"
+  },
+  {
+    "team": "ARS",
+    "name": "Myles Lewis-Skelly",
+    "nationality": "ENG"
+  },
+  {
+    "team": "ARS",
+    "name": "Bukayo Saka",
+    "nationality": "ENG"
+  },
+  {
+    "team": "ARS",
+    "name": "Viktor Gyökeres",
+    "nationality": "SE"
+  },
+  {
+    "team": "ARS",
+    "name": "Christos Tzolis",
+    "nationality": "GR"
+  },
+  {
+    "team": "ARS",
+    "name": "Noni Madueke",
+    "nationality": "ENG"
+  },
+  {
+    "team": "ARS",
+    "name": "Kai Havertz",
+    "nationality": "DE"
+  },
+  {
+    "team": "ARS",
+    "name": "Max Dowman",
+    "nationality": "ENG"
+  }
+]

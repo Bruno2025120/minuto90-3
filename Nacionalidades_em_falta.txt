@@ -1,0 +1,165 @@
+CHE: João Pedro - nome ausente ou ambiguo
+CHE: Emanuel Emegha - nome ausente ou ambiguo
+CHE: Mahdi Nicoll-Jazuli - sem dados
+CHE: Reggie Watson - sem dados
+CHE: Mathis Eboue - sem dados
+CHE: Emmanuel Emegha - sem dados
+CHE: Pedro Joao - sem dados
+LIV: Alisson Becker - nome ausente ou ambiguo
+LIV: Joseph Gomez - nome ausente ou ambiguo
+LIV: Alisson - sem dados
+LIV: Frederick Woodman - sem dados
+LIV: Joe Gomez - sem dados
+LIV: Wellity Lucky - sem dados
+LIV: Talla Ndiaye - sem dados
+LIV: Michael Laffey - sem dados
+LIV: Jayden Danns - sem dados
+LIV: Josh Sonni-Lambie - sem dados
+MCI: Vitor Reis - nome ausente ou ambiguo
+MCI: Kaden Braithwaite - sem dados
+MCI: Reis Vitor - sem dados
+MCI: Elias Allan - sem dados
+MCI: Dexter Oliver - sem dados
+MCI: Floyd Samba - sem dados
+MUN: Andrey Santos - nome ausente ou ambiguo
+MUN: Daniel Armer - sem dados
+MUN: Jaydan Kamason - sem dados
+MUN: Santos Andrey - sem dados
+MUN: Joseph Gabriel - sem dados
+MUN: Tynan Thompson - sem dados
+TOT: Jan Paul van Hecke - nome ausente ou ambiguo
+TOT: Malachi Hardy - sem dados
+TOT: Paul van Hecke Jan - sem dados
+TOT: Tye Hall - sem dados
+TOT: Tyrese Hall - sem dados
+TOT: Rio Kyerematen - sem dados
+TOT: Callum Olusesi - sem dados
+TOT: Mykhailo Mudryk - sem dados
+TOT: Richarlison - sem dados
+BAR: Eder Aller - sem dados
+BAR: Iker Rodriguez - sem dados
+BAR: Alex Campos - sem dados
+BAR: Jordi Pesquer - sem dados
+BAR: Guillem Victor - sem dados
+BAR: Fermin - sem dados
+BAR: Orian Goren - sem dados
+BAR: Ebrima Tunkara - sem dados
+BAR: Hamza Abdelkarim - sem dados
+BAR: Jesse Bisiwu - sem dados
+BAR: Jesus Gabriel - sem dados
+BAR: Oscar Gistau - sem dados
+BAR: Yamal Lamine - sem dados
+RMA: Sergio Mestre - sem dados
+RMA: Javi Navarro - sem dados
+RMA: Illia Voloshyn - sem dados
+RMA: Militao Eder - sem dados
+RMA: Lamini Fati - sem dados
+RMA: Jesus Fortea - sem dados
+RMA: Joan Martinez - sem dados
+RMA: Oscar Naasei - sem dados
+RMA: Mario Rivas - sem dados
+RMA: Jorge Cestero - sem dados
+RMA: Sergio Martinez - sem dados
+RMA: Thiago Pitarch - sem dados
+RMA: Angel Carvajal - sem dados
+RMA: Alexis Ciria - sem dados
+RMA: Daniel Yanez - sem dados
+ATM: Jorge Dominguez - sem dados
+ATM: Javier Gil - sem dados
+ATM: Romeo Hueso - sem dados
+ATM: Gabriel Romero Cristian - sem dados
+ATM: Jorge Castillo - sem dados
+ATM: Kang-In Lee - sem dados
+ATM: Miguel Cubo - sem dados
+ATM: Marc Domenech - sem dados
+ATM: Sergio Esteban - sem dados
+BET: Manuel Gonzalez - sem dados
+BET: Alejandro Postigo - sem dados
+BET: Yan Zhuravskyi - sem dados
+BET: Alvaro de Pablo - sem dados
+BET: Firpo Junior - sem dados
+BET: Ivan Corralejo Mantero - sem dados
+BET: Rica - sem dados
+BET: Borja Alonso - sem dados
+BET: Abde Ezzalzouli - sem dados
+BET: Cucho Hernandez - sem dados
+BET: Rodrigo Marina - sem dados
+BET: Jose Morante - sem dados
+SEV: Fran - sem dados
+SEV: Lorenzo Luchino - sem dados
+SEV: Rafael Romero - sem dados
+SEV: Jose Carmona - sem dados
+SEV: Manuel Castillo - sem dados
+SEV: Castrin - sem dados
+SEV: Antonio Iglesias Sanchez Juan - sem dados
+SEV: Tamiou Kpebane - sem dados
+SEV: Iker Munoz - sem dados
+SEV: Adrian Perez - sem dados
+SEV: Edu Altozano - sem dados
+SEV: Manuel Bueno Sebastian - sem dados
+SEV: Jesus Cruz - sem dados
+SEV: Nico Guillen - sem dados
+SEV: Marc Scuri - sem dados
+SEV: Miguel Sierra - sem dados
+SEV: Ibra Sow - sem dados
+FCP: Ramos Claudio - sem dados
+FCP: Goncalo Ribeiro - sem dados
+FCP: Luis Gomes - sem dados
+FCP: Yoan Pereira - sem dados
+FCP: Zaidu - sem dados
+FCP: Kaue - sem dados
+FCP: Tiago Silva - sem dados
+FCP: Joao Teixeira - sem dados
+FCP: Gabri Veiga - sem dados
+FCP: Silva Andre - sem dados
+FCP: Eduardo Ferreira - sem dados
+FCP: Veron Gabriel - sem dados
+FCP: Samu - sem dados
+FCP: Gomes William - sem dados
+SLB: Diogo Ferreira - sem dados
+SLB: Joao Fonseca - sem dados
+SLB: Indio Gabriel - sem dados
+SLB: Rui Silva - sem dados
+SLB: Tiago Freitas - sem dados
+SLB: Silva Manu - sem dados
+SLB: Anisio - sem dados
+SLB: Silva Rafa - sem dados
+SCP: Callai Diego - sem dados
+SCP: Pereira Kaique - sem dados
+SCP: Francisco Silva - sem dados
+SCP: Maximiliano Araujo - sem dados
+SCP: Lucas Taibo Dominguez - sem dados
+SCP: Samuel Justo - sem dados
+SCP: Lima Pedro - sem dados
+SCP: Mateo Tanlongo - sem dados
+SCP: Rodrigo Zalazar Martinez - sem dados
+SCP: Mauro Couto - sem dados
+SCP: Chris Grombahi - sem dados
+SCP: Guilherme Luis - sem dados
+SCP: Gabriel Silva - sem dados
+SCP: Delcio Aurelio - sem dados
+STA: Franca Lucas - sem dados
+STA: Borges Daniel - sem dados
+STA: Emanuel Fernandes - sem dados
+STA: Romao Guilherme - sem dados
+STA: Soares Lucas - sem dados
+STA: Jose Pacheco Pedro - sem dados
+STA: Antonio Infante - sem dados
+STA: Frederico Medeiros - sem dados
+STA: Luis Rocha Tavares Jose - sem dados
+STA: Fernando - sem dados
+STA: Jaco Leo - sem dados
+STA: Lopes Vinicius - sem dados
+STA: Torrao Welinton - sem dados
+SCB: Bernardo - sem dados
+SCB: Diogo Lobo - sem dados
+SCB: Barcia Sergio - sem dados
+SCB: Travassos - sem dados
+SCB: Silva Gabriel - sem dados
+SCB: Gorby - sem dados
+SCB: Tommy Marques - sem dados
+SCB: Ege Tiknaz Demir - sem dados
+SCB: Joao Trovisco - sem dados
+SCB: Carvalho Vitor - sem dados
+SCB: Flinto Costa - sem dados
+GIL: clube ausente ou ambiguo

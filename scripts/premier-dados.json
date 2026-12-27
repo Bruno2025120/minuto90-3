@@ -1,0 +1,1462 @@
+{
+  "CHE": {
+    "name": "Chelsea",
+    "coach": {
+      "name": "Xabi Alonso",
+      "age": 45,
+      "height": 183,
+      "marketValue": "",
+      "photoUrl": ""
+    },
+    "players": [
+      {
+        "number": 1,
+        "name": "Emiliano Martínez",
+        "age": 34,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "height": 195,
+        "marketValue": "€13M",
+        "photoUrl": "/uploads/players/chelsea/emiliano-martinez.png"
+      },
+      {
+        "number": 2,
+        "name": "Marco Palestra",
+        "age": 21,
+        "position": "Médio",
+        "detailedPosition": "MDir, DD",
+        "height": 186,
+        "marketValue": "€52M",
+        "photoUrl": "/uploads/players/chelsea/marco-palestra.png"
+      },
+      {
+        "number": 3,
+        "name": "Wesley Fofana",
+        "age": 26,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "height": 185,
+        "marketValue": "€40M",
+        "photoUrl": "/uploads/players/chelsea/wesley-fofana.png"
+      },
+      {
+        "number": 4,
+        "name": "Valentín Barco",
+        "age": 22,
+        "position": "Médio",
+        "detailedPosition": "MD, MC",
+        "height": 168,
+        "marketValue": "€51M",
+        "photoUrl": "/uploads/players/chelsea/valentin-barco.png"
+      },
+      {
+        "number": 5,
+        "name": "Maxence Lacroix",
+        "age": 26,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "height": 190,
+        "marketValue": "€61M",
+        "photoUrl": "/uploads/players/chelsea/maxence-lacroix.png"
+      },
+      {
+        "number": 6,
+        "name": "Levi Colwill",
+        "age": 23,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "height": 187,
+        "marketValue": "€61M",
+        "photoUrl": "/uploads/players/chelsea/levi-colwill.png"
+      },
+      {
+        "number": 7,
+        "name": "Pedro Neto",
+        "age": 26,
+        "position": "Avançado",
+        "detailedPosition": "ED, EE, AD, MO, MDir, PL",
+        "height": 172,
+        "marketValue": "€61M",
+        "photoUrl": "/uploads/players/chelsea/pedro-neto.png"
+      },
+      {
+        "number": 9,
+        "name": "João Pedro",
+        "age": 25,
+        "position": "Avançado",
+        "detailedPosition": "PL, MO",
+        "height": 182,
+        "marketValue": "€100M",
+        "photoUrl": "/uploads/players/chelsea/joao-pedro.png"
+      },
+      {
+        "number": 10,
+        "name": "Cole Palmer",
+        "age": 24,
+        "position": "Médio",
+        "detailedPosition": "MO, ED",
+        "height": 189,
+        "marketValue": "€98M",
+        "photoUrl": "/uploads/players/chelsea/cole-palmer.png"
+      },
+      {
+        "number": 11,
+        "name": "Jamie Gittens",
+        "age": 22,
+        "position": "Avançado",
+        "detailedPosition": "ED, ME",
+        "height": 175,
+        "marketValue": "€35M",
+        "photoUrl": "/uploads/players/chelsea/jamie-gittens.png"
+      },
+      {
+        "number": 14,
+        "name": "Jordan Henderson",
+        "age": 36,
+        "position": "Médio",
+        "detailedPosition": "MD, MC",
+        "height": 182,
+        "marketValue": "€1,4M",
+        "photoUrl": "/uploads/players/chelsea/jordan-henderson.png"
+      },
+      {
+        "number": 17,
+        "name": "Morgan Rogers",
+        "age": 24,
+        "position": "Médio",
+        "detailedPosition": "MO, EE, ED, PL",
+        "height": 187,
+        "marketValue": "€98M",
+        "photoUrl": "/uploads/players/chelsea/morgan-rogers.png"
+      },
+      {
+        "number": 18,
+        "name": "Danny Welbeck",
+        "age": 36,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "height": 185,
+        "marketValue": "€2,3M",
+        "photoUrl": "/uploads/players/chelsea/danny-welbeck.png"
+      },
+      {
+        "number": 21,
+        "name": "Jorrel Hato",
+        "age": 20,
+        "position": "Defesa",
+        "detailedPosition": "DE, DC, AE",
+        "height": 183,
+        "marketValue": "€59M",
+        "photoUrl": "/uploads/players/chelsea/jorrel-hato.png"
+      },
+      {
+        "number": 22,
+        "name": "Emanuel Emegha",
+        "age": 23,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "height": 195,
+        "marketValue": "€26M",
+        "photoUrl": ""
+      },
+      {
+        "number": 23,
+        "name": "Geovany Quenda",
+        "age": 19,
+        "position": "Avançado",
+        "detailedPosition": "EE, MDir",
+        "height": 172,
+        "marketValue": "€55M",
+        "photoUrl": "/uploads/players/chelsea/geovany-quenda.png"
+      },
+      {
+        "number": 24,
+        "name": "Reece James",
+        "age": 27,
+        "position": "Defesa",
+        "detailedPosition": "DD, MD",
+        "height": 183,
+        "marketValue": "€60M",
+        "photoUrl": "/uploads/players/chelsea/reece-james.png"
+      },
+      {
+        "number": 25,
+        "name": "Moisés Caicedo",
+        "age": 25,
+        "position": "Médio",
+        "detailedPosition": "MD, MC, DC",
+        "height": 178,
+        "marketValue": "€100M",
+        "photoUrl": "/uploads/players/chelsea/moises-caicedo.png"
+      },
+      {
+        "number": 27,
+        "name": "Malo Gusto",
+        "age": 23,
+        "position": "Defesa",
+        "detailedPosition": "DD, DE, AD",
+        "height": 179,
+        "marketValue": "€45M",
+        "photoUrl": "/uploads/players/chelsea/malo-gusto.png"
+      },
+      {
+        "number": 28,
+        "name": "Teddy Sharman-Lowe",
+        "age": 23,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "height": 189,
+        "marketValue": "€1,2M",
+        "photoUrl": "/uploads/players/chelsea/teddy-sharman-lowe.png"
+      },
+      {
+        "number": 29,
+        "name": "Pep Chavarría",
+        "age": 28,
+        "position": "Defesa",
+        "detailedPosition": "DE, AE",
+        "height": 174,
+        "marketValue": "€20M",
+        "photoUrl": "/uploads/players/chelsea/pep-chavarria.png"
+      },
+      {
+        "number": 30,
+        "name": "Aaron Anselmino",
+        "age": 21,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "height": 186,
+        "marketValue": "€15M",
+        "photoUrl": "/uploads/players/chelsea/aaron-anselmino.png"
+      },
+      {
+        "number": 34,
+        "name": "Josh Acheampong",
+        "age": 20,
+        "position": "Defesa",
+        "detailedPosition": "DD, DC",
+        "height": 190,
+        "marketValue": "€25M",
+        "photoUrl": "/uploads/players/chelsea/josh-acheampong.png"
+      },
+      {
+        "number": 39,
+        "name": "Mike Penders",
+        "age": 21,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "height": 200,
+        "marketValue": "€31M",
+        "photoUrl": "/uploads/players/chelsea/mike-penders.png"
+      },
+      {
+        "number": 41,
+        "name": "Estêvão",
+        "age": 19,
+        "position": "Avançado",
+        "detailedPosition": "ED",
+        "height": 176,
+        "marketValue": "€110M",
+        "photoUrl": ""
+      },
+      {
+        "number": 44,
+        "name": "Gabriel Słonina",
+        "age": 22,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "height": 193,
+        "marketValue": "€4,5M",
+        "photoUrl": ""
+      },
+      {
+        "number": 45,
+        "name": "Roméo Lavia",
+        "age": 22,
+        "position": "Médio",
+        "detailedPosition": "MD, MC",
+        "height": 181,
+        "marketValue": "€28M",
+        "photoUrl": "/uploads/players/chelsea/romeo-lavia.png"
+      }
+    ]
+  },
+  "LIV": {
+    "name": "Liverpool",
+    "coach": {
+      "name": "Andoni Iraola",
+      "age": 44,
+      "height": 182,
+      "marketValue": "",
+      "photoUrl": ""
+    },
+    "players": [
+      {
+        "number": 1,
+        "name": "Alisson Becker",
+        "age": 34,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "height": 191,
+        "marketValue": "€13M",
+        "photoUrl": "/uploads/players/liverpool/alisson-becker.png"
+      },
+      {
+        "number": 2,
+        "name": "Joseph Gomez",
+        "age": 29,
+        "position": "Defesa",
+        "detailedPosition": "DC, DD",
+        "height": 188,
+        "marketValue": "€6,7M",
+        "photoUrl": ""
+      },
+      {
+        "number": 3,
+        "name": "Wataru Endo",
+        "age": 33,
+        "position": "Defesa",
+        "detailedPosition": "DD",
+        "height": 176,
+        "marketValue": "€1,8M",
+        "photoUrl": "/uploads/players/liverpool/wataru-endo.png"
+      },
+      {
+        "number": 4,
+        "name": "Virgil van Dijk",
+        "age": 35,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "height": 193,
+        "marketValue": "€13M",
+        "photoUrl": "/uploads/players/liverpool/virgil-van-dijk.png"
+      },
+      {
+        "number": 5,
+        "name": "Jérémy Jacquet",
+        "age": 21,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "height": 188,
+        "marketValue": "€85M",
+        "photoUrl": "/uploads/players/liverpool/jeremy-jacquet.png"
+      },
+      {
+        "number": 6,
+        "name": "Miloš Kerkez",
+        "age": 23,
+        "position": "Defesa",
+        "detailedPosition": "DE",
+        "height": 176,
+        "marketValue": "€48M",
+        "photoUrl": "/uploads/players/liverpool/milos-kerkez.png"
+      },
+      {
+        "number": 7,
+        "name": "Florian Wirtz",
+        "age": 23,
+        "position": "Médio",
+        "detailedPosition": "MO, EE, PL",
+        "height": 175,
+        "marketValue": "€75M",
+        "photoUrl": "/uploads/players/liverpool/florian-wirtz.png"
+      },
+      {
+        "number": 8,
+        "name": "Dominik Szoboszlai",
+        "age": 26,
+        "position": "Médio",
+        "detailedPosition": "MD, MO, DD, ED, EE",
+        "height": 186,
+        "marketValue": "€100M",
+        "photoUrl": "/uploads/players/liverpool/dominik-szoboszlai.png"
+      },
+      {
+        "number": 9,
+        "name": "Alexander Isak",
+        "age": 27,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "height": 190,
+        "marketValue": "€100M",
+        "photoUrl": "/uploads/players/liverpool/alexander-isak.png"
+      },
+      {
+        "number": 10,
+        "name": "Alexis Mac Allister",
+        "age": 28,
+        "position": "Médio",
+        "detailedPosition": "MD, MC",
+        "height": 174,
+        "marketValue": "€61M",
+        "photoUrl": "/uploads/players/liverpool/alexis-mac-allister.png"
+      },
+      {
+        "number": 12,
+        "name": "Conor Bradley",
+        "age": 23,
+        "position": "Defesa",
+        "detailedPosition": "DD",
+        "height": 181,
+        "marketValue": "€26M",
+        "photoUrl": "/uploads/players/liverpool/conor-bradley.png"
+      },
+      {
+        "number": 14,
+        "name": "Federico Chiesa",
+        "age": 29,
+        "position": "Avançado",
+        "detailedPosition": "ED, PL",
+        "height": 175,
+        "marketValue": "€11M",
+        "photoUrl": "/uploads/players/liverpool/federico-chiesa.png"
+      },
+      {
+        "number": 15,
+        "name": "Giovanni Leoni",
+        "age": 20,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "height": 193,
+        "marketValue": "€30M",
+        "photoUrl": "/uploads/players/liverpool/giovanni-leoni.png"
+      },
+      {
+        "number": 18,
+        "name": "Cody Gakpo",
+        "age": 27,
+        "position": "Avançado",
+        "detailedPosition": "EE, PL, ED",
+        "height": 179,
+        "marketValue": "€73M",
+        "photoUrl": "/uploads/players/liverpool/cody-gakpo.png"
+      },
+      {
+        "number": 21,
+        "name": "Konstantinos Tsimikas",
+        "age": 30,
+        "position": "Defesa",
+        "detailedPosition": "DE, AE, ME",
+        "height": 177,
+        "marketValue": "€2,5M",
+        "photoUrl": ""
+      },
+      {
+        "number": 22,
+        "name": "Hugo Ekitiké",
+        "age": 24,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "height": 189,
+        "marketValue": "€71M",
+        "photoUrl": "/uploads/players/liverpool/hugo-ekitike.png"
+      },
+      {
+        "number": 23,
+        "name": "Víctor Muñoz",
+        "age": 23,
+        "position": "Avançado",
+        "detailedPosition": "EE, ED",
+        "height": 173,
+        "marketValue": "€50M",
+        "photoUrl": "/uploads/players/liverpool/victor-munoz.png"
+      },
+      {
+        "number": 25,
+        "name": "Giorgi Mamardashvili",
+        "age": 26,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "height": 199,
+        "marketValue": "€36M",
+        "photoUrl": "/uploads/players/liverpool/giorgi-mamardashvili.png"
+      },
+      {
+        "number": 28,
+        "name": "Freddie Woodman",
+        "age": 29,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "height": 186,
+        "marketValue": "€2,3M",
+        "photoUrl": "/uploads/players/liverpool/freddie-woodman.png"
+      },
+      {
+        "number": 29,
+        "name": "Bradley Barcola",
+        "age": 24,
+        "position": "Avançado",
+        "detailedPosition": "EE, ED, PL",
+        "height": 182,
+        "marketValue": "€97M",
+        "photoUrl": "/uploads/players/liverpool/bradley-barcola.png"
+      },
+      {
+        "number": 30,
+        "name": "Jeremie Frimpong",
+        "age": 26,
+        "position": "Defesa",
+        "detailedPosition": "DD, ED",
+        "height": 175,
+        "marketValue": "€38M",
+        "photoUrl": "/uploads/players/liverpool/jeremie-frimpong.png"
+      },
+      {
+        "number": 33,
+        "name": "Ronald Araújo",
+        "age": 27,
+        "position": "Defesa",
+        "detailedPosition": "DD, DC",
+        "height": 191,
+        "marketValue": "€26M",
+        "photoUrl": "/uploads/players/liverpool/ronald-araujo.png"
+      },
+      {
+        "number": 38,
+        "name": "Ryan Gravenberch",
+        "age": 24,
+        "position": "Médio",
+        "detailedPosition": "MD, MC, DC",
+        "height": 187,
+        "marketValue": "€72M",
+        "photoUrl": "/uploads/players/liverpool/ryan-gravenberch.png"
+      },
+      {
+        "number": 42,
+        "name": "Trey Nyoni",
+        "age": 19,
+        "position": "Médio",
+        "detailedPosition": "MD, MC",
+        "height": 180,
+        "marketValue": "€27M",
+        "photoUrl": "/uploads/players/liverpool/trey-nyoni.png"
+      },
+      {
+        "number": 44,
+        "name": "Luke Chambers",
+        "age": 22,
+        "position": "Médio",
+        "detailedPosition": "ME, DE, AE, DC",
+        "height": 181,
+        "marketValue": "€1,1M",
+        "photoUrl": ""
+      },
+      {
+        "number": 53,
+        "name": "James McConnell",
+        "age": 22,
+        "position": "Médio",
+        "detailedPosition": "MD, MO",
+        "height": 180,
+        "marketValue": "€1,6M",
+        "photoUrl": "/uploads/players/liverpool/james-mcconnell.png"
+      },
+      {
+        "number": 56,
+        "name": "Vítezslav Jaroš",
+        "age": 25,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "height": 190,
+        "marketValue": "€6,4M",
+        "photoUrl": "/uploads/players/liverpool/vitezslav-jaros.png"
+      },
+      {
+        "number": 67,
+        "name": "Lewis Koumas",
+        "age": 21,
+        "position": "Avançado",
+        "detailedPosition": "PL, EE, MO, ED",
+        "height": 182,
+        "marketValue": "€13M",
+        "photoUrl": "/uploads/players/liverpool/lewis-koumas.png"
+      },
+      {
+        "number": 73,
+        "name": "Rio Ngumoha",
+        "age": 18,
+        "position": "Avançado",
+        "detailedPosition": "EE, ED",
+        "height": 170,
+        "marketValue": "€71M",
+        "photoUrl": "/uploads/players/liverpool/rio-ngumoha.png"
+      },
+      {
+        "number": 95,
+        "name": "Harvey Davies",
+        "age": 23,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "height": 190,
+        "marketValue": "€510 mil",
+        "photoUrl": "/uploads/players/liverpool/harvey-davies.png"
+      }
+    ]
+  },
+  "MCI": {
+    "name": "Manchester City",
+    "coach": {
+      "name": "Enzo Maresca",
+      "age": 46,
+      "height": 177,
+      "marketValue": "",
+      "photoUrl": ""
+    },
+    "players": [
+      {
+        "number": 1,
+        "name": "Gianluigi Donnarumma",
+        "age": 27,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "height": 196,
+        "marketValue": "€50M",
+        "photoUrl": "/uploads/players/manchester-city/gianluigi-donnarumma.png"
+      },
+      {
+        "number": 3,
+        "name": "Rúben Dias",
+        "age": 29,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "height": 187,
+        "marketValue": "€59M",
+        "photoUrl": "/uploads/players/manchester-city/ruben-dias.png"
+      },
+      {
+        "number": 5,
+        "name": "Elliot Anderson",
+        "age": 24,
+        "position": "Médio",
+        "detailedPosition": "MD, MC",
+        "height": 175,
+        "marketValue": "€100M",
+        "photoUrl": "/uploads/players/manchester-city/elliot-anderson.png"
+      },
+      {
+        "number": 6,
+        "name": "Marc Guéhi",
+        "age": 26,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "height": 182,
+        "marketValue": "€75M",
+        "photoUrl": "/uploads/players/manchester-city/marc-guehi.png"
+      },
+      {
+        "number": 7,
+        "name": "Iliman Ndiaye",
+        "age": 26,
+        "position": "Avançado",
+        "detailedPosition": "ED, EE, MO",
+        "height": 180,
+        "marketValue": "€71M",
+        "photoUrl": "/uploads/players/manchester-city/iliman-ndiaye.png"
+      },
+      {
+        "number": 8,
+        "name": "Mateo Kovačić",
+        "age": 32,
+        "position": "Médio",
+        "detailedPosition": "MD, MO",
+        "height": 181,
+        "marketValue": "€6M",
+        "photoUrl": "/uploads/players/manchester-city/mateo-kovacic.png"
+      },
+      {
+        "number": 9,
+        "name": "Erling Haaland",
+        "age": 26,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "height": 195,
+        "marketValue": "€160M",
+        "photoUrl": "/uploads/players/manchester-city/erling-haaland.png"
+      },
+      {
+        "number": 10,
+        "name": "Rayan Cherki",
+        "age": 23,
+        "position": "Médio",
+        "detailedPosition": "MO, ED, EE, MC",
+        "height": 177,
+        "marketValue": "€110M",
+        "photoUrl": "/uploads/players/manchester-city/rayan-cherki.png"
+      },
+      {
+        "number": 11,
+        "name": "Jérémy Doku",
+        "age": 24,
+        "position": "Avançado",
+        "detailedPosition": "EE",
+        "height": 179,
+        "marketValue": "€87M",
+        "photoUrl": "/uploads/players/manchester-city/jeremy-doku.png"
+      },
+      {
+        "number": 13,
+        "name": "Marcus Bettinelli",
+        "age": 34,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "height": 194,
+        "marketValue": "€640 mil",
+        "photoUrl": "/uploads/players/manchester-city/marcus-bettinelli.png"
+      },
+      {
+        "number": 17,
+        "name": "Enzo Fernández",
+        "age": 25,
+        "position": "Médio",
+        "detailedPosition": "MO, MD, MC, EE",
+        "height": 178,
+        "marketValue": "€120M",
+        "photoUrl": "/uploads/players/manchester-city/enzo-fernandez.png"
+      },
+      {
+        "number": 21,
+        "name": "Rayan Aït-Nouri",
+        "age": 25,
+        "position": "Defesa",
+        "detailedPosition": "DE, EE",
+        "height": 179,
+        "marketValue": "€43M",
+        "photoUrl": "/uploads/players/manchester-city/rayan-ait-nouri.png"
+      },
+      {
+        "number": 22,
+        "name": "Vitor Reis",
+        "age": 20,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "height": 186,
+        "marketValue": "€42M",
+        "photoUrl": "/uploads/players/manchester-city/vitor-reis.png"
+      },
+      {
+        "number": 24,
+        "name": "Joško Gvardiol",
+        "age": 24,
+        "position": "Defesa",
+        "detailedPosition": "DE, DC",
+        "height": 185,
+        "marketValue": "€74M",
+        "photoUrl": "/uploads/players/manchester-city/josko-gvardiol.png"
+      },
+      {
+        "number": 27,
+        "name": "Matheus Nunes",
+        "age": 28,
+        "position": "Defesa",
+        "detailedPosition": "DD",
+        "height": 183,
+        "marketValue": "€44M",
+        "photoUrl": "/uploads/players/manchester-city/matheus-nunes.png"
+      },
+      {
+        "number": 28,
+        "name": "Gerónimo Rulli",
+        "age": 34,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "height": 189,
+        "marketValue": "€4,3M",
+        "photoUrl": "/uploads/players/manchester-city/geronimo-rulli.png"
+      },
+      {
+        "number": 32,
+        "name": "Ayyoub Bouaddi",
+        "age": 19,
+        "position": "Médio",
+        "detailedPosition": "MD, MC, DD",
+        "height": 185,
+        "marketValue": "€130M",
+        "photoUrl": "/uploads/players/manchester-city/ayyoub-bouaddi.png"
+      },
+      {
+        "number": 33,
+        "name": "Nico O'Reilly",
+        "age": 21,
+        "position": "Defesa",
+        "detailedPosition": "DE, MD, EE, MO",
+        "height": 193,
+        "marketValue": "€77M",
+        "photoUrl": "/uploads/players/manchester-city/nico-o-reilly.png"
+      },
+      {
+        "number": 37,
+        "name": "Allan",
+        "age": 22,
+        "position": "Avançado",
+        "detailedPosition": "ED, MDir, EE, AD",
+        "height": 176,
+        "marketValue": "€40M",
+        "photoUrl": "/uploads/players/manchester-city/allan.png"
+      },
+      {
+        "number": 42,
+        "name": "Antoine Semenyo",
+        "age": 26,
+        "position": "Avançado",
+        "detailedPosition": "ED, EE, PL, MDir",
+        "height": 178,
+        "marketValue": "€73M",
+        "photoUrl": "/uploads/players/manchester-city/antoine-semenyo.png"
+      },
+      {
+        "number": 45,
+        "name": "Abdukodir Khusanov",
+        "age": 22,
+        "position": "Defesa",
+        "detailedPosition": "DC, DD",
+        "height": 186,
+        "marketValue": "€62M",
+        "photoUrl": "/uploads/players/manchester-city/abdukodir-khusanov.png"
+      },
+      {
+        "number": 47,
+        "name": "Phil Foden",
+        "age": 26,
+        "position": "Médio",
+        "detailedPosition": "MO, ED, EE, PL",
+        "height": 171,
+        "marketValue": "€65M",
+        "photoUrl": "/uploads/players/manchester-city/phil-foden.png"
+      },
+      {
+        "number": 56,
+        "name": "Ryan McAidoo",
+        "age": 18,
+        "position": "Avançado",
+        "detailedPosition": "ED",
+        "height": 174,
+        "marketValue": "€15M",
+        "photoUrl": "/uploads/players/manchester-city/ryan-mcaidoo.png"
+      },
+      {
+        "number": 82,
+        "name": "Rico Lewis",
+        "age": 22,
+        "position": "Defesa",
+        "detailedPosition": "DD",
+        "height": 170,
+        "marketValue": "€31M",
+        "photoUrl": "/uploads/players/manchester-city/rico-lewis.png"
+      },
+      {
+        "number": 97,
+        "name": "Josh Wilson-Esbrand",
+        "age": 24,
+        "position": "Defesa",
+        "detailedPosition": "DE",
+        "height": 176,
+        "marketValue": "€700 mil",
+        "photoUrl": ""
+      }
+    ]
+  },
+  "MUN": {
+    "name": "Manchester United",
+    "coach": {
+      "name": "Mauricio Pochettino",
+      "age": 54,
+      "height": 182,
+      "marketValue": "",
+      "photoUrl": ""
+    },
+    "players": [
+      {
+        "number": 1,
+        "name": "Senne Lammens",
+        "age": 24,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "height": 193,
+        "marketValue": "€45M",
+        "photoUrl": "/uploads/players/manchester-united/senne-lammens.png"
+      },
+      {
+        "number": 2,
+        "name": "Diogo Dalot",
+        "age": 27,
+        "position": "Defesa",
+        "detailedPosition": "DD, DE, AD",
+        "height": 184,
+        "marketValue": "€32M",
+        "photoUrl": "/uploads/players/manchester-united/diogo-dalot.png"
+      },
+      {
+        "number": 3,
+        "name": "Noussair Mazraoui",
+        "age": 29,
+        "position": "Defesa",
+        "detailedPosition": "DE, DD, DC",
+        "height": 178,
+        "marketValue": "€17M",
+        "photoUrl": "/uploads/players/manchester-united/noussair-mazraoui.png"
+      },
+      {
+        "number": 4,
+        "name": "Matthijs de Ligt",
+        "age": 27,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "height": 187,
+        "marketValue": "€27M",
+        "photoUrl": "/uploads/players/manchester-united/matthijs-de-ligt.png"
+      },
+      {
+        "number": 5,
+        "name": "Harry Maguire",
+        "age": 33,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "height": 188,
+        "marketValue": "€5,2M",
+        "photoUrl": "/uploads/players/manchester-united/harry-maguire.png"
+      },
+      {
+        "number": 6,
+        "name": "Lisandro Martínez",
+        "age": 28,
+        "position": "Defesa",
+        "detailedPosition": "DC, DE",
+        "height": 178,
+        "marketValue": "€31M",
+        "photoUrl": "/uploads/players/manchester-united/lisandro-martinez.png"
+      },
+      {
+        "number": 7,
+        "name": "Mason Mount",
+        "age": 27,
+        "position": "Médio",
+        "detailedPosition": "MD, EE, MO",
+        "height": 178,
+        "marketValue": "€22M",
+        "photoUrl": "/uploads/players/manchester-united/mason-mount.png"
+      },
+      {
+        "number": 8,
+        "name": "Bruno Fernandes",
+        "age": 32,
+        "position": "Médio",
+        "detailedPosition": "MO, EE",
+        "height": 179,
+        "marketValue": "€24M",
+        "photoUrl": "/uploads/players/manchester-united/bruno-fernandes.png"
+      },
+      {
+        "number": 9,
+        "name": "Marcus Rashford",
+        "age": 29,
+        "position": "Avançado",
+        "detailedPosition": "EE, PL",
+        "height": 180,
+        "marketValue": "€36M",
+        "photoUrl": "/uploads/players/manchester-united/marcus-rashford.png"
+      },
+      {
+        "number": 10,
+        "name": "Matheus Cunha",
+        "age": 27,
+        "position": "Avançado",
+        "detailedPosition": "EE, PL, MO",
+        "height": 184,
+        "marketValue": "€72M",
+        "photoUrl": "/uploads/players/manchester-united/matheus-cunha.png"
+      },
+      {
+        "number": 11,
+        "name": "Joshua Zirkzee",
+        "age": 25,
+        "position": "Avançado",
+        "detailedPosition": "PL, MO",
+        "height": 193,
+        "marketValue": "€25M",
+        "photoUrl": "/uploads/players/manchester-united/joshua-zirkzee.png"
+      },
+      {
+        "number": 12,
+        "name": "Karl Darlow",
+        "age": 36,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "height": 185,
+        "marketValue": "€930 mil",
+        "photoUrl": "/uploads/players/manchester-united/karl-darlow.png"
+      },
+      {
+        "number": 13,
+        "name": "Patrick Dorgu",
+        "age": 22,
+        "position": "Avançado",
+        "detailedPosition": "EE, ED, DE",
+        "height": 175,
+        "marketValue": "€46M",
+        "photoUrl": "/uploads/players/manchester-united/patrick-dorgu.png"
+      },
+      {
+        "number": 15,
+        "name": "Leny Yoro",
+        "age": 21,
+        "position": "Defesa",
+        "detailedPosition": "DC, DD",
+        "height": 190,
+        "marketValue": "€58M",
+        "photoUrl": "/uploads/players/manchester-united/leny-yoro.png"
+      },
+      {
+        "number": 16,
+        "name": "Amad Diallo",
+        "age": 24,
+        "position": "Avançado",
+        "detailedPosition": "ED",
+        "height": 173,
+        "marketValue": "€52M",
+        "photoUrl": "/uploads/players/manchester-united/amad-diallo.png"
+      },
+      {
+        "number": 17,
+        "name": "Andrey Santos",
+        "age": 22,
+        "position": "Médio",
+        "detailedPosition": "MD, MC",
+        "height": 176,
+        "marketValue": "€54M",
+        "photoUrl": "/uploads/players/manchester-united/andrey-santos.png"
+      },
+      {
+        "number": 18,
+        "name": "Youri Tielemans",
+        "age": 29,
+        "position": "Médio",
+        "detailedPosition": "MD, MO, MC",
+        "height": 176,
+        "marketValue": "€48M",
+        "photoUrl": "/uploads/players/manchester-united/youri-tielemans.png"
+      },
+      {
+        "number": 19,
+        "name": "Bryan Mbeumo",
+        "age": 27,
+        "position": "Avançado",
+        "detailedPosition": "PL, ED, MO, EE",
+        "height": 171,
+        "marketValue": "€73M",
+        "photoUrl": "/uploads/players/manchester-united/bryan-mbeumo.png"
+      },
+      {
+        "number": 20,
+        "name": "Carlos Baleba",
+        "age": 22,
+        "position": "Médio",
+        "detailedPosition": "MD, MC",
+        "height": 179,
+        "marketValue": "€68M",
+        "photoUrl": "/uploads/players/manchester-united/carlos-baleba.png"
+      },
+      {
+        "number": 22,
+        "name": "Tom Heaton",
+        "age": 40,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "height": 188,
+        "marketValue": "€600 mil",
+        "photoUrl": "/uploads/players/manchester-united/tom-heaton.png"
+      },
+      {
+        "number": 23,
+        "name": "Luke Shaw",
+        "age": 31,
+        "position": "Defesa",
+        "detailedPosition": "DE, DC",
+        "height": 185,
+        "marketValue": "€5,5M",
+        "photoUrl": "/uploads/players/manchester-united/luke-shaw.png"
+      },
+      {
+        "number": 25,
+        "name": "Manuel Ugarte",
+        "age": 25,
+        "position": "Médio",
+        "detailedPosition": "MD, MC",
+        "height": 177,
+        "marketValue": "€25M",
+        "photoUrl": "/uploads/players/manchester-united/manuel-ugarte.png"
+      },
+      {
+        "number": 26,
+        "name": "Ayden Heaven",
+        "age": 20,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "height": 189,
+        "marketValue": "€41M",
+        "photoUrl": "/uploads/players/manchester-united/ayden-heaven.png"
+      },
+      {
+        "number": 30,
+        "name": "Benjamin Šeško",
+        "age": 23,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "height": 194,
+        "marketValue": "€73M",
+        "photoUrl": "/uploads/players/manchester-united/benjamin-sesko.png"
+      },
+      {
+        "number": 31,
+        "name": "Shea Lacey",
+        "age": 19,
+        "position": "Avançado",
+        "detailedPosition": "ED, MO",
+        "height": 167,
+        "marketValue": "€21M",
+        "photoUrl": "/uploads/players/manchester-united/shea-lacey.png"
+      },
+      {
+        "number": 37,
+        "name": "Kobbie Mainoo",
+        "age": 21,
+        "position": "Médio",
+        "detailedPosition": "MD",
+        "height": 175,
+        "marketValue": "€92M",
+        "photoUrl": "/uploads/players/manchester-united/kobbie-mainoo.png"
+      },
+      {
+        "number": 38,
+        "name": "Jack Fletcher",
+        "age": 19,
+        "position": "Médio",
+        "detailedPosition": "MO, MD, MC, PL",
+        "height": 180,
+        "marketValue": "€1,8M",
+        "photoUrl": "/uploads/players/manchester-united/jack-fletcher.png"
+      },
+      {
+        "number": 39,
+        "name": "Tyler Fletcher",
+        "age": 19,
+        "position": "Médio",
+        "detailedPosition": "MD, MC",
+        "height": 183,
+        "marketValue": "€2,1M",
+        "photoUrl": ""
+      },
+      {
+        "number": 41,
+        "name": "Harry Amass",
+        "age": 19,
+        "position": "Defesa",
+        "detailedPosition": "DE, ME, AE",
+        "height": 181,
+        "marketValue": "€6,5M",
+        "photoUrl": ""
+      },
+      {
+        "number": 45,
+        "name": "Dermot Mee",
+        "age": 24,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "height": 183,
+        "marketValue": "€740 mil",
+        "photoUrl": ""
+      }
+    ]
+  },
+  "TOT": {
+    "name": "Tottenham",
+    "coach": {
+      "name": "Roberto De Zerbi",
+      "age": 47,
+      "height": 175,
+      "marketValue": "",
+      "photoUrl": ""
+    },
+    "players": [
+      {
+        "number": 3,
+        "name": "Andrew Robertson",
+        "age": 32,
+        "position": "Defesa",
+        "detailedPosition": "DE, AE, ME",
+        "height": 178,
+        "marketValue": "€7M",
+        "photoUrl": ""
+      },
+      {
+        "number": 4,
+        "name": "Tosin Adarabioyo",
+        "age": 29,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "height": 196,
+        "marketValue": "€16M",
+        "photoUrl": ""
+      },
+      {
+        "number": 5,
+        "name": "Marcos Senesi",
+        "age": 29,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "height": 185,
+        "marketValue": "€23M",
+        "photoUrl": ""
+      },
+      {
+        "number": 6,
+        "name": "Jan Paul van Hecke",
+        "age": 26,
+        "position": "Defesa",
+        "detailedPosition": "DC",
+        "height": 189,
+        "marketValue": "€37M",
+        "photoUrl": ""
+      },
+      {
+        "number": 7,
+        "name": "Xavi Simons",
+        "age": 23,
+        "position": "Médio",
+        "detailedPosition": "MO, EE, ED",
+        "height": 168,
+        "marketValue": "€53M",
+        "photoUrl": ""
+      },
+      {
+        "number": 8,
+        "name": "Conor Gallagher",
+        "age": 26,
+        "position": "Médio",
+        "detailedPosition": "MO, MC, MD",
+        "height": 182,
+        "marketValue": "€39M",
+        "photoUrl": ""
+      },
+      {
+        "number": 10,
+        "name": "James Maddison",
+        "age": 30,
+        "position": "Médio",
+        "detailedPosition": "MO",
+        "height": 179,
+        "marketValue": "€14M",
+        "photoUrl": ""
+      },
+      {
+        "number": 11,
+        "name": "Mathys Tel",
+        "age": 21,
+        "position": "Avançado",
+        "detailedPosition": "EE, PL, ME",
+        "height": 183,
+        "marketValue": "€28M",
+        "photoUrl": ""
+      },
+      {
+        "number": 13,
+        "name": "Destiny Udogie",
+        "age": 24,
+        "position": "Defesa",
+        "detailedPosition": "DE",
+        "height": 186,
+        "marketValue": "€29M",
+        "photoUrl": ""
+      },
+      {
+        "number": 14,
+        "name": "Archie Gray",
+        "age": 20,
+        "position": "Defesa",
+        "detailedPosition": "DD, MD, MC, AD",
+        "height": 183,
+        "marketValue": "€51M",
+        "photoUrl": ""
+      },
+      {
+        "number": 15,
+        "name": "Lucas Bergvall",
+        "age": 20,
+        "position": "Médio",
+        "detailedPosition": "MC, MD, MO",
+        "height": 186,
+        "marketValue": "€56M",
+        "photoUrl": ""
+      },
+      {
+        "number": 16,
+        "name": "Sandro Tonali",
+        "age": 26,
+        "position": "Médio",
+        "detailedPosition": "MD, MC",
+        "height": 181,
+        "marketValue": "€110M",
+        "photoUrl": ""
+      },
+      {
+        "number": 17,
+        "name": "Sávio",
+        "age": 22,
+        "position": "Avançado",
+        "detailedPosition": "ED, EE",
+        "height": 176,
+        "marketValue": "€68M",
+        "photoUrl": ""
+      },
+      {
+        "number": 18,
+        "name": "Mateus Fernandes",
+        "age": 22,
+        "position": "Médio",
+        "detailedPosition": "MC, MD, MO",
+        "height": 178,
+        "marketValue": "€73M",
+        "photoUrl": ""
+      },
+      {
+        "number": 19,
+        "name": "Dominic Solanke",
+        "age": 29,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "height": 187,
+        "marketValue": "€26M",
+        "photoUrl": ""
+      },
+      {
+        "number": 20,
+        "name": "Mohammed Kudus",
+        "age": 26,
+        "position": "Avançado",
+        "detailedPosition": "ED",
+        "height": 177,
+        "marketValue": "€49M",
+        "photoUrl": ""
+      },
+      {
+        "number": 21,
+        "name": "Dejan Kulusevski",
+        "age": 26,
+        "position": "Avançado",
+        "detailedPosition": "PL",
+        "height": 186,
+        "marketValue": "€16M",
+        "photoUrl": ""
+      },
+      {
+        "number": 22,
+        "name": "Omar Marmoush",
+        "age": 27,
+        "position": "Avançado",
+        "detailedPosition": "PL, EE, MO",
+        "height": 177,
+        "marketValue": "€59M",
+        "photoUrl": ""
+      },
+      {
+        "number": 23,
+        "name": "Pedro Porro",
+        "age": 27,
+        "position": "Defesa",
+        "detailedPosition": "DD, MDir, ED",
+        "height": 176,
+        "marketValue": "€49M",
+        "photoUrl": ""
+      },
+      {
+        "number": 27,
+        "name": "Mykhaylo Mudryk",
+        "age": 25,
+        "position": "Avançado",
+        "detailedPosition": "EE",
+        "height": 175,
+        "marketValue": "€19M",
+        "photoUrl": ""
+      },
+      {
+        "number": 28,
+        "name": "Wilson Odobert",
+        "age": 22,
+        "position": "Avançado",
+        "detailedPosition": "ED, EE, MO",
+        "height": 182,
+        "marketValue": "€23M",
+        "photoUrl": ""
+      },
+      {
+        "number": 30,
+        "name": "Rodrigo Bentancur",
+        "age": 29,
+        "position": "Médio",
+        "detailedPosition": "MD, MC, MO",
+        "height": 187,
+        "marketValue": "€17M",
+        "photoUrl": ""
+      },
+      {
+        "number": 31,
+        "name": "Antonín Kinský",
+        "age": 23,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "height": 190,
+        "marketValue": "€23M",
+        "photoUrl": ""
+      },
+      {
+        "number": 33,
+        "name": "Ben Davies",
+        "age": 33,
+        "position": "Defesa",
+        "detailedPosition": "DC, DE",
+        "height": 182,
+        "marketValue": "€1,9M",
+        "photoUrl": ""
+      },
+      {
+        "number": 37,
+        "name": "Micky van de Ven",
+        "age": 25,
+        "position": "Defesa",
+        "detailedPosition": "DC, DE",
+        "height": 193,
+        "marketValue": "€60M",
+        "photoUrl": ""
+      },
+      {
+        "number": 39,
+        "name": "Martin Dúbravka",
+        "age": 37,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "height": 190,
+        "marketValue": "€820 mil",
+        "photoUrl": ""
+      },
+      {
+        "number": 40,
+        "name": "Brandon Austin",
+        "age": 27,
+        "position": "Guarda-Redes",
+        "detailedPosition": "GR",
+        "height": 188,
+        "marketValue": "€680 mil",
+        "photoUrl": ""
+      },
+      {
+        "number": 68,
+        "name": "Lucá Williams-Barnett",
+        "age": 18,
+        "position": "Médio",
+        "detailedPosition": "MO, EE",
+        "height": 179,
+        "marketValue": "€9,9M",
+        "photoUrl": ""
+      }
+    ]
+  }
+}

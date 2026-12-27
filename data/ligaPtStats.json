@@ -1,0 +1,327 @@
+{
+  "description": "Estatisticas da Liga Portugal",
+  "matches": [
+    {
+      "home": "FCP",
+      "away": "SCP",
+      "stats": {
+        "shots": {
+          "home": 12,
+          "away": 7
+        },
+        "shotsOnTarget": {
+          "home": 7,
+          "away": 3
+        },
+        "possession": {
+          "home": 33,
+          "away": 67
+        },
+        "passes": {
+          "home": 226,
+          "away": 595
+        },
+        "passAccuracy": {
+          "home": 75,
+          "away": 87
+        },
+        "fouls": {
+          "home": 16,
+          "away": 12
+        },
+        "yellowCards": {
+          "home": 2,
+          "away": 1
+        },
+        "redCards": {
+          "home": 0,
+          "away": 0
+        },
+        "offsides": {
+          "home": 5,
+          "away": 0
+        },
+        "corners": {
+          "home": 2,
+          "away": 4
+        }
+      }
+    },
+    {
+      "home": "FCP",
+      "away": "SLB",
+      "stats": {
+        "shots": {
+          "home": 16,
+          "away": 11
+        },
+        "shotsOnTarget": {
+          "home": 7,
+          "away": 3
+        },
+        "possession": {
+          "home": 42,
+          "away": 58
+        },
+        "passes": {
+          "home": 354,
+          "away": 358
+        },
+        "passAccuracy": {
+          "home": 90,
+          "away": 83
+        },
+        "fouls": {
+          "home": 17,
+          "away": 12
+        },
+        "yellowCards": {
+          "home": 3,
+          "away": 4
+        },
+        "redCards": {
+          "home": 0,
+          "away": 1
+        },
+        "offsides": {
+          "home": 2,
+          "away": 0
+        },
+        "corners": {
+          "home": 3,
+          "away": 3
+        }
+      }
+    },
+    {
+      "home": "STA",
+      "away": "FCP",
+      "stats": {
+        "shots": {
+          "home": 12,
+          "away": 11
+        },
+        "shotsOnTarget": {
+          "home": 3,
+          "away": 4
+        },
+        "possession": {
+          "home": 42,
+          "away": 58
+        },
+        "passes": {
+          "home": 286,
+          "away": 383
+        },
+        "passAccuracy": {
+          "home": 80,
+          "away": 82
+        },
+        "fouls": {
+          "home": 15,
+          "away": 17
+        },
+        "yellowCards": {
+          "home": 4,
+          "away": 3
+        },
+        "redCards": {
+          "home": 0,
+          "away": 0
+        },
+        "offsides": {
+          "home": 0,
+          "away": 5
+        },
+        "corners": {
+          "home": 5,
+          "away": 12
+        }
+      }
+    },
+    {
+      "home": "STA",
+      "away": "SLB",
+      "stats": {
+        "shots": {
+          "home": 10,
+          "away": 14
+        },
+        "shotsOnTarget": {
+          "home": 5,
+          "away": 4
+        },
+        "possession": {
+          "home": 38,
+          "away": 62
+        },
+        "passes": {
+          "home": 297,
+          "away": 455
+        },
+        "passAccuracy": {
+          "home": 75,
+          "away": 84
+        },
+        "fouls": {
+          "home": 17,
+          "away": 12
+        },
+        "yellowCards": {
+          "home": 4,
+          "away": 5
+        },
+        "redCards": {
+          "home": 1,
+          "away": 1
+        },
+        "offsides": {
+          "home": 0,
+          "away": 3
+        },
+        "corners": {
+          "home": 2,
+          "away": 3
+        }
+      }
+    },
+    {
+      "home": "SLB",
+      "away": "SCB",
+      "stats": {
+        "shots": {
+          "home": 20,
+          "away": 9
+        },
+        "shotsOnTarget": {
+          "home": 10,
+          "away": 5
+        },
+        "possession": {
+          "home": 60,
+          "away": 40
+        },
+        "passes": {
+          "home": 513,
+          "away": 279
+        },
+        "passAccuracy": {
+          "home": 85,
+          "away": 75
+        },
+        "fouls": {
+          "home": 11,
+          "away": 13
+        },
+        "yellowCards": {
+          "home": 2,
+          "away": 4
+        },
+        "redCards": {
+          "home": 0,
+          "away": 0
+        },
+        "offsides": {
+          "home": 1,
+          "away": 0
+        },
+        "corners": {
+          "home": 8,
+          "away": 4
+        }
+      }
+    },
+    {
+      "home": "SCB",
+      "away": "SCP",
+      "stats": {
+        "shots": {
+          "home": 12,
+          "away": 10
+        },
+        "shotsOnTarget": {
+          "home": 4,
+          "away": 3
+        },
+        "possession": {
+          "home": 51,
+          "away": 49
+        },
+        "passes": {
+          "home": 408,
+          "away": 452
+        },
+        "passAccuracy": {
+          "home": 87,
+          "away": 88
+        },
+        "fouls": {
+          "home": 11,
+          "away": 10
+        },
+        "yellowCards": {
+          "home": 1,
+          "away": 1
+        },
+        "redCards": {
+          "home": 0,
+          "away": 0
+        },
+        "offsides": {
+          "home": 0,
+          "away": 2
+        },
+        "corners": {
+          "home": 5,
+          "away": 2
+        }
+      }
+    },
+    {
+      "home": "STA",
+      "away": "SCB",
+      "stats": {
+        "shots": {
+          "home": 9,
+          "away": 7
+        },
+        "shotsOnTarget": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 47,
+          "away": 53
+        },
+        "passes": {
+          "home": 415,
+          "away": 422
+        },
+        "passAccuracy": {
+          "home": 75,
+          "away": 86
+        },
+        "fouls": {
+          "home": 13,
+          "away": 13
+        },
+        "yellowCards": {
+          "home": 4,
+          "away": 3
+        },
+        "redCards": {
+          "home": 0,
+          "away": 0
+        },
+        "offsides": {
+          "home": 2,
+          "away": 2
+        },
+        "corners": {
+          "home": 5,
+          "away": 5
+        }
+      }
+    }
+  ]
+}

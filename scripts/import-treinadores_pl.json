@@ -1,0 +1,62 @@
+{
+  "ARS": {
+    "name": "Arsenal",
+    "coach": {
+      "name": "Mikel Arteta",
+      "age": 44,
+      "height": 175,
+      "marketValue": "",
+      "photoUrl": "/uploads/coaches/arsenal/mikel-arteta.png"
+    }
+  },
+  "CHE": {
+    "name": "Chelsea",
+    "coach": {
+      "name": "Xabi Alonso",
+      "age": 45,
+      "height": 183,
+      "marketValue": "",
+      "photoUrl": "/uploads/coaches/chelsea/xabi-alonso.png"
+    }
+  },
+  "LIV": {
+    "name": "Liverpool",
+    "coach": {
+      "name": "Andoni Iraola",
+      "age": 44,
+      "height": 182,
+      "marketValue": "",
+      "photoUrl": "/uploads/coaches/liverpool/andoni-iraola.png"
+    }
+  },
+  "MCI": {
+    "name": "Manchester City",
+    "coach": {
+      "name": "Enzo Maresca",
+      "age": 46,
+      "height": 177,
+      "marketValue": "",
+      "photoUrl": "/uploads/coaches/manchester-city/enzo-maresca.png"
+    }
+  },
+  "MUN": {
+    "name": "Manchester United",
+    "coach": {
+      "name": "Mauricio Pochettino",
+      "age": 54,
+      "height": 182,
+      "marketValue": "",
+      "photoUrl": "/uploads/coaches/manchester-united/mauricio-pochettino.png"
+    }
+  },
+  "TOT": {
+    "name": "Tottenham",
+    "coach": {
+      "name": "Roberto De Zerbi",
+      "age": 47,
+      "height": 175,
+      "marketValue": "",
+      "photoUrl": "/uploads/coaches/tottenham/roberto-de-zerbi.png"
+    }
+  }
+}

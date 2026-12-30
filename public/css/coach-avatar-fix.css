@@ -1,9 +1,0 @@
-/* =========================================================
-   Minuto 90+3 — Enquadramento dos Avatares de Treinador
-   (Só aplicado quando o ícone é substituído pela foto grande)
-   ========================================================= */
-
-img[data-m90-coach-fixed="1"] {
-  object-fit: cover !important;
-  object-position: 50% 18% !important;
-}

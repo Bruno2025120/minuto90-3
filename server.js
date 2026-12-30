@@ -32,6 +32,23 @@ app.use(express.urlencoded({ extended: true }));
 app.use(loggerMiddleware);
 
 // Servir frontend estático a partir da pasta public/
+
+app.get('/api/health', async (req, res) => {
+  let dbOk = false;
+  try {
+    if (mongoose.connection.readyState === 1 && mongoose.connection.db) {
+      await mongoose.connection.db.admin().ping();
+      dbOk = true;
+    }
+  } catch (_) {}
+  res.status(dbOk ? 200 : 503).json({
+    status: dbOk ? 'ok' : 'degraded',
+    db: dbOk ? 'connected' : 'disconnected',
+    uptimeSec: Math.round(process.uptime()),
+    timestamp: new Date().toISOString(),
+  });
+});
+
 app.use(express.static(path.join(__dirname, 'public')));
 
 // Rotas da API REST

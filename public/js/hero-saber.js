@@ -1,3 +1,25 @@
+
+let __m90Hc = { ts: 0, p: '206, 210, 218', m: '238, 236, 230', c: '255, 255, 255' };
+function __m90HexTrip(hex, fb) {
+  const m = String(hex || '').trim().match(/^#?([0-9a-f]{3}|[0-9a-f]{6})$/i);
+  if (!m) return fb;
+  const h = m[1].length === 3 ? m[1].split('').map((x) => x + x).join('') : m[1];
+  const n = parseInt(h, 16);
+  return ((n >> 16) & 255) + ', ' + ((n >> 8) & 255) + ', ' + (n & 255);
+}
+function __m90HeroPalette() {
+  const now = performance.now();
+  if (now - __m90Hc.ts < 150) return __m90Hc;
+  if (document.body && document.body.classList.contains('club-theme-active')) {
+    const cs = getComputedStyle(document.documentElement);
+    const prim = cs.getPropertyValue('--club-cursor').trim() || cs.getPropertyValue('--club-primary').trim();
+    const acc = cs.getPropertyValue('--club-accent').trim() || cs.getPropertyValue('--club-bolt').trim() || '#ffffff';
+    __m90Hc = { ts: now, p: __m90HexTrip(prim, '206, 210, 218'), m: __m90HexTrip(acc, '238, 236, 230'), c: '255, 255, 255' };
+  } else {
+    __m90Hc = { ts: now, p: '206, 210, 218', m: '238, 236, 230', c: '255, 255, 255' };
+  }
+  return __m90Hc;
+}
 ﻿/* =========================================================
    Minuto 90+3 — Borda Soft Saber Wave (1 feixe suave)
    - Sem jitter, sem faíscas agressivas, brilho confortável
@@ -127,9 +149,9 @@
         ctx.beginPath();
         ctx.moveTo(pts[i0].x, pts[i0].y);
         for (let i = i0 + 1; i <= i1; i++) ctx.lineTo(pts[i].x, pts[i].y);
-        ctx.strokeStyle = `rgba(255, 23, 55, ${alpha * 0.26})`;
+        ctx.strokeStyle = `rgba(${__m90HeroPalette().p}, ${alpha * 0.28})`;
         ctx.lineWidth = 4 + alpha * 4.5;
-        ctx.shadowColor = 'rgba(255, 23, 55, 0.7)';
+        ctx.shadowColor = `rgba(${__m90HeroPalette().p}, 0.72)`;
         ctx.shadowBlur = 16;
         ctx.stroke();
 
@@ -137,9 +159,9 @@
         ctx.beginPath();
         ctx.moveTo(pts[i0].x, pts[i0].y);
         for (let i = i0 + 1; i <= i1; i++) ctx.lineTo(pts[i].x, pts[i].y);
-        ctx.strokeStyle = `rgba(255, 58, 88, ${alpha * 0.58})`;
+        ctx.strokeStyle = `rgba(${__m90HeroPalette().m}, ${alpha * 0.62})`;
         ctx.lineWidth = 1.4 + alpha * 1.4;
-        ctx.shadowColor = 'rgba(255, 45, 78, 0.65)';
+        ctx.shadowColor = `rgba(${__m90HeroPalette().m}, 0.68)`;
         ctx.shadowBlur = 8;
         ctx.stroke();
 
@@ -147,7 +169,7 @@
         ctx.beginPath();
         ctx.moveTo(pts[i0].x, pts[i0].y);
         for (let i = i0 + 1; i <= i1; i++) ctx.lineTo(pts[i].x, pts[i].y);
-        ctx.strokeStyle = `rgba(255, 205, 215, ${alpha * 0.72})`;
+        ctx.strokeStyle = `rgba(${__m90HeroPalette().c}, ${alpha * 0.78})`;
         ctx.lineWidth = 0.6 + alpha * 0.65;
         ctx.shadowBlur = 3;
         ctx.stroke();

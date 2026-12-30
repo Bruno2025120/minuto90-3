@@ -10,7 +10,7 @@
 
   let fxEnabled = localStorage.getItem(STORAGE_KEY) !== '0' && !prefersReduced;
 
-  function hexToRgb(hex, fallback = { r: 255, g: 23, b: 55 }) {
+  function hexToRgb(hex, fallback = { r: 222, g: 226, b: 234 }) {
     if (!hex || typeof hex !== 'string') return fallback;
     let c = hex.trim().replace('#', '');
     if (c.length === 3) c = c.split('').map((ch) => ch + ch).join('');
@@ -37,24 +37,24 @@
   }
 
   const DEFAULT_PALETTE = {
-    cursorHex: '#ff1737',
-    boltHex: '#ff1737',
-    boltGlowHex: '#ff4764',
+    cursorHex: '#ebe9e4',
+    boltHex: '#d5d9e2',
+    boltGlowHex: '#ffffff',
   };
 
   let palette = buildPalette(DEFAULT_PALETTE);
 
   function buildPalette({ cursorHex, boltHex, boltGlowHex }) {
-    const cursorRgb = hexToRgb(cursorHex, { r: 255, g: 23, b: 55 });
-    const boltRgb = hexToRgb(boltHex, { r: 255, g: 23, b: 55 });
+    const cursorRgb = hexToRgb(cursorHex, { r: 222, g: 226, b: 234 });
+    const boltRgb = hexToRgb(boltHex, { r: 213, g: 217, b: 226 });
     const boltGlowRgb = hexToRgb(boltGlowHex || boltHex, boltRgb);
     return {
-      cursorHex: cursorHex || '#ff1737',
+      cursorHex: cursorHex || '#ebe9e4',
       cursorRgb,
       cursorHotRgb: mixWhite(cursorRgb, 0.72),
-      boltHex: boltHex || '#ff1737',
+      boltHex: boltHex || '#d5d9e2',
       boltRgb,
-      boltGlowHex: boltGlowHex || boltHex || '#ff4764',
+      boltGlowHex: boltGlowHex || boltHex || '#ffffff',
       boltGlowRgb,
       boltCoreRgb: mixWhite(boltRgb, 0.82),
     };

@@ -25,7 +25,48 @@
     'liverpool':          { primary: '#c8102e', cursor: '#ff1e42', secondary: '#00b2a9', bolt: '#00e0d4', accent: '#f6eb61', onPrimary: '#ffffff' },
     'chelsea':            { primary: '#034694', cursor: '#1b72ff', secondary: '#ffffff', bolt: '#ffffff', accent: '#dba111', onPrimary: '#ffffff' },
     'tottenham hotspur':  { primary: '#3b82f6', cursor: '#f8fafc', secondary: '#1e40af', bolt: '#3b82f6', accent: '#93c5fd', onPrimary: '#ffffff' },
-    'manchester united':  { primary: '#da291c', cursor: '#ff2e1f', secondary: '#fbe122', bolt: '#fbe122', accent: '#f59e0b', onPrimary: '#ffffff' }
+    'manchester united':  { primary: '#da291c', cursor: '#ff2e1f', secondary: '#fbe122', bolt: '#fbe122', accent: '#f59e0b', onPrimary: '#ffffff' },
+  'rio ave': { primary: '#008c45', cursor: '#18b964', secondary: '#ffffff', bolt: '#38d383', accent: '#f0eee9', onPrimary: '#ffffff' },
+  'alverca': { primary: '#1e5aa8', cursor: '#3b82f6', secondary: '#e30613', bolt: '#ef4444', accent: '#93c5fd', onPrimary: '#ffffff' },
+  'estrela': { primary: '#16a34a', cursor: '#22c55e', secondary: '#dc2626', bolt: '#ef4444', accent: '#f0eee9', onPrimary: '#0b0b0e' },
+  'nacional': { primary: '#e5e7eb', cursor: '#f8fafc', secondary: '#18181b', bolt: '#d4d4d8', accent: '#9ca3af', onPrimary: '#0f172a' },
+  'estoril': { primary: '#f5c518', cursor: '#ffd43b', secondary: '#1d4ed8', bolt: '#3b82f6', accent: '#fde047', onPrimary: '#0f172a' },
+  'vitoria guimaraes': { primary: '#e5e7eb', cursor: '#f8fafc', secondary: '#18181b', bolt: '#d4af37', accent: '#d4af37', onPrimary: '#0f172a' },
+  'famalicao': { primary: '#1d4ed8', cursor: '#3b82f6', secondary: '#f8fafc', bolt: '#93c5fd', accent: '#e5e7eb', onPrimary: '#ffffff' },
+  'casa pia': { primary: '#e5e7eb', cursor: '#f8fafc', secondary: '#1f2937', bolt: '#a1a1aa', accent: '#d4d4d8', onPrimary: '#0f172a' },
+  'moreirense': { primary: '#15803d', cursor: '#22c55e', secondary: '#f8fafc', bolt: '#86efac', accent: '#e5e7eb', onPrimary: '#ffffff' },
+  'arouca': { primary: '#eab308', cursor: '#facc15', secondary: '#1d4ed8', bolt: '#3b82f6', accent: '#fde047', onPrimary: '#0f172a' },
+  'academico viseu': { primary: '#d4af37', cursor: '#f5d061', secondary: '#18181b', bolt: '#f5d061', accent: '#f3f4f6', onPrimary: '#0f172a' },
+  'maritimo': { primary: '#0f8a4b', cursor: '#16a34a', secondary: '#c8102e', bolt: '#ef4444', accent: '#f0eee9', onPrimary: '#ffffff' },
+  'alaves': { primary: '#0056a3', cursor: '#2563eb', secondary: '#f8fafc', bolt: '#93c5fd', accent: '#e5e7eb', onPrimary: '#ffffff' },
+  'levante': { primary: '#a50044', cursor: '#e11d48', secondary: '#1d4ed8', bolt: '#3b82f6', accent: '#f5c518', onPrimary: '#ffffff' },
+  'rayo vallecano': { primary: '#dc2626', cursor: '#f87171', secondary: '#f8fafc', bolt: '#f8fafc', accent: '#fca5a5', onPrimary: '#ffffff' },
+  'espanyol': { primary: '#007fc8', cursor: '#38bdf8', secondary: '#f8fafc', bolt: '#bae6fd', accent: '#e5e7eb', onPrimary: '#ffffff' },
+  'osasuna': { primary: '#b91c1c', cursor: '#ef4444', secondary: '#1e3a8a', bolt: '#3b82f6', accent: '#d4af37', onPrimary: '#ffffff' },
+  'getafe': { primary: '#005999', cursor: '#2563eb', secondary: '#f8fafc', bolt: '#60a5fa', accent: '#f0eee9', onPrimary: '#ffffff' },
+  'valencia': { primary: '#f97316', cursor: '#fb923c', secondary: '#f8fafc', bolt: '#fdba74', accent: '#e5e7eb', onPrimary: '#0f172a' },
+  'celta de vigo': { primary: '#7dd3fc', cursor: '#38bdf8', secondary: '#c8102e', bolt: '#bae6fd', accent: '#f0eee9', onPrimary: '#0f172a' },
+  'elche': { primary: '#15803d', cursor: '#22c55e', secondary: '#f8fafc', bolt: '#86efac', accent: '#e5e7eb', onPrimary: '#ffffff' },
+  'real sociedad': { primary: '#0067b1', cursor: '#0ea5e9', secondary: '#f8fafc', bolt: '#7dd3fc', accent: '#e5e7eb', onPrimary: '#ffffff' },
+  'villarreal': { primary: '#facc15', cursor: '#fde047', secondary: '#1e3a8a', bolt: '#fde047', accent: '#fef08a', onPrimary: '#0f172a' },
+  'deportivo de la coruna': { primary: '#0054a6', cursor: '#3b82f6', secondary: '#f8fafc', bolt: '#93c5fd', accent: '#e5e7eb', onPrimary: '#ffffff' },
+  'racing de santander': { primary: '#008c45', cursor: '#22c55e', secondary: '#f8fafc', bolt: '#86efac', accent: '#e5e7eb', onPrimary: '#ffffff' },
+  'malaga': { primary: '#0ea5e9', cursor: '#38bdf8', secondary: '#f8fafc', bolt: '#bae6fd', accent: '#e5e7eb', onPrimary: '#0f172a' },
+  'fulham': { primary: '#f8fafc', cursor: '#ffffff', secondary: '#dc2626', bolt: '#ef4444', accent: '#d4d4d8', onPrimary: '#0f172a' },
+  'newcastle united': { primary: '#f8fafc', cursor: '#ffffff', secondary: '#3f3f46', bolt: '#e5e7eb', accent: '#38bdf8', onPrimary: '#0f172a' },
+  'leeds united': { primary: '#f8fafc', cursor: '#ffffff', secondary: '#facc15', bolt: '#3b82f6', accent: '#facc15', onPrimary: '#0f172a' },
+  'sunderland': { primary: '#dc2626', cursor: '#ef4444', secondary: '#f8fafc', bolt: '#f8fafc', accent: '#fca5a5', onPrimary: '#ffffff' },
+  'aston villa': { primary: '#7a0f32', cursor: '#a81e4b', secondary: '#67b7e1', bolt: '#7dd3fc', accent: '#67b7e1', onPrimary: '#ffffff' },
+  'brentford': { primary: '#d20000', cursor: '#ef4444', secondary: '#f8fafc', bolt: '#facc15', accent: '#f0eee9', onPrimary: '#ffffff' },
+  'nottingham forest': { primary: '#dd0000', cursor: '#ef4444', secondary: '#f8fafc', bolt: '#f8fafc', accent: '#e5e7eb', onPrimary: '#ffffff' },
+  'afc bournemouth': { primary: '#b50e12', cursor: '#e11d48', secondary: '#18181b', bolt: '#d4af37', accent: '#d4af37', onPrimary: '#ffffff' },
+  'everton': { primary: '#003399', cursor: '#2563eb', secondary: '#f8fafc', bolt: '#93c5fd', accent: '#e5e7eb', onPrimary: '#ffffff' },
+  'brighton & hove albion': { primary: '#0057b8', cursor: '#3b82f6', secondary: '#f8fafc', bolt: '#7dd3fc', accent: '#facc15', onPrimary: '#ffffff' },
+  'brighton hove albion': { primary: '#0057b8', cursor: '#3b82f6', secondary: '#f8fafc', bolt: '#7dd3fc', accent: '#facc15', onPrimary: '#ffffff' },
+  'crystal palace': { primary: '#1b458f', cursor: '#3b82f6', secondary: '#c4122e', bolt: '#ef4444', accent: '#60a5fa', onPrimary: '#ffffff' },
+  'coventry city': { primary: '#56b4e9', cursor: '#38bdf8', secondary: '#f8fafc', bolt: '#bae6fd', accent: '#e5e7eb', onPrimary: '#0f172a' },
+  'hull city': { primary: '#f59e0b', cursor: '#fbbf24', secondary: '#18181b', bolt: '#fbbf24', accent: '#fde68a', onPrimary: '#0f172a' },
+  'ipswich town': { primary: '#0054a6', cursor: '#2563eb', secondary: '#f8fafc', bolt: '#93c5fd', accent: '#ef4444', onPrimary: '#ffffff' }
   };
 
   function normalizeName(str) {
@@ -50,7 +91,7 @@
     const match = Object.keys(CLUB_THEMES).find((k) => key.includes(k) || k.includes(key));
     return match
       ? CLUB_THEMES[match]
-      : { primary: '#ff1737', cursor: '#ff1737', secondary: '#ffffff', bolt: '#ffffff', accent: '#ff6b80', onPrimary: '#ffffff' };
+      : { primary: '#d8dadf', cursor: '#eef0f4', secondary: '#8f95a0', bolt: '#e5e7eb', accent: '#f0eee9', onPrimary: '#0b0b0e' };
   }
 
   function applyColorTheme(theme) {

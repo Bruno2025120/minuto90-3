@@ -10,7 +10,7 @@
 
   let fxEnabled = localStorage.getItem(STORAGE_KEY) !== '0' && !prefersReduced;
 
-  function hexToRgb(hex, fallback = { r: 222, g: 226, b: 234 }) {
+  function hexToRgb(hex, fallback = { r: 255, g: 23, b: 55 }) {
     if (!hex || typeof hex !== 'string') return fallback;
     let c = hex.trim().replace('#', '');
     if (c.length === 3) c = c.split('').map((ch) => ch + ch).join('');
@@ -37,22 +37,22 @@
   }
 
   const DEFAULT_PALETTE = {
-    cursorHex: '#ebe9e4',
-    boltHex: '#d5d9e2',
+    cursorHex: '#ff1737',
+    boltHex: '#ff1737',
     boltGlowHex: '#ffffff',
   };
 
   let palette = buildPalette(DEFAULT_PALETTE);
 
   function buildPalette({ cursorHex, boltHex, boltGlowHex }) {
-    const cursorRgb = hexToRgb(cursorHex, { r: 222, g: 226, b: 234 });
-    const boltRgb = hexToRgb(boltHex, { r: 213, g: 217, b: 226 });
+    const cursorRgb = hexToRgb(cursorHex, { r: 255, g: 23, b: 55 });
+    const boltRgb = hexToRgb(boltHex, { r: 255, g: 23, b: 55 });
     const boltGlowRgb = hexToRgb(boltGlowHex || boltHex, boltRgb);
     return {
-      cursorHex: cursorHex || '#ebe9e4',
+      cursorHex: cursorHex || '#ff1737',
       cursorRgb,
       cursorHotRgb: mixWhite(cursorRgb, 0.72),
-      boltHex: boltHex || '#d5d9e2',
+      boltHex: boltHex || '#ff1737',
       boltRgb,
       boltGlowHex: boltGlowHex || boltHex || '#ffffff',
       boltGlowRgb,
@@ -310,9 +310,9 @@
       ctx.shadowBlur = glowBlur;
       ctx.stroke();
 
-      ctx.strokeStyle = rgbStr(colors.coreRgb, alpha * 0.96);
+      ctx.strokeStyle = (!document.body || !document.body.classList.contains('club-theme-active')) ? ('rgba(255,255,255,' + (alpha * 0.96) + ')') : rgbStr(colors.coreRgb, alpha * 0.96);
       ctx.lineWidth = b.lineWidth * 0.9;
-      ctx.shadowColor = colors.coreHex;
+      ctx.shadowColor = (!document.body || !document.body.classList.contains('club-theme-active')) ? '#ff2a48' : colors.coreHex;
       ctx.shadowBlur = glowBlur * 0.5;
       ctx.stroke();
 

@@ -1,5 +1,5 @@
 
-let __m90Hc = { ts: 0, p: '206, 210, 218', m: '238, 236, 230', c: '255, 255, 255' };
+let __m90Hc = { ts: 0, p: '255, 23, 55', m: '255, 58, 88', c: '255, 255, 255' };
 function __m90HexTrip(hex, fb) {
   const m = String(hex || '').trim().match(/^#?([0-9a-f]{3}|[0-9a-f]{6})$/i);
   if (!m) return fb;
@@ -14,9 +14,9 @@ function __m90HeroPalette() {
     const cs = getComputedStyle(document.documentElement);
     const prim = cs.getPropertyValue('--club-cursor').trim() || cs.getPropertyValue('--club-primary').trim();
     const acc = cs.getPropertyValue('--club-accent').trim() || cs.getPropertyValue('--club-bolt').trim() || '#ffffff';
-    __m90Hc = { ts: now, p: __m90HexTrip(prim, '206, 210, 218'), m: __m90HexTrip(acc, '238, 236, 230'), c: '255, 255, 255' };
+    __m90Hc = { ts: now, p: __m90HexTrip(prim, '255, 23, 55'), m: __m90HexTrip(acc, '255, 58, 88'), c: '255, 255, 255' };
   } else {
-    __m90Hc = { ts: now, p: '206, 210, 218', m: '238, 236, 230', c: '255, 255, 255' };
+    __m90Hc = { ts: now, p: '255, 23, 55', m: '255, 58, 88', c: '255, 255, 255' };
   }
   return __m90Hc;
 }
@@ -151,7 +151,7 @@ function __m90HeroPalette() {
         for (let i = i0 + 1; i <= i1; i++) ctx.lineTo(pts[i].x, pts[i].y);
         ctx.strokeStyle = `rgba(${__m90HeroPalette().p}, ${alpha * 0.28})`;
         ctx.lineWidth = 4 + alpha * 4.5;
-        ctx.shadowColor = `rgba(${__m90HeroPalette().p}, 0.72)`;
+        ctx.shadowColor = `rgba(${__m90HeroPalette().p}, 0.78)`;
         ctx.shadowBlur = 16;
         ctx.stroke();
 
@@ -159,9 +159,9 @@ function __m90HeroPalette() {
         ctx.beginPath();
         ctx.moveTo(pts[i0].x, pts[i0].y);
         for (let i = i0 + 1; i <= i1; i++) ctx.lineTo(pts[i].x, pts[i].y);
-        ctx.strokeStyle = `rgba(${__m90HeroPalette().m}, ${alpha * 0.62})`;
+        ctx.strokeStyle = `rgba(${__m90HeroPalette().m}, ${alpha * 0.64})`;
         ctx.lineWidth = 1.4 + alpha * 1.4;
-        ctx.shadowColor = `rgba(${__m90HeroPalette().m}, 0.68)`;
+        ctx.shadowColor = `rgba(${__m90HeroPalette().m}, 0.7)`;
         ctx.shadowBlur = 8;
         ctx.stroke();
 
@@ -169,7 +169,7 @@ function __m90HeroPalette() {
         ctx.beginPath();
         ctx.moveTo(pts[i0].x, pts[i0].y);
         for (let i = i0 + 1; i <= i1; i++) ctx.lineTo(pts[i].x, pts[i].y);
-        ctx.strokeStyle = `rgba(${__m90HeroPalette().c}, ${alpha * 0.78})`;
+        ctx.strokeStyle = `rgba(${__m90HeroPalette().c}, ${alpha * 0.88})`;
         ctx.lineWidth = 0.6 + alpha * 0.65;
         ctx.shadowBlur = 3;
         ctx.stroke();

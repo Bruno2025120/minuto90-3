@@ -26,9 +26,9 @@
     'chelsea':            { primary: '#034694', cursor: '#1b72ff', secondary: '#ffffff', bolt: '#ffffff', accent: '#dba111', onPrimary: '#ffffff' },
     'tottenham hotspur':  { primary: '#3b82f6', cursor: '#f8fafc', secondary: '#1e40af', bolt: '#3b82f6', accent: '#93c5fd', onPrimary: '#ffffff' },
     'manchester united':  { primary: '#da291c', cursor: '#ff2e1f', secondary: '#fbe122', bolt: '#fbe122', accent: '#f59e0b', onPrimary: '#ffffff' },
-  'rio ave': { primary: '#008c45', cursor: '#18b964', secondary: '#ffffff', bolt: '#38d383', accent: '#f0eee9', onPrimary: '#ffffff' },
+  'rio ave': { primary: '#008c45', cursor: '#18b964', secondary: '#ffffff', bolt: '#38d383', accent: '#f5f7fb', onPrimary: '#ffffff' },
   'alverca': { primary: '#1e5aa8', cursor: '#3b82f6', secondary: '#e30613', bolt: '#ef4444', accent: '#93c5fd', onPrimary: '#ffffff' },
-  'estrela': { primary: '#16a34a', cursor: '#22c55e', secondary: '#dc2626', bolt: '#ef4444', accent: '#f0eee9', onPrimary: '#0b0b0e' },
+  'estrela': { primary: '#16a34a', cursor: '#22c55e', secondary: '#dc2626', bolt: '#ef4444', accent: '#f5f7fb', onPrimary: '#0b0b0e' },
   'nacional': { primary: '#e5e7eb', cursor: '#f8fafc', secondary: '#18181b', bolt: '#d4d4d8', accent: '#9ca3af', onPrimary: '#0f172a' },
   'estoril': { primary: '#f5c518', cursor: '#ffd43b', secondary: '#1d4ed8', bolt: '#3b82f6', accent: '#fde047', onPrimary: '#0f172a' },
   'vitoria guimaraes': { primary: '#e5e7eb', cursor: '#f8fafc', secondary: '#18181b', bolt: '#d4af37', accent: '#d4af37', onPrimary: '#0f172a' },
@@ -37,15 +37,15 @@
   'moreirense': { primary: '#15803d', cursor: '#22c55e', secondary: '#f8fafc', bolt: '#86efac', accent: '#e5e7eb', onPrimary: '#ffffff' },
   'arouca': { primary: '#eab308', cursor: '#facc15', secondary: '#1d4ed8', bolt: '#3b82f6', accent: '#fde047', onPrimary: '#0f172a' },
   'academico viseu': { primary: '#d4af37', cursor: '#f5d061', secondary: '#18181b', bolt: '#f5d061', accent: '#f3f4f6', onPrimary: '#0f172a' },
-  'maritimo': { primary: '#0f8a4b', cursor: '#16a34a', secondary: '#c8102e', bolt: '#ef4444', accent: '#f0eee9', onPrimary: '#ffffff' },
+  'maritimo': { primary: '#0f8a4b', cursor: '#16a34a', secondary: '#c8102e', bolt: '#ef4444', accent: '#f5f7fb', onPrimary: '#ffffff' },
   'alaves': { primary: '#0056a3', cursor: '#2563eb', secondary: '#f8fafc', bolt: '#93c5fd', accent: '#e5e7eb', onPrimary: '#ffffff' },
   'levante': { primary: '#a50044', cursor: '#e11d48', secondary: '#1d4ed8', bolt: '#3b82f6', accent: '#f5c518', onPrimary: '#ffffff' },
   'rayo vallecano': { primary: '#dc2626', cursor: '#f87171', secondary: '#f8fafc', bolt: '#f8fafc', accent: '#fca5a5', onPrimary: '#ffffff' },
   'espanyol': { primary: '#007fc8', cursor: '#38bdf8', secondary: '#f8fafc', bolt: '#bae6fd', accent: '#e5e7eb', onPrimary: '#ffffff' },
   'osasuna': { primary: '#b91c1c', cursor: '#ef4444', secondary: '#1e3a8a', bolt: '#3b82f6', accent: '#d4af37', onPrimary: '#ffffff' },
-  'getafe': { primary: '#005999', cursor: '#2563eb', secondary: '#f8fafc', bolt: '#60a5fa', accent: '#f0eee9', onPrimary: '#ffffff' },
+  'getafe': { primary: '#005999', cursor: '#2563eb', secondary: '#f8fafc', bolt: '#60a5fa', accent: '#f5f7fb', onPrimary: '#ffffff' },
   'valencia': { primary: '#f97316', cursor: '#fb923c', secondary: '#f8fafc', bolt: '#fdba74', accent: '#e5e7eb', onPrimary: '#0f172a' },
-  'celta de vigo': { primary: '#7dd3fc', cursor: '#38bdf8', secondary: '#c8102e', bolt: '#bae6fd', accent: '#f0eee9', onPrimary: '#0f172a' },
+  'celta de vigo': { primary: '#7dd3fc', cursor: '#38bdf8', secondary: '#c8102e', bolt: '#bae6fd', accent: '#f5f7fb', onPrimary: '#0f172a' },
   'elche': { primary: '#15803d', cursor: '#22c55e', secondary: '#f8fafc', bolt: '#86efac', accent: '#e5e7eb', onPrimary: '#ffffff' },
   'real sociedad': { primary: '#0067b1', cursor: '#0ea5e9', secondary: '#f8fafc', bolt: '#7dd3fc', accent: '#e5e7eb', onPrimary: '#ffffff' },
   'villarreal': { primary: '#facc15', cursor: '#fde047', secondary: '#1e3a8a', bolt: '#fde047', accent: '#fef08a', onPrimary: '#0f172a' },
@@ -57,7 +57,7 @@
   'leeds united': { primary: '#f8fafc', cursor: '#ffffff', secondary: '#facc15', bolt: '#3b82f6', accent: '#facc15', onPrimary: '#0f172a' },
   'sunderland': { primary: '#dc2626', cursor: '#ef4444', secondary: '#f8fafc', bolt: '#f8fafc', accent: '#fca5a5', onPrimary: '#ffffff' },
   'aston villa': { primary: '#7a0f32', cursor: '#a81e4b', secondary: '#67b7e1', bolt: '#7dd3fc', accent: '#67b7e1', onPrimary: '#ffffff' },
-  'brentford': { primary: '#d20000', cursor: '#ef4444', secondary: '#f8fafc', bolt: '#facc15', accent: '#f0eee9', onPrimary: '#ffffff' },
+  'brentford': { primary: '#d20000', cursor: '#ef4444', secondary: '#f8fafc', bolt: '#facc15', accent: '#f5f7fb', onPrimary: '#ffffff' },
   'nottingham forest': { primary: '#dd0000', cursor: '#ef4444', secondary: '#f8fafc', bolt: '#f8fafc', accent: '#e5e7eb', onPrimary: '#ffffff' },
   'afc bournemouth': { primary: '#b50e12', cursor: '#e11d48', secondary: '#18181b', bolt: '#d4af37', accent: '#d4af37', onPrimary: '#ffffff' },
   'everton': { primary: '#003399', cursor: '#2563eb', secondary: '#f8fafc', bolt: '#93c5fd', accent: '#e5e7eb', onPrimary: '#ffffff' },
@@ -91,7 +91,7 @@
     const match = Object.keys(CLUB_THEMES).find((k) => key.includes(k) || k.includes(key));
     return match
       ? CLUB_THEMES[match]
-      : { primary: '#d8dadf', cursor: '#eef0f4', secondary: '#8f95a0', bolt: '#e5e7eb', accent: '#f0eee9', onPrimary: '#0b0b0e' };
+      : { primary: '#ff1737', cursor: '#ff1737', secondary: '#ffffff', bolt: '#ffffff', accent: '#ff6b80', onPrimary: '#ffffff' };
   }
 
   function applyColorTheme(theme) {
@@ -302,4 +302,81 @@
     initThemeToggle();
     syncClubDetailObserver();
   });
+})();
+
+
+/* ----- Minuto 90+3: Efeito 3D subtil nos emblemas sem tapar infos ----- */
+(() => {
+  if (window.__m90Crest3DInit) return;
+  window.__m90Crest3DInit = true;
+
+  function tuneAmbientCrests() {
+    const crests = document.querySelectorAll('.club-float-crest');
+    crests.forEach((el, idx) => {
+      const stage = el.parentElement;
+      if (stage && stage !== document.body) {
+        stage.style.zIndex = '0';
+        stage.style.pointerEvents = 'none';
+      }
+      const leftRaw = el.style.left || '';
+      if (leftRaw.endsWith('%')) {
+        const pct = parseFloat(leftRaw);
+        if (Number.isFinite(pct)) {
+          if (pct >= 28 && pct <= 72) {
+            el.classList.add('m90-crest-center');
+          } else {
+            el.classList.remove('m90-crest-center');
+          }
+          el.style.setProperty('--m90-ry', (pct < 50 ? 15 : -15) + 'deg');
+          el.style.setProperty('--m90-rx', (idx % 2 === 0 ? 5 : -5) + 'deg');
+        }
+      }
+    });
+  }
+
+  function scheduleTune() {
+    setTimeout(tuneAmbientCrests, 60);
+    setTimeout(tuneAmbientCrests, 260);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', () => {
+      scheduleTune();
+      new MutationObserver(scheduleTune).observe(document.body, {
+        attributes: true,
+        attributeFilter: ['class'],
+      });
+    });
+  } else {
+    scheduleTune();
+    new MutationObserver(scheduleTune).observe(document.body, {
+      attributes: true,
+      attributeFilter: ['class'],
+    });
+  }
+
+  // Tilt 3D suave ao passar o rato no emblema principal do clube
+  const isTouch = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
+  if (!isTouch) {
+    document.addEventListener('pointermove', (ev) => {
+      const crest = ev.target && ev.target.closest ? ev.target.closest('.club-detail-header .club-logo-img.lg') : null;
+      if (!crest) return;
+      const r = crest.getBoundingClientRect();
+      if (!r.width || !r.height) return;
+      const px = (ev.clientX - r.left) / r.width - 0.5;
+      const py = (ev.clientY - r.top) / r.height - 0.5;
+      const ry = (px * 22).toFixed(2);
+      const rx = (-py * 18).toFixed(2);
+      crest.classList.add('m90-crest-tilting');
+      crest.style.transform = 'perspective(760px) rotateX(' + rx + 'deg) rotateY(' + ry + 'deg) translateZ(16px) scale(1.05)';
+    }, { passive: true });
+
+    document.addEventListener('pointerout', (ev) => {
+      const crest = ev.target && ev.target.closest ? ev.target.closest('.club-detail-header .club-logo-img.lg') : null;
+      if (!crest) return;
+      if (ev.relatedTarget && crest.contains(ev.relatedTarget)) return;
+      crest.classList.remove('m90-crest-tilting');
+      crest.style.transform = '';
+    }, { passive: true });
+  }
 })();

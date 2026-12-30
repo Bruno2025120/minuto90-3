@@ -1,0 +1,582 @@
+/* =========================================================
+   Minuto 90+3 — TRON Neon × Blade Runner 2049
+   Base preto profundo + branco nitido + destaques em vermelho
+   Logo original a vermelho + escudos a cores com efeito 3D
+   Transicao total para as cores do clube em body.club-theme-active
+   ========================================================= */
+
+:root {
+  --bg: #030408;
+  --bg-elevated: #070910;
+  --surface: rgba(8, 10, 16, 0.86);
+  --surface-solid: #090b12;
+  --surface-alt: #10131e;
+  --surface-hover: #171b2a;
+
+  /* Bordas finas de vidro HUD */
+  --border: rgba(255, 255, 255, 0.11);
+  --border-subtle: rgba(255, 255, 255, 0.065);
+  --border-strong: rgba(255, 23, 55, 0.56);
+
+  /* Branco nitido de leitura */
+  --text: #f6f8fc;
+  --text-soft: #cfd6e4;
+  --muted: #8b95a8;
+
+  /* Vermelho Neon Tron para destaques */
+  --accent: #ff1737;
+  --accent-bright: #ff455f;
+  --accent-hover: #e00d2b;
+  --accent-soft: rgba(255, 23, 55, 0.14);
+  --accent-border: rgba(255, 23, 55, 0.55);
+  --neon-glow: 0 0 18px rgba(255, 23, 55, 0.42), 0 0 40px rgba(255, 23, 55, 0.16);
+  --neon-glow-sm: 0 0 12px rgba(255, 23, 55, 0.34);
+
+  --live: #ff1737;
+  --scheduled: #d7deeb;
+  --warn: #ff7a8a;
+
+  /* Cor dinamica da grelha e bruma atmosferica */
+  --tron-color: #ff1737;
+  --tron-grid: rgba(255, 23, 55, 0.22);
+  --tron-grid-soft: rgba(255, 23, 55, 0.08);
+  --tron-haze-1: rgba(255, 23, 55, 0.16);
+  --tron-haze-2: rgba(255, 70, 96, 0.08);
+
+  --radius-sm: 7px;
+  --radius-md: 11px;
+  --radius-lg: 14px;
+
+  --font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-display: 'Outfit', 'Inter', system-ui, sans-serif;
+  --font-tech: 'Orbitron', 'Outfit', system-ui, sans-serif;
+}
+
+/* ---------- Fundo principal: Preto profundo + bruma Blade Runner ---------- */
+body {
+  background-color: #030408 !important;
+  background-image:
+    radial-gradient(ellipse 82% 48% at 50% -14%, var(--tron-haze-1), transparent 64%),
+    radial-gradient(ellipse 58% 44% at 8% 84%, var(--tron-haze-2), transparent 62%),
+    radial-gradient(ellipse 54% 40% at 94% 68%, var(--tron-haze-2), transparent 60%),
+    linear-gradient(180deg, #06070d 0%, #020306 100%) !important;
+  color: var(--text) !important;
+  transition: background 0.5s ease, color 0.3s ease;
+}
+
+/* ---------- Overlay Tron: bruma atmosferica + grelha laser subtil ---------- */
+#m90TronOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+/* Grelha laser em perspetiva no fundo do ecra */
+#m90TronOverlay::before {
+  content: '';
+  position: absolute;
+  left: -45%;
+  right: -45%;
+  bottom: -24%;
+  height: 76vh;
+  background:
+    repeating-linear-gradient(90deg, transparent 0 74px, var(--tron-grid) 75px 76px),
+    repeating-linear-gradient(0deg, transparent 0 54px, var(--tron-grid) 55px 56px);
+  transform: perspective(460px) rotateX(62deg);
+  transform-origin: center bottom;
+  opacity: 0.42;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.25) 36%, rgba(0, 0, 0, 0.85) 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.25) 36%, rgba(0, 0, 0, 0.85) 100%);
+  transition: opacity 0.45s ease;
+}
+
+/* Linha de horizonte laser + vinheta limpa */
+#m90TronOverlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 92% 82% at 50% 42%, transparent 48%, rgba(0, 0, 0, 0.6) 100%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.015) 0%, transparent 18%, transparent 72%, var(--tron-grid-soft) 100%),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.014) 0 1px, transparent 1px 4px);
+}
+
+/* Garante que todo o conteudo principal fica acima da grelha e dos emblemas de fundo */
+.hero-banner,
+.news-hero,
+.news-ticker,
+.controls,
+.club-detail-header,
+.club-about-card,
+.league-group,
+.club-card,
+.match-card,
+.news-card,
+.card,
+.table-wrap,
+.standings-card,
+.coach-card,
+.tabs,
+.section-head {
+  position: relative;
+  z-index: 2;
+}
+
+::selection {
+  background: rgba(255, 23, 55, 0.42);
+  color: #ffffff;
+}
+
+body.club-theme-active ::selection {
+  background: var(--club-primary, #ff1737);
+  color: var(--club-on-primary, #ffffff);
+}
+
+/* ---------- Scrollbar fina em neon ---------- */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #030408; }
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 23, 55, 0.48);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover { background: #ff1737; }
+body.club-theme-active ::-webkit-scrollbar-thumb {
+  background: var(--club-primary, #ff1737);
+}
+
+/* ---------- Topbar HUD de vidro escuro ---------- */
+.topbar {
+  background: rgba(5, 6, 12, 0.84) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 10px 34px rgba(0, 0, 0, 0.7), 0 1px 0 rgba(255, 23, 55, 0.34) !important;
+  backdrop-filter: blur(14px);
+}
+
+body:not(.club-theme-active) .topbar::after {
+  background: linear-gradient(90deg, transparent 4%, #ff1737 32%, #ffffff 50%, #ff1737 68%, transparent 96%) !important;
+  opacity: 0.9;
+}
+
+/* ---------- Paineis HUD (preto translucido + aresta branca fina) ---------- */
+.hero-banner,
+.news-hero {
+  background:
+    radial-gradient(circle at 86% 30%, rgba(255, 23, 55, 0.18), transparent 46%),
+    radial-gradient(circle at 14% 100%, rgba(255, 23, 55, 0.08), transparent 48%),
+    linear-gradient(135deg, rgba(12, 14, 22, 0.92) 0%, rgba(5, 6, 11, 0.95) 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.11) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 20px 52px rgba(0, 0, 0, 0.72),
+    0 0 28px rgba(255, 23, 55, 0.14) !important;
+}
+
+.hero-banner h1 {
+  background: linear-gradient(180deg, #ffffff 18%, #cfd6e4 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.controls,
+.club-card,
+.match-card,
+.news-card,
+.card,
+.table-wrap,
+.standings-card,
+.modal,
+.league-group,
+.coach-card {
+  background: rgba(8, 10, 16, 0.86) !important;
+  border: 1px solid rgba(255, 255, 255, 0.09) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.07),
+    0 12px 30px rgba(0, 0, 0, 0.6) !important;
+  backdrop-filter: blur(8px);
+}
+
+.stat-pill strong,
+.score,
+.match-score,
+.match-time,
+.standings-table td.num,
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hover com recorte laser */
+body:not(.club-theme-active) .club-card:hover,
+body:not(.club-theme-active) .match-card:hover,
+body:not(.club-theme-active) .news-card:hover {
+  border-color: rgba(255, 23, 55, 0.56) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.16),
+    0 16px 38px rgba(0, 0, 0, 0.72),
+    0 0 22px rgba(255, 23, 55, 0.22) !important;
+}
+
+/* ---------- Destaques em vermelho neon + texto branco nitido ---------- */
+body:not(.club-theme-active) .btn-primary,
+body:not(.club-theme-active) .pos-pill.active,
+body:not(.club-theme-active) .tab-btn.active {
+  background: linear-gradient(135deg, #ff1737, #b80822) !important;
+  border-color: #ff455f !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 18px rgba(255, 23, 55, 0.44), inset 0 1px 0 rgba(255, 255, 255, 0.28) !important;
+}
+
+body:not(.club-theme-active) .btn-fx.fx-active {
+  border-color: rgba(255, 23, 55, 0.65) !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 14px rgba(255, 23, 55, 0.34) !important;
+}
+
+body:not(.club-theme-active) .news-ticker {
+  background: linear-gradient(90deg, rgba(255, 23, 55, 0.16), rgba(8, 10, 16, 0.92) 34%) !important;
+  border-color: rgba(255, 23, 55, 0.36) !important;
+}
+
+body:not(.club-theme-active) .league-header {
+  background: linear-gradient(90deg, rgba(255, 23, 55, 0.12), transparent 76%) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09) !important;
+}
+
+body:not(.club-theme-active) .live-badge,
+body:not(.club-theme-active) .badge-live,
+body:not(.club-theme-active) .status-live,
+body:not(.club-theme-active) .pill-live,
+body:not(.club-theme-active) .ticker-label {
+  background: rgba(255, 23, 55, 0.18) !important;
+  color: #ffffff !important;
+  border-color: #ff1737 !important;
+  box-shadow: 0 0 14px rgba(255, 23, 55, 0.38) !important;
+}
+
+body:not(.club-theme-active) .live-dot,
+body:not(.club-theme-active) .badge-live::before {
+  background-color: #ff1737 !important;
+  box-shadow: 0 0 10px #ff1737, 0 0 18px #ffffff !important;
+}
+
+/* Cursor laser vermelho + nucleo branco */
+body:not(.club-theme-active) .neon-cursor-dot {
+  background: radial-gradient(circle, #ffffff 24%, #ff1737 72%) !important;
+  box-shadow: 0 0 10px #ffffff, 0 0 22px rgba(255, 23, 55, 0.86) !important;
+}
+body:not(.club-theme-active) .neon-cursor-ring {
+  border-color: rgba(255, 45, 74, 0.72) !important;
+  box-shadow: 0 0 16px rgba(255, 23, 55, 0.32) !important;
+}
+
+/* ---------- REGRA DE IMAGENS: Logo vermelho ORIGINAL + Escudos SEMPRE a cores ---------- */
+.brand-logo,
+.login-logo,
+.m90-logo,
+.club-logo-img,
+.club-float-crest,
+img[src*="/badges/"]:not([src*="/badges/players/"]),
+img[class*="club-logo"],
+img[class*="team-logo"],
+img[class*="crest"] {
+  filter: none !important;
+}
+
+/* Fotos de jogadores/treinadores e logos de ligas em P&B limpo na home -> cor no hover/clube */
+body:not(.club-theme-active) .player-thumb,
+body:not(.club-theme-active) .person-photo,
+body:not(.club-theme-active) .news-card img,
+body:not(.club-theme-active) .league-logo,
+body:not(.club-theme-active) img[src*="/img/leagues/"],
+body:not(.club-theme-active) img[src*="/badges/players/"],
+body:not(.club-theme-active) img[src*="wikimedia.org"] {
+  filter: grayscale(1) contrast(1.08);
+  transition: filter 0.3s ease, transform 0.25s ease;
+}
+
+body:not(.club-theme-active) .player-thumb:hover,
+body:not(.club-theme-active) tr:hover .player-thumb,
+body:not(.club-theme-active) .person-photo:hover,
+body:not(.club-theme-active) .coach-card:hover .person-photo,
+body:not(.club-theme-active) .news-card:hover img,
+body:not(.club-theme-active) .league-header:hover img[src*="/img/leagues/"],
+body:not(.club-theme-active) img[src*="/img/leagues/"]:hover,
+body:not(.club-theme-active) img[src*="/badges/players/"]:hover,
+body:not(.club-theme-active) img[src*="wikimedia.org"]:hover {
+  filter: grayscale(0) contrast(1.02);
+}
+
+/* ---------- EFEITO 3D SUBTIL NOS ESCUDOS (sem tapar infos) ---------- */
+
+/* 1) Cartoes da grelha de clubes: pequeno relevo 3D no hover */
+.club-card {
+  perspective: 750px;
+}
+.club-card .club-logo-img {
+  position: relative;
+  z-index: 2;
+  transition: transform 0.32s cubic-bezier(0.2, 0.75, 0.2, 1), filter 0.32s ease;
+  filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.65)) !important;
+  will-change: transform;
+}
+.club-card:hover .club-logo-img {
+  transform: translateY(-4px) scale(1.06) rotateX(6deg) !important;
+  filter:
+    drop-shadow(0 14px 20px rgba(0, 0, 0, 0.8))
+    drop-shadow(0 0 14px rgba(255, 255, 255, 0.2)) !important;
+}
+
+/* 2) Emblema principal dentro da pagina do clube: 3D a sair do cartao com espaco limpo */
+.club-detail-header {
+  perspective: 1100px;
+  gap: 1.25rem;
+}
+.club-detail-header > *:not(.club-logo-img) {
+  position: relative;
+  z-index: 3;
+}
+body.club-theme-active .club-detail-header .club-logo-img.lg {
+  position: relative;
+  z-index: 2;
+  flex-shrink: 0;
+  margin-inline-end: 0.35rem;
+  transform-style: preserve-3d;
+  border: 1.5px solid rgba(255, 255, 255, 0.26) !important;
+  background: radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.14), rgba(6, 8, 14, 0.76) 72%) !important;
+  filter:
+    drop-shadow(0 14px 20px rgba(0, 0, 0, 0.82))
+    drop-shadow(0 0 18px var(--club-glow, rgba(255, 23, 55, 0.45))) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.32),
+    0 14px 32px rgba(0, 0, 0, 0.72),
+    0 0 26px var(--club-glow, rgba(255, 23, 55, 0.42)) !important;
+  animation: m90Crest3DFloat 4.4s ease-in-out infinite !important;
+  transition: transform 0.22s ease-out, box-shadow 0.25s ease, filter 0.25s ease;
+  will-change: transform;
+}
+
+body.club-theme-active .club-detail-header .club-logo-img.lg.m90-crest-tilting {
+  animation-play-state: paused !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.46),
+    0 20px 38px rgba(0, 0, 0, 0.8),
+    0 0 34px var(--club-primary, rgba(255, 23, 55, 0.65)) !important;
+}
+
+@keyframes m90Crest3DFloat {
+  0%, 100% {
+    transform: perspective(800px) rotateY(-5deg) rotateX(2deg) translateY(0px) scale(1);
+  }
+  50% {
+    transform: perspective(800px) rotateY(5deg) rotateX(-2deg) translateY(-4px) scale(1.03);
+  }
+}
+
+/* 3) Emblemas flutuantes de fundo: SEMPRE atras de tudo, com profundidade 3D suave */
+.club-float-crest {
+  pointer-events: none !important;
+  z-index: 0 !important;
+  opacity: 0.28 !important;
+  transform-style: preserve-3d;
+  filter:
+    drop-shadow(0 16px 26px rgba(0, 0, 0, 0.85))
+    drop-shadow(0 0 22px var(--club-glow, rgba(255, 23, 55, 0.35))) !important;
+  transform: perspective(900px) rotateY(var(--m90-ry, 12deg)) rotateX(var(--m90-rx, 4deg)) translateZ(0);
+}
+
+/* Os que passam no meio do ecra ficam quase fantasmas para nunca atrapalhar texto */
+.club-float-crest.m90-crest-center {
+  opacity: 0.08 !important;
+  filter:
+    blur(1.2px)
+    drop-shadow(0 10px 18px rgba(0, 0, 0, 0.6)) !important;
+}
+
+.club-flying-ball {
+  pointer-events: none !important;
+  z-index: 0 !important;
+  opacity: 0.14 !important;
+}
+
+/* ---------- Anthem Player: vermelho + branco Tron -> cores do clube ---------- */
+#m90AnthemWidget.m90-anthem {
+  --m90-red: #ff1737;
+  --m90-red-bright: #ffffff;
+  --m90-red-deep: #5c0615;
+  --m90-red-glow: rgba(255, 23, 55, 0.45);
+  background: conic-gradient(
+    from var(--m90-aud-angle),
+    rgba(255, 23, 55, 0.18) 0deg,
+    #ff1737 56deg,
+    #ffffff 92deg,
+    rgba(92, 6, 21, 0.35) 148deg,
+    rgba(255, 23, 55, 0.14) 216deg,
+    #ff1737 286deg,
+    #ffffff 320deg,
+    rgba(255, 23, 55, 0.18) 360deg
+  ) !important;
+  box-shadow:
+    0 0 14px rgba(255, 23, 55, 0.34),
+    0 4px 16px rgba(0, 0, 0, 0.62) !important;
+}
+
+body.club-theme-active #m90AnthemWidget.m90-anthem {
+  --m90-red: var(--club-primary, #ff1737);
+  --m90-red-bright: var(--club-accent, #ffffff);
+  --m90-red-deep: var(--club-secondary, #5c0615);
+  --m90-red-glow: var(--club-glow, rgba(255, 23, 55, 0.45));
+  background: conic-gradient(
+    from var(--m90-aud-angle),
+    rgba(255, 255, 255, 0.16) 0deg,
+    var(--club-primary, #ff1737) 58deg,
+    var(--club-accent, #ffffff) 96deg,
+    rgba(0, 0, 0, 0.42) 150deg,
+    rgba(255, 255, 255, 0.1) 216deg,
+    var(--club-primary, #ff1737) 288deg,
+    var(--club-accent, #ffffff) 322deg,
+    rgba(255, 255, 255, 0.16) 360deg
+  ) !important;
+  box-shadow:
+    0 0 20px var(--club-glow, rgba(255, 23, 55, 0.36)),
+    0 4px 18px rgba(0, 0, 0, 0.66) !important;
+}
+
+/* ---------- Splash Entrada90: Tron Neon vermelho + branco + logo original ---------- */
+#m90Entrance {
+  background:
+    radial-gradient(ellipse at 50% 44%, rgba(255, 23, 55, 0.24) 0%, #090b12 45%, #020306 80%) !important;
+  color: #f6f8fc !important;
+}
+#m90Entrance .m90-grid {
+  background:
+    repeating-linear-gradient(90deg, transparent 0 74px, rgba(255, 23, 55, 0.26) 75px 76px),
+    repeating-linear-gradient(0deg, transparent 0 54px, rgba(255, 23, 55, 0.26) 55px 56px) !important;
+}
+#m90Entrance .m90-ring {
+  border: 1px solid rgba(255, 23, 55, 0.44) !important;
+  box-shadow: 0 0 55px rgba(255, 23, 55, 0.26), inset 0 0 70px rgba(255, 255, 255, 0.06) !important;
+}
+#m90Entrance .m90-bolts {
+  filter: drop-shadow(0 0 10px rgba(255, 23, 55, 0.85)) !important;
+}
+#m90Entrance .m90-bolts path {
+  stroke: #ffffff !important;
+}
+#m90Entrance .m90-bolts path:nth-child(2) {
+  stroke: #ff1737 !important;
+}
+#m90Entrance .m90-logo {
+  filter: drop-shadow(0 0 26px rgba(255, 23, 55, 0.5)) !important;
+}
+#m90Entrance .m90-tag {
+  font-family: var(--font-tech) !important;
+  color: #e6ecf8 !important;
+}
+#m90Entrance .m90-line:after {
+  background: linear-gradient(90deg, #ff1737, #ffffff) !important;
+}
+#m90Entrance button {
+  color: #ffffff !important;
+  background: rgba(12, 14, 22, 0.92) !important;
+  border: 1px solid rgba(255, 23, 55, 0.58) !important;
+  box-shadow: 0 0 16px rgba(255, 23, 55, 0.24) !important;
+}
+#m90Entrance button:hover {
+  border-color: #ffffff !important;
+  box-shadow: 0 0 22px rgba(255, 23, 55, 0.55) !important;
+}
+
+/* ---------- Keepups90 ---------- */
+body:not(.club-theme-active) [class*="ku-"] {
+  --ku-accent: #ff1737;
+}
+body.club-theme-active [class*="ku-"] {
+  --ku-accent: var(--club-primary, #ff1737);
+}
+
+/* ---------- CLUBE ATIVO: grelha, nevoa Blade Runner e HUD nas cores do clube ---------- */
+body.club-theme-active {
+  --tron-color: var(--club-primary, #ff1737);
+  --tron-grid: rgba(255, 255, 255, 0.12);
+  --tron-grid: color-mix(in srgb, var(--club-primary, #ff1737) 28%, transparent);
+  --tron-grid-soft: color-mix(in srgb, var(--club-primary, #ff1737) 10%, transparent);
+  --tron-haze-1: var(--club-glow, rgba(255, 23, 55, 0.22));
+  --tron-haze-2: var(--club-glow-2, rgba(255, 255, 255, 0.08));
+  --border: var(--club-border, rgba(255, 255, 255, 0.16));
+  --border-strong: var(--club-primary, #ff1737);
+  --live: var(--club-cursor, var(--club-primary, #ff1737));
+  background-image:
+    radial-gradient(ellipse 86% 52% at 50% -12%, var(--club-glow, rgba(255, 23, 55, 0.26)), transparent 64%),
+    radial-gradient(circle at 12% 32%, var(--club-glow-2, rgba(255, 255, 255, 0.1)), transparent 46%),
+    radial-gradient(circle at 88% 76%, var(--club-glow, rgba(255, 23, 55, 0.12)), transparent 52%),
+    linear-gradient(180deg, #06070d 0%, #020306 100%) !important;
+}
+
+body.club-theme-active .topbar {
+  border-bottom-color: var(--club-primary) !important;
+  box-shadow: 0 10px 36px var(--club-glow), 0 1px 0 var(--club-primary) !important;
+}
+
+body.club-theme-active .topbar::after {
+  background: linear-gradient(90deg, transparent 4%, var(--club-primary) 30%, var(--club-accent, #ffffff) 50%, var(--club-primary) 70%, transparent 96%) !important;
+}
+
+body.club-theme-active .club-detail-header {
+  border: 1.5px solid var(--club-border, var(--club-primary)) !important;
+  background:
+    radial-gradient(circle at 12% 48%, var(--club-glow), transparent 46%),
+    radial-gradient(circle at 92% 18%, var(--club-glow-2), transparent 44%),
+    linear-gradient(135deg, rgba(12, 14, 22, 0.92), rgba(5, 6, 11, 0.95)) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    0 20px 54px rgba(0, 0, 0, 0.76),
+    0 0 34px var(--club-glow) !important;
+}
+
+body.club-theme-active .club-about-card {
+  border-left: 3px solid var(--club-primary) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 12px 32px rgba(0, 0, 0, 0.65),
+    0 0 22px var(--club-glow-2) !important;
+}
+
+body.club-theme-active .stat-pill strong {
+  text-shadow: 0 0 12px var(--club-glow);
+}
+
+/* ---------- Modo Claro (mantem identidade branco + preto + vermelho) ---------- */
+html[data-theme="light"] {
+  --tron-grid: rgba(255, 23, 55, 0.11);
+  --tron-grid-soft: rgba(255, 23, 55, 0.04);
+}
+html[data-theme="light"] body:not(.club-theme-active) {
+  background-color: #f4f6fa !important;
+  background-image:
+    radial-gradient(ellipse 80% 45% at 50% -10%, rgba(255, 23, 55, 0.1), transparent 60%),
+    linear-gradient(180deg, #f9fafd 0%, #edf0f6 100%) !important;
+  color: #0b0e16 !important;
+}
+html[data-theme="light"] #m90TronOverlay::after {
+  background: radial-gradient(ellipse 90% 80% at 50% 42%, transparent 56%, rgba(11, 14, 22, 0.12) 100%);
+}
+html[data-theme="light"] .hero-banner h1 {
+  background: linear-gradient(180deg, #0b0e16 14%, #334155 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+html[data-theme="light"] .controls,
+html[data-theme="light"] .club-card,
+html[data-theme="light"] .match-card,
+html[data-theme="light"] .news-card,
+html[data-theme="light"] .card,
+html[data-theme="light"] .table-wrap,
+html[data-theme="light"] .standings-card,
+html[data-theme="light"] .modal,
+html[data-theme="light"] .league-group,
+html[data-theme="light"] .coach-card {
+  background: rgba(255, 255, 255, 0.94) !important;
+  border-color: rgba(15, 23, 42, 0.1) !important;
+  color: #0b0e16 !important;
+}

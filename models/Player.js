@@ -2,12 +2,24 @@ const mongoose = require('mongoose');
 
 const playerSchema = new mongoose.Schema(
   {
+    externalId: {
+      type: String,
+      trim: true,
+      index: true,
+      sparse: true,
+    },
+    apiId: {
+      type: String,
+      trim: true,
+      index: true,
+      sparse: true,
+    },
     name: {
       type: String,
       required: [true, 'O nome do jogador é obrigatório'],
       trim: true,
     },
-    nationality: { type: String, trim: true, uppercase: true, default: "", match: /^(?:[A-Z]{2}|ENG|SCO|WAL|NIR)?$/ },
+    nationality: { type: String, trim: true, uppercase: true, default: '', match: /^(?:[A-Z]{2}|ENG|SCO|WAL|NIR)?$/ },
     position: {
       type: String,
       enum: ['Guarda-Redes', 'Defesa', 'Médio', 'Avançado'],
@@ -60,4 +72,3 @@ const playerSchema = new mongoose.Schema(
 );
 
 module.exports = mongoose.model('Player', playerSchema);
-

@@ -1,5 +1,6 @@
 const Match = require('../models/Match');
 const Team = require('../models/Team');
+const { syncMatchDetails } = require('../services/goalApiService');
 
 // GET /api/matches?league=&status=&round=&search=&page=&limit=
 exports.getMatches = async (req, res, next) => {
@@ -45,6 +46,25 @@ exports.getMatches = async (req, res, next) => {
 // GET /api/matches/:id
 exports.getMatchById = async (req, res, next) => {
   try {
+    let rawMatch = await Match.findById(req.params.id);
+    if (!rawMatch) return res.status(404).json({ message: 'Jogo não encontrado.' });
+
+    // Carregar eventos e estatísticas sob demanda da GOAL API (com cache no MongoDB)
+    if (rawMatch.externalId && process.env.GOAL_API_KEY) {
+      const needsFinishedDetails = rawMatch.status === 'finished' && !rawMatch.lastDetailsSyncAt;
+      const needsLiveRefresh =
+        rawMatch.status === 'live' &&
+        (!rawMatch.lastDetailsSyncAt || Date.now() - rawMatch.lastDetailsSyncAt.getTime() > 60 * 1000);
+
+      if (needsFinishedDetails || needsLiveRefresh) {
+        try {
+          await syncMatchDetails(rawMatch);
+        } catch (err) {
+          console.warn(`[GOAL API] Detalhes sob demanda falharam: ${err.message}`);
+        }
+      }
+    }
+
     const match = await Match.findById(req.params.id)
       .populate('leagueId', 'name country season')
       .populate('homeTeam', 'name shortName logoUrl stadium')
@@ -52,7 +72,6 @@ exports.getMatchById = async (req, res, next) => {
       .populate('events.team', 'name shortName')
       .populate('events.player', 'name number position');
 
-    if (!match) return res.status(404).json({ message: 'Jogo não encontrado.' });
     res.json(match);
   } catch (error) {
     next(error);

@@ -2,6 +2,12 @@ const mongoose = require('mongoose');
 
 const leagueSchema = new mongoose.Schema(
   {
+    externalId: {
+      type: String,
+      trim: true,
+      index: true,
+      sparse: true,
+    },
     name: {
       type: String,
       required: [true, 'O nome da liga é obrigatório'],

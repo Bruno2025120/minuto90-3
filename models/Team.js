@@ -16,7 +16,7 @@ const baseStatsSchema = new mongoose.Schema(
 const coachSchema = new mongoose.Schema(
   {
     name: { type: String, trim: true, default: '' },
-    nationality: { type: String, trim: true, uppercase: true, default: "", match: /^(?:[A-Z]{2}|ENG|SCO|WAL|NIR)?$/ },
+    nationality: { type: String, trim: true, uppercase: true, default: '', match: /^(?:[A-Z]{2}|ENG|SCO|WAL|NIR)?$/ },
     age: { type: Number, min: 18, max: 100, default: null },
     height: { type: Number, min: 100, max: 250, default: null },
     marketValue: { type: String, trim: true, default: '' },
@@ -27,6 +27,12 @@ const coachSchema = new mongoose.Schema(
 
 const teamSchema = new mongoose.Schema(
   {
+    externalId: {
+      type: String,
+      trim: true,
+      index: true,
+      sparse: true,
+    },
     name: {
       type: String,
       required: [true, 'O nome da equipa é obrigatório'],

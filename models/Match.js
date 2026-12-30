@@ -47,6 +47,12 @@ const matchEventSchema = new mongoose.Schema(
 
 const matchSchema = new mongoose.Schema(
   {
+    externalId: {
+      type: String,
+      trim: true,
+      index: true,
+      sparse: true,
+    },
     leagueId: {
       type: mongoose.Schema.Types.ObjectId,
       ref: 'League',
@@ -105,6 +111,10 @@ const matchSchema = new mongoose.Schema(
     events: [matchEventSchema],
     stats: {
       type: matchStatsSchema,
+      default: null,
+    },
+    lastDetailsSyncAt: {
+      type: Date,
       default: null,
     },
   },
